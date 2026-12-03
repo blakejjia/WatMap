@@ -45,13 +45,16 @@ jobs:
         run: flutter test
 
       - name: Configure release keystore (optional)
-        if: ${{ secrets.KEYSTORE_BASE64 != '' && secrets.KEY_PROPERTIES != '' }}
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
           KEY_PROPERTIES: ${{ secrets.KEY_PROPERTIES }}
         run: |
-          echo "$KEYSTORE_BASE64" | base64 --decode > android/app/upload-keystore.jks
-          printf "%s\n" "$KEY_PROPERTIES" > android/key.properties
+          if [ -n "$KEYSTORE_BASE64" ] && [ -n "$KEY_PROPERTIES" ]; then
+            echo "$KEYSTORE_BASE64" | base64 --decode > android/app/upload-keystore.jks
+            printf "%s\n" "$KEY_PROPERTIES" > android/key.properties
+          else
+            echo "No release keystore secrets configured; building with debug signing fallback."
+          fi
 
       - name: Build unified release APK
         run: flutter build apk --release
