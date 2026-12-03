@@ -22,18 +22,24 @@ final class MapInitial extends MapState {
 }
 
 final class MapIdeal extends MapState {
-  final List<Building?> selectedBuildings;
+  final List<RouteEndpoint> selectedEndpoints;
 
-  const MapIdeal(this.selectedBuildings, super.map, {required super.camera});
+  const MapIdeal(this.selectedEndpoints, super.map, {required super.camera});
+
+  List<Building?> get selectedBuildings =>
+      selectedEndpoints
+          .whereType<BuildingEndpoint>()
+          .map((e) => e.building)
+          .toList();
 
   @override
   MapIdeal copyWith({
-    List<Building?>? selectedBuildings,
+    List<RouteEndpoint>? selectedEndpoints,
     MyMap? map,
     MapCamera? camera,
   }) {
     return MapIdeal(
-      selectedBuildings ?? this.selectedBuildings,
+      selectedEndpoints ?? this.selectedEndpoints,
       map ?? this.map,
       camera: camera ?? this.camera,
     );
@@ -47,7 +53,7 @@ final class MapTriedFoundRoute extends MapIdeal {
   final bool isFound;
 
   const MapTriedFoundRoute(
-    super.selectedBuildings,
+    super.selectedEndpoints,
     this.route,
     this.isFound,
     super.map, {
@@ -56,14 +62,14 @@ final class MapTriedFoundRoute extends MapIdeal {
 
   @override
   MapTriedFoundRoute copyWith({
-    List<Building?>? selectedBuildings,
+    List<RouteEndpoint>? selectedEndpoints,
     MyRoute? route,
     bool? isFound,
     MyMap? map,
     MapCamera? camera,
   }) {
     return MapTriedFoundRoute(
-      selectedBuildings ?? this.selectedBuildings,
+      selectedEndpoints ?? this.selectedEndpoints,
       route ?? this.route,
       isFound ?? this.isFound,
       map ?? this.map,

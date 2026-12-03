@@ -8,6 +8,22 @@
     "building_id": "76a5c9a3-8661-48b2-a3a8-05647b1bde34"
   },
   {
+    "id": "09abafde-8262-49ff-8b01-a5a3201e2d8a",
+    "name": "AL-F0-P1",
+    "lat": 43.468741,
+    "lng": -80.541732,
+    "floor": 0,
+    "building_id": "76a5c9a3-8661-48b2-a3a8-05647b1bde34"
+  },
+  {
+    "id": "7b412616-be95-4cd3-87fa-f117a4b526e8",
+    "name": "AL-F0-P2",
+    "lat": 43.468801,
+    "lng": -80.541995,
+    "floor": 0,
+    "building_id": "76a5c9a3-8661-48b2-a3a8-05647b1bde34"
+  },
+  {
     "id": "282d74ba-8808-46c6-8583-7edea0262316",
     "name": "AL-F1",
     "lat": 43.4689,
@@ -16,18 +32,42 @@
     "building_id": "76a5c9a3-8661-48b2-a3a8-05647b1bde34"
   },
   {
-    "id": "8d0f9a7d-0995-431b-80cf-f1e19b5a42d9",
-    "name": "ARC-F1",
-    "lat": 43.3582,
-    "lng": -80.3167,
+    "id": "f21fd0aa-86a0-5db6-9088-1c836f68d03d",
+    "name": "AL-F1-E1",
+    "lat": 43.468974,
+    "lng": -80.5418773,
     "floor": 1,
-    "building_id": "310f352a-e638-4d51-9264-ce1b01dbac66"
+    "building_id": "76a5c9a3-8661-48b2-a3a8-05647b1bde34"
+  },
+  {
+    "id": "e1578413-ce33-5d12-91fd-7e471e2211dd",
+    "name": "AL-F1-E2",
+    "lat": 43.468735,
+    "lng": -80.5416277,
+    "floor": 1,
+    "building_id": "76a5c9a3-8661-48b2-a3a8-05647b1bde34"
   },
   {
     "id": "11e98fee-bd22-4703-8efd-823f4da4e21c",
     "name": "AVR-F1",
     "lat": 43.4741,
     "lng": -80.539693,
+    "floor": 1,
+    "building_id": "c841d290-bab8-4615-a587-b28729df8a81"
+  },
+  {
+    "id": "9f05c5c5-9618-5711-bef9-384132f51c82",
+    "name": "AVR-F1-E1",
+    "lat": 43.4741019,
+    "lng": -80.5398289,
+    "floor": 1,
+    "building_id": "c841d290-bab8-4615-a587-b28729df8a81"
+  },
+  {
+    "id": "7724cf09-2d64-523e-bc18-94442c21aace",
+    "name": "AVR-F1-E2",
+    "lat": 43.4739702,
+    "lng": -80.5397314,
     "floor": 1,
     "building_id": "c841d290-bab8-4615-a587-b28729df8a81"
   },
@@ -48,6 +88,30 @@
     "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f"
   },
   {
+    "id": "f6d48b69-3c1c-5869-b566-91e510e9ef50",
+    "name": "B1-F1-E1",
+    "lat": 43.4706649,
+    "lng": -80.5428771,
+    "floor": 1,
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f"
+  },
+  {
+    "id": "ce082120-5b06-5735-ba3c-e8f4eca241db",
+    "name": "B1-F1-E2",
+    "lat": 43.4709486,
+    "lng": -80.542968,
+    "floor": 1,
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f"
+  },
+  {
+    "id": "4e959971-48cd-4493-b8ee-61b27406410c",
+    "name": "B1-F1-P1",
+    "lat": 43.470997,
+    "lng": -80.543151,
+    "floor": 1,
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f"
+  },
+  {
     "id": "a2dfd972-6b10-4b14-93c4-c75c50ffdb59",
     "name": "B1-F2",
     "lat": 43.4708,
@@ -56,10 +120,26 @@
     "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f"
   },
   {
+    "id": "9d1231b2-de11-4b47-9460-e59d533756d9",
+    "name": "B1-F2-P1",
+    "lat": 43.470956,
+    "lng": -80.543046,
+    "floor": 2,
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f"
+  },
+  {
     "id": "81098465-88cc-4d27-828e-86ae363400f0",
     "name": "B1-F3",
     "lat": 43.4708,
     "lng": -80.543,
+    "floor": 3,
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f"
+  },
+  {
+    "id": "b3fec8b0-2896-4a1c-8123-ed2e3c618f72",
+    "name": "B1-F3-P1",
+    "lat": 43.470933,
+    "lng": -80.543073,
     "floor": 3,
     "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f"
   },
@@ -80,10 +160,58 @@
     "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca"
   },
   {
+    "id": "3f6dc5b9-5efd-5a06-b10b-4f744fbbfd4c",
+    "name": "B2-F1-E1",
+    "lat": 43.4708896,
+    "lng": -80.5438415,
+    "floor": 1,
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca"
+  },
+  {
+    "id": "692632ca-af4c-512e-b53d-d28f418f84e9",
+    "name": "B2-F1-E2",
+    "lat": 43.4705677,
+    "lng": -80.5439811,
+    "floor": 1,
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca"
+  },
+  {
+    "id": "50b8be4f-2673-4ffe-a4a1-a34e3d4c6480",
+    "name": "B2-F1-P1",
+    "lat": 43.470941,
+    "lng": -80.543325,
+    "floor": 1,
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca"
+  },
+  {
+    "id": "2f510a41-c001-421e-975f-91b8f2c7a743",
+    "name": "B2-F1-P2",
+    "lat": 43.470754,
+    "lng": -80.543357,
+    "floor": 1,
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca"
+  },
+  {
     "id": "1d3c0511-b635-4fbf-bef1-07d4018984a7",
     "name": "B2-F2",
     "lat": 43.4708,
     "lng": -80.5437,
+    "floor": 2,
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca"
+  },
+  {
+    "id": "efd1bf9b-a9f2-47d2-a38a-ae6928ed1665",
+    "name": "B2-F2-P1",
+    "lat": 43.470995,
+    "lng": -80.543472,
+    "floor": 2,
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca"
+  },
+  {
+    "id": "10d083f7-2ba8-4fc5-bc60-1926d3f83d2d",
+    "name": "B2-F2-P2",
+    "lat": 43.470913,
+    "lng": -80.543314,
     "floor": 2,
     "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca"
   },
@@ -96,58 +224,42 @@
     "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca"
   },
   {
-    "id": "d3c764df-827a-4817-98bf-87c8bfaa6739",
-    "name": "BETWEEN_E2_DWE",
-    "lat": 43.470279,
-    "lng": -80.53965,
-    "floor": 1,
-    "building_id": null
+    "id": "69006540-cbeb-4c2c-920f-ce94e9f0255c",
+    "name": "B2-F3-P1",
+    "lat": 43.470754,
+    "lng": -80.543357,
+    "floor": 3,
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca"
   },
   {
-    "id": "375a7487-080f-4566-b9cd-fc15009e3ea9",
-    "name": "BETWEEN_EV_PAS",
-    "lat": 43.4679657630121,
-    "lng": -80.5425992708421,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "896f246f-e51c-4e40-82a4-bed273ed328b",
-    "name": "BETWEEN_MC_M3",
-    "lat": 43.472796,
-    "lng": -80.544041,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "75cf3bf2-f7fb-4496-a0ad-254adc23844e",
-    "name": "BETWEEN_MC_SLC",
-    "lat": 43.472181,
-    "lng": -80.544741,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "98e8fc11-75d8-44d2-976c-ed530f4a1e0c",
-    "name": "BETWEEN_SCH_RCH",
-    "lat": 43.469755,
-    "lng": -80.540648,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "1789633e-1076-4962-9a58-d1955904584a",
-    "name": "BETWEEN_SLC_PAC",
-    "lat": 43.47213,
-    "lng": -80.545439,
-    "floor": 1,
-    "building_id": null
+    "id": "c6417c03-ff53-4c64-82b7-7bf9d60bf2ba",
+    "name": "B2-F3-P2",
+    "lat": 43.470943,
+    "lng": -80.543322,
+    "floor": 3,
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca"
   },
   {
     "id": "2d561ec6-bd33-45ca-9e2f-daeb5b1b08be",
     "name": "BMH-F1",
     "lat": 43.473557,
     "lng": -80.545557,
+    "floor": 1,
+    "building_id": "7cbdf9ef-0b19-4fad-a957-c8c40fbfb866"
+  },
+  {
+    "id": "3a2232f7-4410-565f-9967-9204e6f2c5fd",
+    "name": "BMH-F1-E1",
+    "lat": 43.4737331,
+    "lng": -80.5455479,
+    "floor": 1,
+    "building_id": "7cbdf9ef-0b19-4fad-a957-c8c40fbfb866"
+  },
+  {
+    "id": "a775c0f8-0660-5f3a-b9fd-2fa7b891b9ae",
+    "name": "BMH-F1-E2",
+    "lat": 43.4734791,
+    "lng": -80.545828,
     "floor": 1,
     "building_id": "7cbdf9ef-0b19-4fad-a957-c8c40fbfb866"
   },
@@ -160,10 +272,34 @@
     "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5"
   },
   {
+    "id": "64122708-aa66-410a-9893-972f045b86a6",
+    "name": "C2-F0-P1",
+    "lat": 43.472025,
+    "lng": -80.54318,
+    "floor": 0,
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5"
+  },
+  {
     "id": "a7288d61-c113-40d6-97f9-7d7e0093c264",
     "name": "C2-F1",
     "lat": 43.4721,
     "lng": -80.5429,
+    "floor": 1,
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5"
+  },
+  {
+    "id": "86f14a10-768f-56a2-9fb1-2d4ccf6df11e",
+    "name": "C2-F1-E1",
+    "lat": 43.4719988,
+    "lng": -80.5427047,
+    "floor": 1,
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5"
+  },
+  {
+    "id": "d509c71e-37b0-5fce-ac12-0aa94d13cac9",
+    "name": "C2-F1-E2",
+    "lat": 43.4723171,
+    "lng": -80.5428133,
     "floor": 1,
     "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5"
   },
@@ -176,10 +312,34 @@
     "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5"
   },
   {
+    "id": "61353a9b-77d8-4157-8323-47bae2757640",
+    "name": "C2-F2-P1",
+    "lat": 43.471881,
+    "lng": -80.543078,
+    "floor": 2,
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5"
+  },
+  {
     "id": "6c748e1c-982d-4c9a-810c-3cbd22539a0b",
     "name": "C2-F3",
     "lat": 43.4721,
     "lng": -80.5429,
+    "floor": 3,
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5"
+  },
+  {
+    "id": "7be8d093-d510-45f7-8c78-ff81bc077d14",
+    "name": "C2-F3-P1",
+    "lat": 43.472264,
+    "lng": -80.542834,
+    "floor": 3,
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5"
+  },
+  {
+    "id": "8777250e-5e7d-493b-8693-b95b4e2a509e",
+    "name": "C2-F3-P2",
+    "lat": 43.471893,
+    "lng": -80.543089,
     "floor": 3,
     "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5"
   },
@@ -192,10 +352,42 @@
     "building_id": "2e5faf92-c30a-4e24-b3ea-b8b55bb2a611"
   },
   {
+    "id": "13a6617c-3133-5c37-ba9f-8f66aa586994",
+    "name": "CIF-F1-E1",
+    "lat": 43.4754166,
+    "lng": -80.5482725,
+    "floor": 1,
+    "building_id": "2e5faf92-c30a-4e24-b3ea-b8b55bb2a611"
+  },
+  {
+    "id": "c267e9e0-5de8-55f6-950e-c5861bbb56bb",
+    "name": "CIF-F1-E2",
+    "lat": 43.4752628,
+    "lng": -80.5485171,
+    "floor": 1,
+    "building_id": "2e5faf92-c30a-4e24-b3ea-b8b55bb2a611"
+  },
+  {
     "id": "a3797e85-07e7-4386-aa45-9197496d05c2",
     "name": "COM-F1",
     "lat": 43.4741,
     "lng": -80.5428,
+    "floor": 1,
+    "building_id": "867f6390-3408-4db9-9c43-6fabf058ac89"
+  },
+  {
+    "id": "aa0a90bb-6d15-5202-abd1-3d8d12333671",
+    "name": "COM-F1-E1",
+    "lat": 43.4743025,
+    "lng": -80.5426511,
+    "floor": 1,
+    "building_id": "867f6390-3408-4db9-9c43-6fabf058ac89"
+  },
+  {
+    "id": "87cd215f-721a-53cd-8347-76073c1ab33e",
+    "name": "COM-F1-E2",
+    "lat": 43.4740191,
+    "lng": -80.5428164,
     "floor": 1,
     "building_id": "867f6390-3408-4db9-9c43-6fabf058ac89"
   },
@@ -208,10 +400,34 @@
     "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb"
   },
   {
+    "id": "b69f98cf-b402-5aa5-92b7-3c07720d4e53",
+    "name": "CPH-F1-E1",
+    "lat": 43.4707597,
+    "lng": -80.5391888,
+    "floor": 1,
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb"
+  },
+  {
+    "id": "744775cd-239f-4e46-91ac-3eefb2ce4276",
+    "name": "CPH-F1-P1",
+    "lat": 43.471149,
+    "lng": -80.539473,
+    "floor": 1,
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb"
+  },
+  {
     "id": "68f091c6-ca56-4ab4-929c-a56ccee5489d",
     "name": "CPH-F2",
     "lat": 43.4709,
     "lng": -80.5393,
+    "floor": 2,
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb"
+  },
+  {
+    "id": "ae92c98f-ff5a-42e4-825f-ffee1f6138c1",
+    "name": "CPH-F2-P1",
+    "lat": 43.471149,
+    "lng": -80.539473,
     "floor": 2,
     "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb"
   },
@@ -224,12 +440,28 @@
     "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb"
   },
   {
+    "id": "943b0964-0c4f-4cf5-a54b-58cd6d8acc1e",
+    "name": "CPH-F3-P1",
+    "lat": 43.471149,
+    "lng": -80.539473,
+    "floor": 3,
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb"
+  },
+  {
     "id": "f31aafea-44e0-407d-9f5f-74adbf462ef4",
     "name": "CPH-F4",
     "lat": 43.4709,
     "lng": -80.5393,
     "floor": 4,
     "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb"
+  },
+  {
+    "id": "0b1b254a-b300-4f4b-a8fd-668cb3b6292d",
+    "name": "DC-CIM-F2",
+    "lat": 43.47188,
+    "lng": -80.54135,
+    "floor": 2,
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46"
   },
   {
     "id": "f82b0a96-71d6-4b95-8954-91bedc4cf227",
@@ -240,10 +472,42 @@
     "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46"
   },
   {
+    "id": "02de65e5-939e-51d9-9557-e066ad628cca",
+    "name": "DC-F1-E1",
+    "lat": 43.4727794,
+    "lng": -80.542027,
+    "floor": 1,
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46"
+  },
+  {
+    "id": "2d372dc6-009a-5dbc-8d0a-e337cc41ac3a",
+    "name": "DC-F1-E2",
+    "lat": 43.4728063,
+    "lng": -80.5422683,
+    "floor": 1,
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46"
+  },
+  {
     "id": "e006a795-cd11-45d5-a0ed-ea7707a20260",
     "name": "DC-F2",
     "lat": 43.4727,
     "lng": -80.5421,
+    "floor": 2,
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46"
+  },
+  {
+    "id": "4dc1f599-405f-473e-b467-443a3f6ac96f",
+    "name": "DC-F2-P1",
+    "lat": 43.47241,
+    "lng": -80.542405,
+    "floor": 2,
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46"
+  },
+  {
+    "id": "e57e111e-ee98-49bc-be84-b33c2b85cc2b",
+    "name": "DC-F2-P2",
+    "lat": 43.472239,
+    "lng": -80.541649,
     "floor": 2,
     "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46"
   },
@@ -264,18 +528,18 @@
     "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46"
   },
   {
-    "id": "2446aa62-33d4-4176-b392-06d04c554041",
-    "name": "DMS-F1",
-    "lat": 43.368,
-    "lng": -80.9824,
-    "floor": 1,
-    "building_id": "9bc7379f-3106-43fb-8299-b9fb530569d0"
-  },
-  {
     "id": "c52de55f-9e01-4880-b9ce-b2d061894154",
     "name": "DWE-F1",
     "lat": 43.4699,
     "lng": -80.54,
+    "floor": 1,
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402"
+  },
+  {
+    "id": "e339c5db-94a1-4e1e-a2ed-f474a7da954d",
+    "name": "DWE-F1-P1",
+    "lat": 43.46995,
+    "lng": -80.5402,
     "floor": 1,
     "building_id": "86dc81f5-246a-44db-80e8-a9469043f402"
   },
@@ -288,10 +552,34 @@
     "building_id": "86dc81f5-246a-44db-80e8-a9469043f402"
   },
   {
+    "id": "8277107f-f2ea-4cd7-80f6-438416008eb3",
+    "name": "DWE-F2-P1",
+    "lat": 43.47013,
+    "lng": -80.53985,
+    "floor": 2,
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402"
+  },
+  {
     "id": "6e393079-76ec-4624-a2d6-64569bc6f576",
     "name": "DWE-F3",
     "lat": 43.4699,
     "lng": -80.54,
+    "floor": 3,
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402"
+  },
+  {
+    "id": "859df029-0ce4-5f1b-867e-975a411b2407",
+    "name": "DWE-F3-E1",
+    "lat": 43.469882,
+    "lng": -80.539997,
+    "floor": 3,
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402"
+  },
+  {
+    "id": "a61546e1-90ef-4804-9088-415cc5de65c5",
+    "name": "DWE-F3-P1",
+    "lat": 43.470129,
+    "lng": -80.539723,
     "floor": 3,
     "building_id": "86dc81f5-246a-44db-80e8-a9469043f402"
   },
@@ -304,6 +592,38 @@
     "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
   },
   {
+    "id": "79ad1916-c1c7-58f1-9823-abe0fdaaab50",
+    "name": "E2-F1-E1",
+    "lat": 43.4708215,
+    "lng": -80.5401814,
+    "floor": 1,
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
+  },
+  {
+    "id": "fa3f7e01-e6b3-50bf-945c-f6a033f4dbba",
+    "name": "E2-F1-E2",
+    "lat": 43.4710601,
+    "lng": -80.5403334,
+    "floor": 1,
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
+  },
+  {
+    "id": "6996160a-8b5e-40a1-854f-bee8668d593e",
+    "name": "E2-F1-P1",
+    "lat": 43.471093,
+    "lng": -80.539685,
+    "floor": 1,
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
+  },
+  {
+    "id": "1d2c93e9-bee7-4fd7-bfa5-5bfaa7487a5c",
+    "name": "E2-F1-P2",
+    "lat": 43.47065,
+    "lng": -80.54055,
+    "floor": 1,
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
+  },
+  {
     "id": "3c3b1f41-6e18-495a-8f48-66bc6afc1f71",
     "name": "E2-F2",
     "lat": 43.4709,
@@ -312,10 +632,58 @@
     "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
   },
   {
+    "id": "695fd51b-d22d-4129-9cf5-fda2f36cb245",
+    "name": "E2-F2-P1",
+    "lat": 43.471161,
+    "lng": -80.540493,
+    "floor": 2,
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
+  },
+  {
+    "id": "f0402a45-c386-4e4f-ae42-f0d40add198a",
+    "name": "E2-F2-P2",
+    "lat": 43.471093,
+    "lng": -80.539685,
+    "floor": 2,
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
+  },
+  {
+    "id": "db9d22bd-ab29-4610-93c7-987c0d4802c2",
+    "name": "E2-F2-P3",
+    "lat": 43.47065,
+    "lng": -80.54015,
+    "floor": 2,
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
+  },
+  {
     "id": "efbd6454-af5e-4e95-ad7a-4eb4e39cfa07",
     "name": "E2-F3",
     "lat": 43.4709,
     "lng": -80.5403,
+    "floor": 3,
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
+  },
+  {
+    "id": "1d6d46c3-8805-489a-9ad5-fe7da46b53f3",
+    "name": "E2-F3-P1",
+    "lat": 43.47074,
+    "lng": -80.5401,
+    "floor": 3,
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
+  },
+  {
+    "id": "428c87cc-d347-4e16-ae58-346d65394e1c",
+    "name": "E2-F3-P2",
+    "lat": 43.470653,
+    "lng": -80.540919,
+    "floor": 3,
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
+  },
+  {
+    "id": "2cc0b5ce-a05c-4445-a619-80c954afba6a",
+    "name": "E2-F3-P3",
+    "lat": 43.471093,
+    "lng": -80.539685,
     "floor": 3,
     "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b"
   },
@@ -336,10 +704,34 @@
     "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be"
   },
   {
+    "id": "fbf991d9-e1fa-5b23-8239-e6d7dd587c8c",
+    "name": "E3-F2-E1",
+    "lat": 43.4717619,
+    "lng": -80.5412314,
+    "floor": 2,
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be"
+  },
+  {
+    "id": "a5405b9e-1385-4ede-9ad8-291d77f5e3e3",
+    "name": "E3-F2-P1",
+    "lat": 43.471355,
+    "lng": -80.540632,
+    "floor": 2,
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be"
+  },
+  {
     "id": "e26edf07-f497-4c77-a8ef-42f89e37a50b",
     "name": "E3-F3",
     "lat": 43.4717,
     "lng": -80.5408,
+    "floor": 3,
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be"
+  },
+  {
+    "id": "1f73c44d-e8d9-47e5-9863-960dc5dc1d91",
+    "name": "E3-F3-P1",
+    "lat": 43.471912,
+    "lng": -80.541029,
     "floor": 3,
     "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be"
   },
@@ -352,10 +744,34 @@
     "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be"
   },
   {
+    "id": "b3956882-e27d-4c33-b4b5-657baf7d103b",
+    "name": "E3-F4-P1",
+    "lat": 43.47197,
+    "lng": -80.540436,
+    "floor": 4,
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be"
+  },
+  {
     "id": "d1536d32-aaf1-4570-81ba-b5c5aa5459d1",
     "name": "E5-F2",
     "lat": 43.4729,
     "lng": -80.5401,
+    "floor": 2,
+    "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294"
+  },
+  {
+    "id": "612686b1-6736-5c6a-b67d-a2c270195198",
+    "name": "E5-F2-E1",
+    "lat": 43.4730842,
+    "lng": -80.5400007,
+    "floor": 2,
+    "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294"
+  },
+  {
+    "id": "a5f58484-233b-593c-8500-1fc6e019c904",
+    "name": "E5-F2-E2",
+    "lat": 43.4727956,
+    "lng": -80.5401912,
     "floor": 2,
     "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294"
   },
@@ -368,10 +784,42 @@
     "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294"
   },
   {
+    "id": "0885620f-128f-4838-8ee8-cfc267eb7600",
+    "name": "E5-F3-P1",
+    "lat": 43.472537,
+    "lng": -80.539902,
+    "floor": 3,
+    "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294"
+  },
+  {
+    "id": "b7b6e939-b0f9-4e46-a180-410327c1d104",
+    "name": "E5-F3-P2",
+    "lat": 43.472833,
+    "lng": -80.539862,
+    "floor": 3,
+    "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294"
+  },
+  {
     "id": "4815a259-81c2-4788-84a4-8f3f3241467e",
     "name": "E6-F1",
     "lat": 43.473,
     "lng": -80.5387,
+    "floor": 1,
+    "building_id": "36fea7a6-5c24-44ba-918d-46d438a1d161"
+  },
+  {
+    "id": "e07ef88a-2563-571b-8604-1546c54d1eb8",
+    "name": "E6-F1-E1",
+    "lat": 43.4731469,
+    "lng": -80.5386832,
+    "floor": 1,
+    "building_id": "36fea7a6-5c24-44ba-918d-46d438a1d161"
+  },
+  {
+    "id": "30512d83-3108-5016-b42b-2600d97b4cd7",
+    "name": "E6-F1-E2",
+    "lat": 43.4728916,
+    "lng": -80.5383648,
     "floor": 1,
     "building_id": "36fea7a6-5c24-44ba-918d-46d438a1d161"
   },
@@ -384,10 +832,34 @@
     "building_id": "36fea7a6-5c24-44ba-918d-46d438a1d161"
   },
   {
+    "id": "b97be8de-7268-4c24-832e-f53e8ed6d771",
+    "name": "E6-F3-P1",
+    "lat": 43.473134,
+    "lng": -80.538937,
+    "floor": 3,
+    "building_id": "36fea7a6-5c24-44ba-918d-46d438a1d161"
+  },
+  {
     "id": "a8be9724-08aa-44ea-b303-7952bd6d3e6d",
     "name": "E7-F1",
     "lat": 43.473,
     "lng": -80.5396,
+    "floor": 1,
+    "building_id": "96b5714a-07f7-42c1-8d06-34ce34e29415"
+  },
+  {
+    "id": "0fe81c5f-3ab3-5a18-b7a3-0d3e71d5d044",
+    "name": "E7-F1-E1",
+    "lat": 43.4730856,
+    "lng": -80.5397893,
+    "floor": 1,
+    "building_id": "96b5714a-07f7-42c1-8d06-34ce34e29415"
+  },
+  {
+    "id": "d67bf44d-417e-5602-9736-9b4f5b61a8f6",
+    "name": "E7-F1-E2",
+    "lat": 43.4728383,
+    "lng": -80.5396111,
     "floor": 1,
     "building_id": "96b5714a-07f7-42c1-8d06-34ce34e29415"
   },
@@ -400,26 +872,42 @@
     "building_id": "96b5714a-07f7-42c1-8d06-34ce34e29415"
   },
   {
-    "id": "24d7cb2a-99d7-460c-a53e-fa0866085a7f",
-    "name": "EAST_OF_CIF",
-    "lat": 43.47591,
-    "lng": -80.547289,
-    "floor": 1,
-    "building_id": null
+    "id": "3c0dfc7c-6f69-4775-b34a-7206dc9d511a",
+    "name": "E7-F3-P1",
+    "lat": 43.473014,
+    "lng": -80.539337,
+    "floor": 3,
+    "building_id": "96b5714a-07f7-42c1-8d06-34ce34e29415"
   },
   {
-    "id": "1ce07374-1f5b-4a1f-8d2f-f44ced3e6ab0",
-    "name": "EAST_OF_UTD",
-    "lat": 43.46833,
-    "lng": -80.544704,
-    "floor": 1,
-    "building_id": null
+    "id": "89878e55-7701-4fa5-a371-42eada6ac56e",
+    "name": "E7-F3-P2",
+    "lat": 43.472856,
+    "lng": -80.539792,
+    "floor": 3,
+    "building_id": "96b5714a-07f7-42c1-8d06-34ce34e29415"
   },
   {
     "id": "1becaf36-61a9-46be-bbb9-ba8fb9cae310",
     "name": "EC1-F1",
     "lat": 43.4762,
     "lng": -80.5403,
+    "floor": 1,
+    "building_id": "8b5aa0e6-6d8d-48e6-9173-1b2ce425b5ae"
+  },
+  {
+    "id": "ecb0892e-c5bb-5d8e-9e22-fbb7aba0fa2e",
+    "name": "EC1-F1-E1",
+    "lat": 43.4762191,
+    "lng": -80.54029,
+    "floor": 1,
+    "building_id": "8b5aa0e6-6d8d-48e6-9173-1b2ce425b5ae"
+  },
+  {
+    "id": "ecaabb7c-22f9-53a4-950f-5cf4b491eadd",
+    "name": "EC1-F1-E2",
+    "lat": 43.4760787,
+    "lng": -80.5405266,
     "floor": 1,
     "building_id": "8b5aa0e6-6d8d-48e6-9173-1b2ce425b5ae"
   },
@@ -432,10 +920,42 @@
     "building_id": "fb1405f8-2ae9-4cee-bb16-e4c83412801e"
   },
   {
+    "id": "fa0555a6-0f59-563c-a68b-7a063ba4424b",
+    "name": "EC2-F1-E1",
+    "lat": 43.4747303,
+    "lng": -80.541207,
+    "floor": 1,
+    "building_id": "fb1405f8-2ae9-4cee-bb16-e4c83412801e"
+  },
+  {
+    "id": "050ab9da-0f14-5220-9222-5fa46e5a709f",
+    "name": "EC2-F1-E2",
+    "lat": 43.4743259,
+    "lng": -80.5414244,
+    "floor": 1,
+    "building_id": "fb1405f8-2ae9-4cee-bb16-e4c83412801e"
+  },
+  {
     "id": "8313a914-061f-4844-834e-2b98272fc253",
     "name": "EC3-F1",
     "lat": 43.4757,
     "lng": -80.5422,
+    "floor": 1,
+    "building_id": "dea3b7d4-674a-41a5-ac89-5d0a55a81a54"
+  },
+  {
+    "id": "ed52a268-d445-5dc7-9140-1397fc38a1da",
+    "name": "EC3-F1-E1",
+    "lat": 43.4758101,
+    "lng": -80.5422252,
+    "floor": 1,
+    "building_id": "dea3b7d4-674a-41a5-ac89-5d0a55a81a54"
+  },
+  {
+    "id": "f1ba4856-6738-5a3b-a520-430a966f0d50",
+    "name": "EC3-F1-E2",
+    "lat": 43.4757776,
+    "lng": -80.5420013,
     "floor": 1,
     "building_id": "dea3b7d4-674a-41a5-ac89-5d0a55a81a54"
   },
@@ -448,10 +968,42 @@
     "building_id": "1fbbeaaf-def4-487b-90e7-5aeed8273465"
   },
   {
+    "id": "44bafbd5-9a39-5b61-a313-cf8d0bcde826",
+    "name": "EC4-F1-E1",
+    "lat": 43.4749235,
+    "lng": -80.5398162,
+    "floor": 1,
+    "building_id": "1fbbeaaf-def4-487b-90e7-5aeed8273465"
+  },
+  {
+    "id": "238d1a62-40b0-5d00-b2c6-351b6f505657",
+    "name": "EC4-F1-E2",
+    "lat": 43.4750469,
+    "lng": -80.5393962,
+    "floor": 1,
+    "building_id": "1fbbeaaf-def4-487b-90e7-5aeed8273465"
+  },
+  {
     "id": "0f0a219c-25fc-4c66-91e8-148e808e7b5b",
     "name": "EC5-F1",
     "lat": 43.4755,
     "lng": -80.5407,
+    "floor": 1,
+    "building_id": "5dff9033-80bf-4b9b-89ae-835ed55d69a1"
+  },
+  {
+    "id": "7cee66cf-fd69-5ba5-b6c1-465f24ba4376",
+    "name": "EC5-F1-E1",
+    "lat": 43.4755473,
+    "lng": -80.5406267,
+    "floor": 1,
+    "building_id": "5dff9033-80bf-4b9b-89ae-835ed55d69a1"
+  },
+  {
+    "id": "8186fc38-941b-5508-88c4-0d7776f4d2d6",
+    "name": "EC5-F1-E2",
+    "lat": 43.4754125,
+    "lng": -80.540925,
     "floor": 1,
     "building_id": "5dff9033-80bf-4b9b-89ae-835ed55d69a1"
   },
@@ -464,10 +1016,50 @@
     "building_id": "9e61be57-5d4b-463f-9677-4ae682fac5fd"
   },
   {
+    "id": "fceda30b-8847-5564-ad3a-ce79838fb103",
+    "name": "ECH-F1-E1",
+    "lat": 43.4738153,
+    "lng": -80.5385435,
+    "floor": 1,
+    "building_id": "9e61be57-5d4b-463f-9677-4ae682fac5fd"
+  },
+  {
+    "id": "639746fd-45de-5ba1-b1ac-3b2586819951",
+    "name": "ECH-F1-E2",
+    "lat": 43.4733913,
+    "lng": -80.538681,
+    "floor": 1,
+    "building_id": "9e61be57-5d4b-463f-9677-4ae682fac5fd"
+  },
+  {
     "id": "19fb22b8-a675-413e-8589-6d379d4c9d73",
     "name": "EIT-F1",
     "lat": 43.4716,
     "lng": -80.542,
+    "floor": 1,
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839"
+  },
+  {
+    "id": "96f7432d-7ce3-5382-bc88-86a8fc9535b7",
+    "name": "EIT-F1-E1",
+    "lat": 43.4718076,
+    "lng": -80.542175,
+    "floor": 1,
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839"
+  },
+  {
+    "id": "7e3a7ef4-34dd-5ac1-b83f-3bdf56987594",
+    "name": "EIT-F1-E2",
+    "lat": 43.4714405,
+    "lng": -80.5420384,
+    "floor": 1,
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839"
+  },
+  {
+    "id": "48b6fdc0-5c51-4143-a470-219fc7e877c5",
+    "name": "EIT-F1-P1",
+    "lat": 43.471326,
+    "lng": -80.541938,
     "floor": 1,
     "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839"
   },
@@ -480,10 +1072,34 @@
     "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839"
   },
   {
+    "id": "b710c81e-0e5d-4224-924f-782ddada0d91",
+    "name": "EIT-F2-P1",
+    "lat": 43.471326,
+    "lng": -80.541938,
+    "floor": 2,
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839"
+  },
+  {
     "id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
     "name": "EIT-F3",
     "lat": 43.4716,
     "lng": -80.542,
+    "floor": 3,
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839"
+  },
+  {
+    "id": "0454119d-349b-4875-a5cd-744c3660bdaf",
+    "name": "EIT-F3-P1",
+    "lat": 43.471326,
+    "lng": -80.541938,
+    "floor": 3,
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839"
+  },
+  {
+    "id": "a01b4bab-9833-465e-9b54-2962020f7c56",
+    "name": "EIT-F3-P2",
+    "lat": 43.471834,
+    "lng": -80.541362,
     "floor": 3,
     "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839"
   },
@@ -512,10 +1128,50 @@
     "building_id": "abbcc8f1-4512-4aae-8a08-a50db818ca3a"
   },
   {
+    "id": "0371b3fd-5233-53e1-b0b8-cbc0ab97f1dd",
+    "name": "ERC-F1-E1",
+    "lat": 43.4736737,
+    "lng": -80.5445529,
+    "floor": 1,
+    "building_id": "abbcc8f1-4512-4aae-8a08-a50db818ca3a"
+  },
+  {
+    "id": "f62c91c0-70dc-547f-be04-75cdc59c15f3",
+    "name": "ERC-F1-E2",
+    "lat": 43.473548,
+    "lng": -80.5441069,
+    "floor": 1,
+    "building_id": "abbcc8f1-4512-4aae-8a08-a50db818ca3a"
+  },
+  {
     "id": "22422fc7-2825-47c7-8741-41ee500b339d",
     "name": "ESC-F1",
     "lat": 43.4715,
     "lng": -80.5428,
+    "floor": 1,
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c"
+  },
+  {
+    "id": "4c221130-d215-5c8a-90aa-a8f79149f4e5",
+    "name": "ESC-F1-E1",
+    "lat": 43.4716027,
+    "lng": -80.5427133,
+    "floor": 1,
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c"
+  },
+  {
+    "id": "ae827c1f-eb7a-5162-96f5-60d44d889132",
+    "name": "ESC-F1-E2",
+    "lat": 43.471444,
+    "lng": -80.5429887,
+    "floor": 1,
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c"
+  },
+  {
+    "id": "740ee190-f3e7-43f4-9986-44974d194285",
+    "name": "ESC-F1-P1",
+    "lat": 43.47112,
+    "lng": -80.542579,
     "floor": 1,
     "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c"
   },
@@ -528,10 +1184,42 @@
     "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c"
   },
   {
+    "id": "84ae98be-d660-42bb-81bb-011c3010cd3e",
+    "name": "ESC-F2-P1",
+    "lat": 43.47112,
+    "lng": -80.542579,
+    "floor": 2,
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c"
+  },
+  {
+    "id": "d861e1e5-a19d-43a8-82ef-43444902fc47",
+    "name": "ESC-F2-P2",
+    "lat": 43.471727,
+    "lng": -80.542992,
+    "floor": 2,
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c"
+  },
+  {
     "id": "8565292e-6809-4fe9-a6ec-514a18d198a4",
     "name": "ESC-F3",
     "lat": 43.4715,
     "lng": -80.5428,
+    "floor": 3,
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c"
+  },
+  {
+    "id": "821a789f-cbda-4c9a-a06e-b7a74f713fd1",
+    "name": "ESC-F3-P1",
+    "lat": 43.47112,
+    "lng": -80.542579,
+    "floor": 3,
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c"
+  },
+  {
+    "id": "ba39d607-533e-4871-9e67-393546a96839",
+    "name": "ESC-F3-P2",
+    "lat": 43.47171,
+    "lng": -80.542982,
     "floor": 3,
     "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c"
   },
@@ -544,6 +1232,30 @@
     "building_id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b"
   },
   {
+    "id": "2fec5739-c8d3-4f97-a456-80f5e8af8d0b",
+    "name": "EV1-F1-P1",
+    "lat": 43.468418,
+    "lng": -80.542185,
+    "floor": 1,
+    "building_id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b"
+  },
+  {
+    "id": "93ba84bd-af47-4bab-92bf-a445d7d1ba66",
+    "name": "EV1-F1-P3",
+    "lat": 43.4682055,
+    "lng": -80.5427425,
+    "floor": 1,
+    "building_id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b"
+  },
+  {
+    "id": "3e1c5f83-7983-4dda-9683-c37ff03f21d7",
+    "name": "EV1-F1-P4",
+    "lat": 43.46822,
+    "lng": -80.54215,
+    "floor": 1,
+    "building_id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b"
+  },
+  {
     "id": "a8699434-0768-4e1d-b382-a7274a2d77b5",
     "name": "EV1-F2",
     "lat": 43.4684,
@@ -552,10 +1264,50 @@
     "building_id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b"
   },
   {
+    "id": "7c8dd83c-e102-5d54-90f7-a687e2fdf052",
+    "name": "EV1-F2-E1",
+    "lat": 43.4682777,
+    "lng": -80.5424739,
+    "floor": 2,
+    "building_id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b"
+  },
+  {
+    "id": "334dc00d-0a71-5ea4-b5c5-cc027c560bce",
+    "name": "EV1-F2-E2",
+    "lat": 43.4684213,
+    "lng": -80.5426206,
+    "floor": 2,
+    "building_id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b"
+  },
+  {
     "id": "bcaa31a3-7711-4857-9774-e6e4c37df939",
     "name": "EV2-F1",
     "lat": 43.4681,
     "lng": -80.5429,
+    "floor": 1,
+    "building_id": "490229fd-a514-4b12-ab1e-f33f32080983"
+  },
+  {
+    "id": "34e820f6-f43e-5386-acc7-e5b794b69736",
+    "name": "EV2-F1-E1",
+    "lat": 43.4681407,
+    "lng": -80.5426841,
+    "floor": 1,
+    "building_id": "490229fd-a514-4b12-ab1e-f33f32080983"
+  },
+  {
+    "id": "8ce11ba1-d03e-47e7-a865-d2e8c5915a67",
+    "name": "EV2-F1-P1",
+    "lat": 43.468011,
+    "lng": -80.542885,
+    "floor": 1,
+    "building_id": "490229fd-a514-4b12-ab1e-f33f32080983"
+  },
+  {
+    "id": "a2e2cefd-2069-42bd-8e25-03ca10a7cf32",
+    "name": "EV2-F1-P2",
+    "lat": 43.46791,
+    "lng": -80.542976,
     "floor": 1,
     "building_id": "490229fd-a514-4b12-ab1e-f33f32080983"
   },
@@ -576,6 +1328,22 @@
     "building_id": "7720dfaf-9b0c-409d-83b6-3dc24007556d"
   },
   {
+    "id": "13409c19-9352-5f57-9fa8-7ed2526a3b64",
+    "name": "EV3-F1-E1",
+    "lat": 43.4681491,
+    "lng": -80.5435322,
+    "floor": 1,
+    "building_id": "7720dfaf-9b0c-409d-83b6-3dc24007556d"
+  },
+  {
+    "id": "5cb6276c-3616-4e31-8602-a5b1e91efcdd",
+    "name": "EV3-F1-P1",
+    "lat": 43.468055,
+    "lng": -80.543238,
+    "floor": 1,
+    "building_id": "7720dfaf-9b0c-409d-83b6-3dc24007556d"
+  },
+  {
     "id": "c59c607f-4ece-4b0c-8777-36e94eb81528",
     "name": "EV3-F2",
     "lat": 43.4682,
@@ -592,10 +1360,50 @@
     "building_id": "a39857c0-a0e5-4928-8b28-e85c74b8345c"
   },
   {
+    "id": "7a52d0f8-6b7c-5a72-8f64-f31889ef931e",
+    "name": "EXP-F1-E1",
+    "lat": 43.4734851,
+    "lng": -80.545985,
+    "floor": 1,
+    "building_id": "a39857c0-a0e5-4928-8b28-e85c74b8345c"
+  },
+  {
+    "id": "53f1fa1e-b344-5a4f-8803-3529edd09acc",
+    "name": "EXP-F1-E2",
+    "lat": 43.4735325,
+    "lng": -80.546547,
+    "floor": 1,
+    "building_id": "a39857c0-a0e5-4928-8b28-e85c74b8345c"
+  },
+  {
+    "id": "512bf096-7014-4c7e-8f27-a6914f43c665",
+    "name": "EXP-F1-P1",
+    "lat": 43.473401,
+    "lng": -80.545835,
+    "floor": 1,
+    "building_id": "a39857c0-a0e5-4928-8b28-e85c74b8345c"
+  },
+  {
     "id": "15bfcb6b-2464-4919-86f0-7c0fa3951eff",
     "name": "FED-F1",
     "lat": 43.4732,
     "lng": -80.5486,
+    "floor": 1,
+    "building_id": "6a793695-4342-4af5-a146-08c761f548ea"
+  },
+  {
+    "id": "a280e2ae-e3b7-5b34-a0b4-27f26a681d88",
+    "name": "FED-F1-E1",
+    "lat": 43.4729976,
+    "lng": -80.548472,
+    "floor": 1,
+    "building_id": "6a793695-4342-4af5-a146-08c761f548ea"
+  },
+  {
+    "id": "ff76d409-e69e-597b-8d37-65b049f9afbc",
+    "name": "FED-F1-E2",
+    "lat": 43.4734014,
+    "lng": -80.5487896,
     "floor": 1,
     "building_id": "6a793695-4342-4af5-a146-08c761f548ea"
   },
@@ -608,6 +1416,14 @@
     "building_id": "a7077511-91e0-4632-9e56-b34e461c8e44"
   },
   {
+    "id": "0e39b94a-818c-51f8-b341-49717c966c12",
+    "name": "GH-F1-E1",
+    "lat": 43.46966,
+    "lng": -80.5409316,
+    "floor": 1,
+    "building_id": "a7077511-91e0-4632-9e56-b34e461c8e44"
+  },
+  {
     "id": "e4edff0a-a31d-4c8d-b41b-a23f78076b02",
     "name": "GSC-F1",
     "lat": 43.473442,
@@ -616,10 +1432,50 @@
     "building_id": "50e2bfd8-633c-4a63-94e8-640051253642"
   },
   {
+    "id": "07ed03e2-b137-5529-b7e3-6509bfb1a679",
+    "name": "GSC-F1-E1",
+    "lat": 43.4735502,
+    "lng": -80.5429821,
+    "floor": 1,
+    "building_id": "50e2bfd8-633c-4a63-94e8-640051253642"
+  },
+  {
+    "id": "e9b428c3-02f0-4d9e-b14d-5372caeaca57",
+    "name": "HH-F0",
+    "lat": 43.4678,
+    "lng": -80.5415,
+    "floor": 0,
+    "building_id": "54327f84-281d-4d77-ac8c-f67b97b230cc"
+  },
+  {
+    "id": "cb67982a-5a6d-48c9-9c25-c0fceabb9530",
+    "name": "HH-F0-P1",
+    "lat": 43.46802,
+    "lng": -80.54185,
+    "floor": 0,
+    "building_id": "54327f84-281d-4d77-ac8c-f67b97b230cc"
+  },
+  {
     "id": "196f41db-ab94-47fb-9409-ea5bceedd9ce",
     "name": "HH-F1",
     "lat": 43.4678,
     "lng": -80.5415,
+    "floor": 1,
+    "building_id": "54327f84-281d-4d77-ac8c-f67b97b230cc"
+  },
+  {
+    "id": "8cd678a8-65f4-5058-bee4-158b0464ebaf",
+    "name": "HH-F1-E1",
+    "lat": 43.4675998,
+    "lng": -80.5415451,
+    "floor": 1,
+    "building_id": "54327f84-281d-4d77-ac8c-f67b97b230cc"
+  },
+  {
+    "id": "1c0d8501-1316-53db-a8fc-d0f2ba999788",
+    "name": "HH-F1-E2",
+    "lat": 43.4681051,
+    "lng": -80.5413617,
     "floor": 1,
     "building_id": "54327f84-281d-4d77-ac8c-f67b97b230cc"
   },
@@ -640,10 +1496,34 @@
     "building_id": "05495ac1-ecae-4112-a2ad-725df5126261"
   },
   {
+    "id": "eae625c6-ee87-5adb-8112-159bde454008",
+    "name": "HS-F1-E1",
+    "lat": 43.4704515,
+    "lng": -80.5461318,
+    "floor": 1,
+    "building_id": "05495ac1-ecae-4112-a2ad-725df5126261"
+  },
+  {
     "id": "2f1c9c8c-7d92-48c8-bbb5-cc1ecc920dee",
     "name": "LHI-F1",
     "lat": 43.473168,
     "lng": -80.545962,
+    "floor": 1,
+    "building_id": "3fb749bc-d00a-481b-905b-e9b00f854d8b"
+  },
+  {
+    "id": "0972cb4e-0626-5581-9986-8ceedaca4505",
+    "name": "LHI-F1-E1",
+    "lat": 43.4733042,
+    "lng": -80.5459087,
+    "floor": 1,
+    "building_id": "3fb749bc-d00a-481b-905b-e9b00f854d8b"
+  },
+  {
+    "id": "b70c089d-2194-5866-9daa-7afe62e32110",
+    "name": "LHI-F1-E2",
+    "lat": 43.4731327,
+    "lng": -80.5460318,
     "floor": 1,
     "building_id": "3fb749bc-d00a-481b-905b-e9b00f854d8b"
   },
@@ -656,10 +1536,42 @@
     "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f"
   },
   {
+    "id": "b564a71a-1914-5815-8664-b98d76987597",
+    "name": "LIB-F1-E1",
+    "lat": 43.4695158,
+    "lng": -80.5421459,
+    "floor": 1,
+    "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f"
+  },
+  {
+    "id": "d2cfb12f-1a04-5a02-8fc6-e702b8c8fb2c",
+    "name": "LIB-F1-E2",
+    "lat": 43.4700224,
+    "lng": -80.5421338,
+    "floor": 1,
+    "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f"
+  },
+  {
     "id": "f2b5bbef-c043-4c69-9922-699d8d61cd09",
     "name": "M3-F1",
     "lat": 43.4732,
     "lng": -80.5441,
+    "floor": 1,
+    "building_id": "c072e191-cfe9-4cfe-9837-9c55f39c199d"
+  },
+  {
+    "id": "2bc0c2f4-4e98-5b48-9d21-6b16c33867a2",
+    "name": "M3-F1-E1",
+    "lat": 43.4733201,
+    "lng": -80.5443283,
+    "floor": 1,
+    "building_id": "c072e191-cfe9-4cfe-9837-9c55f39c199d"
+  },
+  {
+    "id": "7944fa42-03e8-50af-8fbb-88252dde374c",
+    "name": "M3-F1-E2",
+    "lat": 43.4730093,
+    "lng": -80.5439262,
     "floor": 1,
     "building_id": "c072e191-cfe9-4cfe-9837-9c55f39c199d"
   },
@@ -672,10 +1584,34 @@
     "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f"
   },
   {
+    "id": "e0024903-e90d-427b-bd57-e787b886ac07",
+    "name": "MC-F1-P1",
+    "lat": 43.471984,
+    "lng": -80.543545,
+    "floor": 1,
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f"
+  },
+  {
     "id": "ac6cdb04-f9c4-4871-be0d-10778d4c98a2",
     "name": "MC-F2",
     "lat": 43.4722,
     "lng": -80.5439,
+    "floor": 2,
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f"
+  },
+  {
+    "id": "e2b899cf-5c7b-544f-8cb4-fd48db2868af",
+    "name": "MC-F2-E1",
+    "lat": 43.4720512,
+    "lng": -80.5438123,
+    "floor": 2,
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f"
+  },
+  {
+    "id": "d67676bd-d7fc-5e1e-a946-15d1e07edb56",
+    "name": "MC-F2-E2",
+    "lat": 43.4721798,
+    "lng": -80.5444088,
     "floor": 2,
     "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f"
   },
@@ -688,10 +1624,42 @@
     "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f"
   },
   {
+    "id": "74c49e3d-4b7b-4b1b-b266-0af84b9d777c",
+    "name": "MC-F3-P1",
+    "lat": 43.471745,
+    "lng": -80.544052,
+    "floor": 3,
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f"
+  },
+  {
+    "id": "1a202cea-18a7-46f4-ad62-8ec3683e39a1",
+    "name": "MC-F3-P2",
+    "lat": 43.472319,
+    "lng": -80.544379,
+    "floor": 3,
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f"
+  },
+  {
     "id": "4af268dc-7403-44e0-b041-980166ddb703",
     "name": "MHR-F1",
     "lat": 43.4658,
     "lng": -80.542574,
+    "floor": 1,
+    "building_id": "513fc6b4-c122-4b83-9959-5563750f7405"
+  },
+  {
+    "id": "90ad66c0-b1a1-5f4e-aaaf-746d90d3c4e9",
+    "name": "MHR-F1-E1",
+    "lat": 43.4657813,
+    "lng": -80.5427062,
+    "floor": 1,
+    "building_id": "513fc6b4-c122-4b83-9959-5563750f7405"
+  },
+  {
+    "id": "00bc92dd-754d-5d42-bf39-66065867cb39",
+    "name": "MHR-F1-E2",
+    "lat": 43.465675,
+    "lng": -80.5424521,
     "floor": 1,
     "building_id": "513fc6b4-c122-4b83-9959-5563750f7405"
   },
@@ -704,6 +1672,22 @@
     "building_id": "aef344ee-1251-4863-8a33-ae40f9bfaade"
   },
   {
+    "id": "ebb73f53-f5d0-5306-acf8-f336afdb697a",
+    "name": "MKV-F1-E1",
+    "lat": 43.4710905,
+    "lng": -80.5523983,
+    "floor": 1,
+    "building_id": "aef344ee-1251-4863-8a33-ae40f9bfaade"
+  },
+  {
+    "id": "15c3854f-78c1-5cb6-8439-6b4b8640812a",
+    "name": "MKV-F1-E2",
+    "lat": 43.471172,
+    "lng": -80.551936,
+    "floor": 1,
+    "building_id": "aef344ee-1251-4863-8a33-ae40f9bfaade"
+  },
+  {
     "id": "7b71e797-d312-404a-b9ee-4a7dc08afe40",
     "name": "ML-F1",
     "lat": 43.469,
@@ -712,10 +1696,34 @@
     "building_id": "8c89408e-37cd-45fd-abd0-36025288ef99"
   },
   {
+    "id": "ac3bbfbf-9912-476b-8e4d-655e75ea0db5",
+    "name": "ML-F1-P1",
+    "lat": 43.468788,
+    "lng": -80.542472,
+    "floor": 1,
+    "building_id": "8c89408e-37cd-45fd-abd0-36025288ef99"
+  },
+  {
     "id": "a845e22e-8fad-47dd-abfa-14d0aef224db",
     "name": "ML-F2",
     "lat": 43.469,
     "lng": -80.5428,
+    "floor": 2,
+    "building_id": "8c89408e-37cd-45fd-abd0-36025288ef99"
+  },
+  {
+    "id": "39b03765-535b-5329-8a7c-193bddddc41e",
+    "name": "ML-F2-E1",
+    "lat": 43.4690263,
+    "lng": -80.5426877,
+    "floor": 2,
+    "building_id": "8c89408e-37cd-45fd-abd0-36025288ef99"
+  },
+  {
+    "id": "0b87f873-4c87-5f71-846e-830e87cc0909",
+    "name": "ML-F2-E2",
+    "lat": 43.4692215,
+    "lng": -80.542958,
     "floor": 2,
     "building_id": "8c89408e-37cd-45fd-abd0-36025288ef99"
   },
@@ -736,6 +1744,14 @@
     "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8"
   },
   {
+    "id": "13c6a94e-85b0-5040-bf05-d76158c00811",
+    "name": "NH-F1-E1",
+    "lat": 43.4699947,
+    "lng": -80.5437742,
+    "floor": 1,
+    "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8"
+  },
+  {
     "id": "28c97fc5-6b02-4cce-b8b0-a37bdda8792c",
     "name": "NH-F4",
     "lat": 43.47,
@@ -744,44 +1760,12 @@
     "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8"
   },
   {
-    "id": "daf5f567-084d-4571-a7a3-0fc341f4939a",
-    "name": "NORTHEAST_OF_LIB",
-    "lat": 43.470226,
-    "lng": -80.542113,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "84709db4-88cf-4bb1-b738-79e3f27d00ea",
-    "name": "NORTHEAST_OF_STJ",
-    "lat": 43.47023,
-    "lng": -80.544854,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "b4ecf539-e13f-427d-80e4-20a55b322920",
-    "name": "NORTH_OF_DC",
-    "lat": 43.473374,
-    "lng": -80.542413,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "2f7b569e-9163-4cd1-9e05-b2a8de56fada",
-    "name": "NORTH_OF_RCH",
-    "lat": 43.470452,
-    "lng": -80.540924,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "c48a4180-9b85-4dd6-897f-1d9e566186e0",
-    "name": "NORTH_OF_SLC",
-    "lat": 43.472953,
-    "lng": -80.545632,
-    "floor": 1,
-    "building_id": null
+    "id": "88e273ff-6bf8-4838-ba04-8f1d3ab1179d",
+    "name": "NH-F4-P1",
+    "lat": 43.470184,
+    "lng": -80.54373,
+    "floor": 4,
+    "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8"
   },
   {
     "id": "c8852037-ecd0-4362-9f27-16146e083769",
@@ -792,10 +1776,4370 @@
     "building_id": "5c5e4632-c997-488c-9b1c-e8591c2622a0"
   },
   {
+    "id": "a5c88149-19b8-5af2-a334-121cf8333391",
+    "name": "OPT-F1-E1",
+    "lat": 43.475638,
+    "lng": -80.5456791,
+    "floor": 1,
+    "building_id": "5c5e4632-c997-488c-9b1c-e8591c2622a0"
+  },
+  {
+    "id": "d89e3ce9-56ca-502c-b277-4e054cc4179c",
+    "name": "OPT-F1-E2",
+    "lat": 43.4760786,
+    "lng": -80.5452985,
+    "floor": 1,
+    "building_id": "5c5e4632-c997-488c-9b1c-e8591c2622a0"
+  },
+  {
+    "id": "2ce43a27-7620-5a5a-8cf1-16c635769355",
+    "name": "OSM-10211377479",
+    "lat": 43.4729813,
+    "lng": -80.5484617,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2f2bf94f-1230-5cd1-a91d-240987438343",
+    "name": "OSM-10572039596",
+    "lat": 43.4717379,
+    "lng": -80.5368302,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f8bcde4a-8658-578a-9933-a3be77c310d9",
+    "name": "OSM-11292101136",
+    "lat": 43.4710488,
+    "lng": -80.5523909,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9f3d0bb1-6f6b-560c-8459-5a2d2d19280c",
+    "name": "OSM-11392560735",
+    "lat": 43.473431,
+    "lng": -80.5488174,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "24665a9e-fef8-5ae6-b9d3-e4e65767ebad",
+    "name": "OSM-114158636",
+    "lat": 43.4720445,
+    "lng": -80.5362661,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4b7cf6b5-e2bd-55a0-aded-86d79d835609",
+    "name": "OSM-1186769205",
+    "lat": 43.4718925,
+    "lng": -80.5349162,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "221a537f-8e32-578a-949f-0ef8a0a7a96e",
+    "name": "OSM-1186769214",
+    "lat": 43.4723123,
+    "lng": -80.5355454,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0b2c0f88-71ad-5079-a474-fad6a3c41533",
+    "name": "OSM-1186769226",
+    "lat": 43.4717903,
+    "lng": -80.5351856,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4ccc53f9-75df-5a57-a597-1c7a208f6214",
+    "name": "OSM-12173994821",
+    "lat": 43.4699641,
+    "lng": -80.5353855,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "dc43766a-2575-5fef-b494-23c042bdd102",
+    "name": "OSM-12173994825",
+    "lat": 43.4698733,
+    "lng": -80.5356722,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "cb6ccc2e-5f55-530d-8411-fd2a25a74ebf",
+    "name": "OSM-12331616219",
+    "lat": 43.4751127,
+    "lng": -80.5392154,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2602e9df-36b9-5a1d-884d-9efb57e1b303",
+    "name": "OSM-12508695873",
+    "lat": 43.4770178,
+    "lng": -80.539349,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1d109ea0-0f9b-50d0-98cc-8091fd2bb151",
+    "name": "OSM-12692286866",
+    "lat": 43.4706207,
+    "lng": -80.5366697,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1a03dd52-38c3-5e4c-b0ad-90e0243164a9",
+    "name": "OSM-12753775147",
+    "lat": 43.477356,
+    "lng": -80.5398099,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0c12cfbd-61b9-513a-954e-a4a98f70bd98",
+    "name": "OSM-12753775150",
+    "lat": 43.4774972,
+    "lng": -80.5394293,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "eb5054e4-e9fe-5602-b37a-7643bd3a4393",
+    "name": "OSM-1305387656",
+    "lat": 43.4718899,
+    "lng": -80.545487,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7f1ceaa0-21e0-53e6-8762-13fa9e5a9899",
+    "name": "OSM-13287692154",
+    "lat": 43.4702284,
+    "lng": -80.5336144,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "aaf04250-e3d8-50df-b303-adcdd7398e93",
+    "name": "OSM-13350672139",
+    "lat": 43.4737101,
+    "lng": -80.5369208,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "15d49bb7-362a-584d-9907-ae33d09134dd",
+    "name": "OSM-13636853977",
+    "lat": 43.4726532,
+    "lng": -80.5452492,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4e11cade-3e6e-5c5d-9ab5-401c1753d80d",
+    "name": "OSM-13647854017",
+    "lat": 43.4720415,
+    "lng": -80.5506543,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9523426d-02e4-53fb-a8e5-ac6642c26482",
+    "name": "OSM-13647854026",
+    "lat": 43.4723148,
+    "lng": -80.5511177,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f93d40a5-f8a1-5dfe-9fa8-810121f93e3e",
+    "name": "OSM-13647854029",
+    "lat": 43.4721057,
+    "lng": -80.5517207,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "cf178ca1-9586-5e4e-9521-7d3d0d1ffe41",
+    "name": "OSM-13706834205",
+    "lat": 43.4708316,
+    "lng": -80.5530551,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ee827641-a60b-5ff1-9879-cfe028649c2e",
+    "name": "OSM-13706834206",
+    "lat": 43.4706418,
+    "lng": -80.5529286,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e79c9997-8b9a-5d5b-88c5-bc5fa650bc72",
+    "name": "OSM-13996432368",
+    "lat": 43.4704602,
+    "lng": -80.5541382,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "20aca151-6046-52ee-851c-c6089b4cff73",
+    "name": "OSM-1435922168",
+    "lat": 43.4679673,
+    "lng": -80.5459667,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3f9f8aca-047d-5a11-8c35-a4be6d6a98e0",
+    "name": "OSM-1435922172",
+    "lat": 43.4675248,
+    "lng": -80.5462936,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "fd9c46c5-9408-517e-bbe5-96952611869b",
+    "name": "OSM-1435922175",
+    "lat": 43.46711,
+    "lng": -80.5450383,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2e0b2b95-b40d-53ef-9b56-c5966e84ac4d",
+    "name": "OSM-1435922196",
+    "lat": 43.4680058,
+    "lng": -80.5467962,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a9caca14-85ba-50f6-82d6-e909a8855fdd",
+    "name": "OSM-1435922197",
+    "lat": 43.4688237,
+    "lng": -80.5471528,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "90043f33-3472-574e-a543-3e46c7e1c3fd",
+    "name": "OSM-1435922200",
+    "lat": 43.4691823,
+    "lng": -80.5470502,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "bb02f76a-5122-5063-8b89-941e723cd5c9",
+    "name": "OSM-1435922211",
+    "lat": 43.4668535,
+    "lng": -80.5462546,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0e410c47-917f-5b0d-abbf-7b2d835ba9b3",
+    "name": "OSM-1435922217",
+    "lat": 43.468031,
+    "lng": -80.5462613,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "75abe743-d817-539c-b5ce-f4ef49d8fe06",
+    "name": "OSM-1435922229",
+    "lat": 43.4669037,
+    "lng": -80.5454085,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "fd16b39b-0800-5cca-bb80-7b3db9b09b5d",
+    "name": "OSM-1435922265",
+    "lat": 43.4666775,
+    "lng": -80.5449969,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "91128912-42c3-5d89-a657-a638f8685f97",
+    "name": "OSM-1435922283",
+    "lat": 43.4689846,
+    "lng": -80.5469749,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b4bb9744-0e90-5a29-a856-6de2c709e533",
+    "name": "OSM-1435922317",
+    "lat": 43.4681747,
+    "lng": -80.5451742,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0f9bb7ff-1212-526f-804d-f910dd7e9a0f",
+    "name": "OSM-1435922343",
+    "lat": 43.4680352,
+    "lng": -80.5456852,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a697a7a6-ecc4-593e-ae3f-f4b82a16f8da",
+    "name": "OSM-1435922345",
+    "lat": 43.4683026,
+    "lng": -80.5449549,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7a0f3adc-51e0-5412-adf1-382d2736c85a",
+    "name": "OSM-1435948585",
+    "lat": 43.4693428,
+    "lng": -80.5437911,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2d35ccee-84bd-50da-9413-b12c85ad0b8d",
+    "name": "OSM-1435948629",
+    "lat": 43.4680193,
+    "lng": -80.5406961,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "50a19b30-af5a-5a53-8371-41d8745f917e",
+    "name": "OSM-1435948631",
+    "lat": 43.4681894,
+    "lng": -80.5405242,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "02d40a6f-0d50-56cb-b28a-92d179d30d08",
+    "name": "OSM-1435948649",
+    "lat": 43.4679713,
+    "lng": -80.5404331,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2103a9ec-d0a6-541e-809d-69bfd0f7e026",
+    "name": "OSM-1435948740",
+    "lat": 43.4697053,
+    "lng": -80.5431369,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d1d317c8-ae6c-5a94-97e4-8af39d2273f9",
+    "name": "OSM-1435948782",
+    "lat": 43.4687899,
+    "lng": -80.548316,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f48a52b3-a524-59e8-a130-1f0fb9efefdb",
+    "name": "OSM-1435948799",
+    "lat": 43.468626,
+    "lng": -80.5407747,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "49d1b8e2-3af9-5bef-a148-21172e6d8618",
+    "name": "OSM-1435948800",
+    "lat": 43.4693647,
+    "lng": -80.5425696,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d8f13261-2975-535a-9723-4e37127de47e",
+    "name": "OSM-1435948814",
+    "lat": 43.4693777,
+    "lng": -80.5403552,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "850c8838-8da0-52af-948a-3dd46a6a8341",
+    "name": "OSM-1435969022",
+    "lat": 43.4672696,
+    "lng": -80.5410767,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "91e83fb3-3750-55f4-ac53-adaea46a2af7",
+    "name": "OSM-1435969024",
+    "lat": 43.465942,
+    "lng": -80.5413422,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "29f887dd-1f7b-5056-ac4b-ec88eeec2387",
+    "name": "OSM-1435969028",
+    "lat": 43.4654475,
+    "lng": -80.5413557,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2157c1ff-4210-5300-8884-0685823f72fe",
+    "name": "OSM-1435969047",
+    "lat": 43.4667732,
+    "lng": -80.5430401,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "eec3f597-42ab-5e2e-be65-dea1deafb997",
+    "name": "OSM-1435969050",
+    "lat": 43.4663232,
+    "lng": -80.5426525,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0c6b0a4a-76f4-5301-8b34-267f30624c74",
+    "name": "OSM-1435969065",
+    "lat": 43.4673319,
+    "lng": -80.5413449,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "47852f93-d509-5f21-b5b5-b35836293f59",
+    "name": "OSM-1435969068",
+    "lat": 43.4659226,
+    "lng": -80.5423476,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "27c34422-1f62-5140-9a8f-6f704ec4847e",
+    "name": "OSM-1435969071",
+    "lat": 43.4661419,
+    "lng": -80.5424426,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d7155641-6f01-50a1-9611-b5afbf33bf95",
+    "name": "OSM-1435969084",
+    "lat": 43.4662842,
+    "lng": -80.5415407,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e4443e5a-b97d-57f0-90e9-adb40008fcd2",
+    "name": "OSM-1435969100",
+    "lat": 43.4656305,
+    "lng": -80.5420423,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d6c72471-04e2-55e9-aae3-bfb35cbf7e6b",
+    "name": "OSM-1435969105",
+    "lat": 43.4655546,
+    "lng": -80.5423347,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "725fd4ff-55f4-5f7d-9dd6-1fd67944e103",
+    "name": "OSM-1435969111",
+    "lat": 43.465684,
+    "lng": -80.5411526,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f0b824c8-723a-5b82-8f55-e49d249239bd",
+    "name": "OSM-1435969123",
+    "lat": 43.4662125,
+    "lng": -80.5421023,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3d9a136c-4727-5d86-9f6d-bf075dce037c",
+    "name": "OSM-1435969164",
+    "lat": 43.467185,
+    "lng": -80.543482,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5b33b9ef-db3e-52a7-a61c-89c26ec11f90",
+    "name": "OSM-1435969188",
+    "lat": 43.4659183,
+    "lng": -80.540733,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b94b0836-8d48-5210-988d-b55989985998",
+    "name": "OSM-1435992349",
+    "lat": 43.468058,
+    "lng": -80.5438313,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9bee7b68-09be-5ddf-bc6f-da4c938c2673",
+    "name": "OSM-1435992363",
+    "lat": 43.4717877,
+    "lng": -80.5479083,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a78a04ff-5c30-5f52-ba73-e9d1ecba9ae0",
+    "name": "OSM-1435992379",
+    "lat": 43.4713049,
+    "lng": -80.5463553,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "fc98d533-54f0-5946-875c-a03553728b3b",
+    "name": "OSM-1435992411",
+    "lat": 43.4707691,
+    "lng": -80.5401023,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "451977da-67a9-5577-a324-a60b4cfc4977",
+    "name": "OSM-1436009997",
+    "lat": 43.4716996,
+    "lng": -80.5511524,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "cc13fa15-d215-5791-8089-e98140f9756a",
+    "name": "OSM-1436010002",
+    "lat": 43.4714788,
+    "lng": -80.548276,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2f98c291-9938-5b71-b94f-4de448961c88",
+    "name": "OSM-1436010003",
+    "lat": 43.4706282,
+    "lng": -80.5510211,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "193ef02d-a87d-55e8-ab61-785c29c40027",
+    "name": "OSM-1436010009",
+    "lat": 43.4709409,
+    "lng": -80.5503679,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ab86b7f5-04e6-54b1-aba6-2ca3b6f03052",
+    "name": "OSM-1436010017",
+    "lat": 43.471011,
+    "lng": -80.5499843,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8dc7bdfa-80c5-57c4-b794-7534ff924556",
+    "name": "OSM-1436010038",
+    "lat": 43.4711278,
+    "lng": -80.5496303,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "464520d2-9385-5bf5-8a2e-3c897187dbcc",
+    "name": "OSM-1436010040",
+    "lat": 43.4709448,
+    "lng": -80.551143,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5646bf88-14bb-5726-aaff-472dce396d7c",
+    "name": "OSM-1436010050",
+    "lat": 43.4719484,
+    "lng": -80.5520866,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8f299fe5-28fc-5045-b782-576081d83193",
+    "name": "OSM-1436010052",
+    "lat": 43.4682707,
+    "lng": -80.5440989,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f35f2360-1945-5bab-a6b5-219531b4719b",
+    "name": "OSM-1436010059",
+    "lat": 43.4720016,
+    "lng": -80.548316,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3916e394-b1a9-56d4-bc80-90f5b9439123",
+    "name": "OSM-1436010061",
+    "lat": 43.4712014,
+    "lng": -80.5514536,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "66fe4c3f-b5be-50e0-897b-7045275e7897",
+    "name": "OSM-1436010067",
+    "lat": 43.4728743,
+    "lng": -80.5456864,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9bd9eaf1-26ad-5b46-b0f3-866849351428",
+    "name": "OSM-1436010089",
+    "lat": 43.4716479,
+    "lng": -80.5462273,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b58ea9d6-f4aa-54ff-a6de-42ccdb622a01",
+    "name": "OSM-1436010097",
+    "lat": 43.472622,
+    "lng": -80.5441321,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1973e75a-a6e8-5a03-9b29-181f1a08f454",
+    "name": "OSM-1436010099",
+    "lat": 43.4724534,
+    "lng": -80.5508312,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "14fc91ff-8bd7-5ce9-83ca-7dbc68706b7f",
+    "name": "OSM-1436010103",
+    "lat": 43.4721361,
+    "lng": -80.5503867,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5bd921fa-c4ce-57a0-af56-14e8a3247c29",
+    "name": "OSM-1436010105",
+    "lat": 43.4724393,
+    "lng": -80.5493812,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "adb00bb2-df1f-584f-9b97-baeaec52c657",
+    "name": "OSM-1436010106",
+    "lat": 43.4714958,
+    "lng": -80.5517646,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "87520965-04fd-5d82-ac4c-2239934c1a9f",
+    "name": "OSM-1436010108",
+    "lat": 43.4716041,
+    "lng": -80.5532425,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "80764265-c302-52c9-980e-8e63f9edf753",
+    "name": "OSM-1436010113",
+    "lat": 43.4720329,
+    "lng": -80.5487031,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b945a893-d9f7-5df9-8ce4-b433cbf411a5",
+    "name": "OSM-1436010134",
+    "lat": 43.4711798,
+    "lng": -80.5501594,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e080cfc3-358b-528a-9717-30b80223ef09",
+    "name": "OSM-1436010139",
+    "lat": 43.4718934,
+    "lng": -80.5509524,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0d87799e-257c-5534-b471-704137d84e3d",
+    "name": "OSM-1436010140",
+    "lat": 43.4704358,
+    "lng": -80.5506414,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d8a30834-105f-5fa3-b2d4-4b49380f203b",
+    "name": "OSM-1436010169",
+    "lat": 43.4722885,
+    "lng": -80.5500093,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "fbfeafcd-862c-53e7-a320-94af463d9000",
+    "name": "OSM-1436010174",
+    "lat": 43.4717234,
+    "lng": -80.5507032,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b0ab9f52-37f8-51c5-95c4-11fc8700615e",
+    "name": "OSM-1436010177",
+    "lat": 43.4707304,
+    "lng": -80.5507654,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4629ca33-3f43-5ac6-8e9e-05442383094c",
+    "name": "OSM-1450232655",
+    "lat": 43.4684322,
+    "lng": -80.5436769,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "51d2a182-235b-5294-b3f0-45c475ab5337",
+    "name": "OSM-1450232656",
+    "lat": 43.4719349,
+    "lng": -80.5425815,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "aa3dad16-4233-512e-b2c2-941319ff2112",
+    "name": "OSM-1450232657",
+    "lat": 43.4722777,
+    "lng": -80.542497,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a8f40370-ea27-5e6f-a83b-067ea7acebac",
+    "name": "OSM-1450232661",
+    "lat": 43.4715448,
+    "lng": -80.5468768,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "44c06d05-a893-568a-8a83-0e02635115b4",
+    "name": "OSM-1450232664",
+    "lat": 43.4702104,
+    "lng": -80.5442211,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f6d517fc-2413-583a-ac89-44746f56dffc",
+    "name": "OSM-1450232674",
+    "lat": 43.4723724,
+    "lng": -80.540838,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "beef7613-8807-5db4-a986-82357f286cf8",
+    "name": "OSM-1450232687",
+    "lat": 43.4742285,
+    "lng": -80.5454727,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ffacbd08-6d28-5a88-9dbc-500a3ad2332f",
+    "name": "OSM-1450232711",
+    "lat": 43.473575,
+    "lng": -80.5471504,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0d312f11-78a9-5dad-9e1f-74317f5c7a1b",
+    "name": "OSM-1450232773",
+    "lat": 43.4743514,
+    "lng": -80.5426152,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d01ce470-ce12-56c2-8b92-afa530bd2ddc",
+    "name": "OSM-1450232774",
+    "lat": 43.4716304,
+    "lng": -80.541637,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0e031da3-4391-5397-a8cf-be035fee1f85",
+    "name": "OSM-1450232788",
+    "lat": 43.4719341,
+    "lng": -80.5402088,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "956fec6a-217a-5b7f-b738-601a8e13a587",
+    "name": "OSM-1450232789",
+    "lat": 43.4703446,
+    "lng": -80.543884,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "003402a6-e893-5864-bd44-b0e50d790402",
+    "name": "OSM-1450232798",
+    "lat": 43.4696191,
+    "lng": -80.5393217,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8f22e044-6aef-5445-9c68-faf46ae32343",
+    "name": "OSM-1450232834",
+    "lat": 43.4739012,
+    "lng": -80.5462192,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2c6329a0-787a-5953-afc1-bb5fae87cfd4",
+    "name": "OSM-1450232837",
+    "lat": 43.47,
+    "lng": -80.538878,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "70f82ad5-15ed-56b5-9c05-3af960400b11",
+    "name": "OSM-1450232882",
+    "lat": 43.4719834,
+    "lng": -80.5418919,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3e142fe9-5cf3-53e4-9646-f5a09a0144a5",
+    "name": "OSM-1450232905",
+    "lat": 43.4705352,
+    "lng": -80.5443408,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4bd0c7aa-8828-5a9d-a565-4db59194c02a",
+    "name": "OSM-1450232942",
+    "lat": 43.4722298,
+    "lng": -80.5412442,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "906e5d6c-1992-5333-ab0b-97e4e56f6e7a",
+    "name": "OSM-1450232950",
+    "lat": 43.4746163,
+    "lng": -80.5428052,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "41520b3f-087f-518c-98be-32753b355d36",
+    "name": "OSM-1450232973",
+    "lat": 43.4718589,
+    "lng": -80.5422183,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e9c1261d-0bbb-5b1c-b1c8-d5ea6ffd9964",
+    "name": "OSM-1473880534",
+    "lat": 43.4744598,
+    "lng": -80.538074,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f2d139d4-4216-545c-b76e-248e7421ba40",
+    "name": "OSM-1474002559",
+    "lat": 43.4668675,
+    "lng": -80.5402295,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "73910f0e-dca2-50b6-9bf3-7c613b59e537",
+    "name": "OSM-1474002569",
+    "lat": 43.4688199,
+    "lng": -80.5392077,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2db8f3ba-7fd3-59a2-a8ec-6d9c9d6dfcc8",
+    "name": "OSM-1503534645",
+    "lat": 43.4718212,
+    "lng": -80.5464143,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ef08683f-2454-5613-ada0-a70094592d45",
+    "name": "OSM-1503534652",
+    "lat": 43.4704192,
+    "lng": -80.5460864,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c42417e1-81fc-5eee-ac19-d0a5d226b223",
+    "name": "OSM-1503542030",
+    "lat": 43.4742991,
+    "lng": -80.5433619,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1c8a2a87-a55d-5d81-ba98-74d450400286",
+    "name": "OSM-1503542046",
+    "lat": 43.4737894,
+    "lng": -80.5428628,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "81516c6f-b5a2-55a0-be57-25ac2d5776f3",
+    "name": "OSM-1503542049",
+    "lat": 43.4738872,
+    "lng": -80.5431422,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "24cc16ef-869e-5c87-b2dd-86ee248b7638",
+    "name": "OSM-1503542056",
+    "lat": 43.4735636,
+    "lng": -80.5430015,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e1086cc2-51ff-5808-a3e5-9fd09942d763",
+    "name": "OSM-1504662423",
+    "lat": 43.4690029,
+    "lng": -80.5394632,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ae1970e8-f2e2-5672-8635-d0977f49b4a4",
+    "name": "OSM-1504662483",
+    "lat": 43.4700356,
+    "lng": -80.53858,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3b1609bd-34be-56a3-8534-7af55053a15d",
+    "name": "OSM-1505808461",
+    "lat": 43.469658,
+    "lng": -80.5532996,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4c0f1190-912d-5223-bbb7-8280c9942ee5",
+    "name": "OSM-1505808484",
+    "lat": 43.4700687,
+    "lng": -80.5536965,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "80f44414-2b67-54b4-9832-e029023e7a1c",
+    "name": "OSM-1505808553",
+    "lat": 43.4712159,
+    "lng": -80.5543448,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "dda6d8f5-59d9-5408-b022-c92b78af9262",
+    "name": "OSM-1505820871",
+    "lat": 43.4727802,
+    "lng": -80.5465458,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "be62de45-8d00-5c90-867b-0353ecf7e407",
+    "name": "OSM-1505820875",
+    "lat": 43.47177,
+    "lng": -80.5470312,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "db7100b7-08f7-5072-961e-fbb149b734e1",
+    "name": "OSM-1505820887",
+    "lat": 43.4722687,
+    "lng": -80.5485472,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f4e01af6-413e-5943-bb4d-280cc9530ecd",
+    "name": "OSM-1505820892",
+    "lat": 43.4726033,
+    "lng": -80.5478549,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3376415b-7923-5d30-b2ee-b1280b8dee44",
+    "name": "OSM-1505820902",
+    "lat": 43.4725738,
+    "lng": -80.547499,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "970a992f-6515-5538-928d-3d651f32ef19",
+    "name": "OSM-1505832300",
+    "lat": 43.4729662,
+    "lng": -80.546361,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "80428b90-8fdf-5b5d-b137-10750a9cd886",
+    "name": "OSM-1505832303",
+    "lat": 43.4723756,
+    "lng": -80.5427899,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f884bfc5-09ef-5aac-9ce3-977c3caf6831",
+    "name": "OSM-1505832350",
+    "lat": 43.4756156,
+    "lng": -80.5431386,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "73d4da62-c924-5e03-b67a-3fa10e802a3f",
+    "name": "OSM-1505832364",
+    "lat": 43.4737612,
+    "lng": -80.5397931,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "024fafe7-d2f6-55b6-8364-8dd9fdf316e7",
+    "name": "OSM-1505832365",
+    "lat": 43.4741058,
+    "lng": -80.5401152,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "347759a5-2b6d-5d61-bdd7-60aade6b196f",
+    "name": "OSM-1532226955",
+    "lat": 43.4701642,
+    "lng": -80.5393798,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6c9a810d-75fd-5576-93d5-bdd1c40d8312",
+    "name": "OSM-1551340059",
+    "lat": 43.471627,
+    "lng": -80.5491847,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d927df8a-1c57-5ca7-8405-88e64e7ef0bb",
+    "name": "OSM-1551340070",
+    "lat": 43.4717166,
+    "lng": -80.5488173,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6b5b516b-e623-54d1-b41e-78e8376ccce0",
+    "name": "OSM-1551340093",
+    "lat": 43.4723574,
+    "lng": -80.5490954,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "dddc0601-7719-5acf-9424-7640a1e47fb1",
+    "name": "OSM-1551340117",
+    "lat": 43.4759282,
+    "lng": -80.5472606,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "59ebb8fb-7c6a-5577-820a-09103a84df4b",
+    "name": "OSM-1551340131",
+    "lat": 43.4719385,
+    "lng": -80.5489487,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "23f8a2b7-3700-562e-a83e-679b1a2a4a3a",
+    "name": "OSM-1551340133",
+    "lat": 43.4713136,
+    "lng": -80.5488127,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f4346550-0c08-5015-8b96-46ddb2032977",
+    "name": "OSM-1551340156",
+    "lat": 43.4713459,
+    "lng": -80.5498689,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "033bb452-80a9-5a87-9831-06071f64a9f5",
+    "name": "OSM-1551340196",
+    "lat": 43.474774,
+    "lng": -80.5466712,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "962a514e-4849-53e2-b7e6-d113cec76773",
+    "name": "OSM-1551340211",
+    "lat": 43.4719988,
+    "lng": -80.5492518,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "85be7d11-0d7f-53b1-82ac-42bc58ecb11f",
+    "name": "OSM-1551340263",
+    "lat": 43.4714735,
+    "lng": -80.5494991,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7a13968e-62ed-5a3e-a855-b95875323a3b",
+    "name": "OSM-1551340378",
+    "lat": 43.4694726,
+    "lng": -80.5421225,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a8730b37-f54d-5bb1-986e-2c8c266da9fc",
+    "name": "OSM-1551340388",
+    "lat": 43.4753628,
+    "lng": -80.5469241,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "cb4eb778-2715-52c5-b001-5f146febfd07",
+    "name": "OSM-1551365069",
+    "lat": 43.4762489,
+    "lng": -80.5464023,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "22be6ed6-74fe-5ce3-b98c-9641d0876b3d",
+    "name": "OSM-1551365079",
+    "lat": 43.4760961,
+    "lng": -80.5447296,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "820024e3-a17e-54e0-b04d-63d451d7dbe7",
+    "name": "OSM-1551379711",
+    "lat": 43.4769646,
+    "lng": -80.548076,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4ad3e2cb-73a3-5590-8a95-b22421464ecd",
+    "name": "OSM-1551379743",
+    "lat": 43.4749409,
+    "lng": -80.5462664,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "166754dd-fb6d-59b8-b717-d8edd32088a9",
+    "name": "OSM-1551379814",
+    "lat": 43.4726152,
+    "lng": -80.5470187,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "cf9103c0-0a5c-58f2-8dd9-372ea8b23657",
+    "name": "OSM-1551379911",
+    "lat": 43.4728891,
+    "lng": -80.5438166,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e14ba3fd-7742-53d5-a6be-b530e19e3990",
+    "name": "OSM-1558670554",
+    "lat": 43.471396,
+    "lng": -80.5504375,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "12df0b42-a394-5815-90a1-7104643b4a20",
+    "name": "OSM-1558670565",
+    "lat": 43.4758787,
+    "lng": -80.5417426,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8e3b1e71-a2e5-54c5-857d-9a68f3e10ccb",
+    "name": "OSM-1558670569",
+    "lat": 43.4712243,
+    "lng": -80.5509184,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "34114639-acf9-5bcf-b7cc-35ffc02aafb3",
+    "name": "OSM-1563801970",
+    "lat": 43.4706629,
+    "lng": -80.5541802,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3e2b9013-25a0-5f13-8a77-c92f8ab26705",
+    "name": "OSM-1563802019",
+    "lat": 43.4704972,
+    "lng": -80.5538523,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a0957576-203a-5731-ac32-0bf5a79f98d3",
+    "name": "OSM-1563802036",
+    "lat": 43.4715903,
+    "lng": -80.5438989,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e8175bd4-8a32-5a6d-9df6-6a28d67e3d5b",
+    "name": "OSM-1563802256",
+    "lat": 43.4714512,
+    "lng": -80.5435114,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "68d6ea5e-0673-5885-a8a9-f0dfb8c5a6a1",
+    "name": "OSM-1572288596",
+    "lat": 43.4738205,
+    "lng": -80.5464688,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3b973f42-0862-55e5-9e37-5fe57a04213d",
+    "name": "OSM-1572288624",
+    "lat": 43.4713782,
+    "lng": -80.5538838,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e342df11-7c2c-5068-b06b-3c7f977a626e",
+    "name": "OSM-1572288625",
+    "lat": 43.4714582,
+    "lng": -80.5536569,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "422ae3e4-728a-501b-a0f3-bfb8c637dd3c",
+    "name": "OSM-1572288628",
+    "lat": 43.4718454,
+    "lng": -80.5525573,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7f2fb1ac-9526-57ef-93eb-0eed1813b7bd",
+    "name": "OSM-1583477364",
+    "lat": 43.4690438,
+    "lng": -80.5426129,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2726785a-4df9-5c11-ad47-7832878be488",
+    "name": "OSM-1585266620",
+    "lat": 43.4708669,
+    "lng": -80.5357058,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9d144f24-2aed-5d92-ae1d-37530a1c5cf9",
+    "name": "OSM-1585266625",
+    "lat": 43.4703744,
+    "lng": -80.5345542,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "137ce08b-f331-5048-9e83-c91a26a53c68",
+    "name": "OSM-1585266628",
+    "lat": 43.4716703,
+    "lng": -80.5364747,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "380aedb4-e5fb-5049-9f0c-981c18cd9df5",
+    "name": "OSM-1585266630",
+    "lat": 43.4700473,
+    "lng": -80.5341975,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a5b5d8d5-a383-584a-87f2-8468180e1280",
+    "name": "OSM-1585266632",
+    "lat": 43.4718494,
+    "lng": -80.5361902,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6da398b3-808b-574f-8e72-e67e20aabad6",
+    "name": "OSM-1585286562",
+    "lat": 43.4707784,
+    "lng": -80.5364907,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0a411d97-f0f5-53f4-9fe9-05e116208ea3",
+    "name": "OSM-1585292195",
+    "lat": 43.4710252,
+    "lng": -80.5365339,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a5696a16-3efb-5f76-9867-3d1d220d1563",
+    "name": "OSM-1585292198",
+    "lat": 43.4712035,
+    "lng": -80.535611,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e8ffa2e5-45e5-561c-b10f-1c71ba86041f",
+    "name": "OSM-1585292203",
+    "lat": 43.4715965,
+    "lng": -80.5359704,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ec5d19be-acf5-514d-a5fb-ef85fc6576b9",
+    "name": "OSM-1585292204",
+    "lat": 43.4708395,
+    "lng": -80.5354232,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "16ac0e59-6c79-54cd-a2b5-d815baf5257f",
+    "name": "OSM-1585292207",
+    "lat": 43.4697631,
+    "lng": -80.5342001,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0c540ccc-7769-50a9-ae87-549d805c69b5",
+    "name": "OSM-1585292209",
+    "lat": 43.4709602,
+    "lng": -80.5374723,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b49b366c-1dd0-5e4b-9df1-568d702f5ded",
+    "name": "OSM-1585292212",
+    "lat": 43.4714368,
+    "lng": -80.5356221,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "280a5e88-65b8-5147-94f6-bb0348606d06",
+    "name": "OSM-1585292226",
+    "lat": 43.4694302,
+    "lng": -80.5347956,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "81a24f90-d2c6-5cdb-a065-0401f5f7be90",
+    "name": "OSM-1585292235",
+    "lat": 43.4710108,
+    "lng": -80.5361877,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0d3955cf-17fc-52c3-8ba3-b6f5b42216ce",
+    "name": "OSM-1585292239",
+    "lat": 43.4697639,
+    "lng": -80.5354181,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7292cb74-85d3-527e-be64-74592d967a47",
+    "name": "OSM-1585292271",
+    "lat": 43.4713328,
+    "lng": -80.536689,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8846d443-0dbf-5ff2-99b2-34cecf19f1ac",
+    "name": "OSM-1585292292",
+    "lat": 43.4711646,
+    "lng": -80.5348948,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ecdc9d32-4f8c-53be-9411-275aebee834a",
+    "name": "OSM-1585292295",
+    "lat": 43.4715208,
+    "lng": -80.5369655,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2ef2c62e-8ff9-5c7d-b58d-f77711a5e8c3",
+    "name": "OSM-1585294119",
+    "lat": 43.4707504,
+    "lng": -80.5340256,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "27577bd3-a725-5b12-92af-08d618bf6856",
+    "name": "OSM-1585294153",
+    "lat": 43.4705709,
+    "lng": -80.5349834,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "19ecf419-b311-54ae-b23e-11a5f84267b1",
+    "name": "OSM-1585297025",
+    "lat": 43.4716657,
+    "lng": -80.5426601,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3979c0e8-6560-5f26-a5b8-93c279b09abd",
+    "name": "OSM-1585297070",
+    "lat": 43.4703324,
+    "lng": -80.5403451,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "10892295-0c91-5640-a47c-889483a6f4c1",
+    "name": "OSM-1585306143",
+    "lat": 43.4747008,
+    "lng": -80.5460111,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f120730b-1d00-5bd0-a183-bc56af7296d0",
+    "name": "OSM-1585306146",
+    "lat": 43.468723,
+    "lng": -80.545206,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "91b40a50-ed5e-5af7-994f-09abe27f9e6c",
+    "name": "OSM-1588031938",
+    "lat": 43.4667814,
+    "lng": -80.5424786,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e447226d-3ad3-5d1c-a99d-fb45f01c8390",
+    "name": "OSM-1592095682",
+    "lat": 43.4696266,
+    "lng": -80.5409367,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "937fb4ef-bff2-501b-be31-91daab125f1e",
+    "name": "OSM-1605689357",
+    "lat": 43.4692335,
+    "lng": -80.5345507,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9e5a9380-0bf8-5b28-ba71-9d6766d95cbc",
+    "name": "OSM-1606967323",
+    "lat": 43.4730666,
+    "lng": -80.5480473,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "17399982-0a99-5c89-840e-db5b2d58266e",
+    "name": "OSM-1606967445",
+    "lat": 43.4714368,
+    "lng": -80.5459588,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1b02476f-8955-5d4a-af75-52b5552493f2",
+    "name": "OSM-1606967472",
+    "lat": 43.4721412,
+    "lng": -80.5466991,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a6c2a544-7c2e-57ee-ae3c-d27bd8ea9f89",
+    "name": "OSM-1606967588",
+    "lat": 43.4734725,
+    "lng": -80.5477081,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0e8c75f2-ce0d-55b7-a301-c76cd66947fe",
+    "name": "OSM-1606967626",
+    "lat": 43.4726573,
+    "lng": -80.5502523,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d317e8bf-847e-5c42-a7be-c4ca369b90cf",
+    "name": "OSM-1606967694",
+    "lat": 43.4713311,
+    "lng": -80.551211,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "cf8b030d-8ad3-5e9d-9078-1950497d9853",
+    "name": "OSM-1606967779",
+    "lat": 43.4730252,
+    "lng": -80.5414372,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d0fcf944-9976-5c89-8893-dd963498bc8e",
+    "name": "OSM-1606967833",
+    "lat": 43.471728,
+    "lng": -80.5466718,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "024f495d-7e1b-5a76-a6d5-797fda2b92dd",
+    "name": "OSM-1613270575",
+    "lat": 43.4721249,
+    "lng": -80.5399295,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "06913600-9ba4-51e1-a070-d63c18ce7cea",
+    "name": "OSM-1613879653",
+    "lat": 43.4711955,
+    "lng": -80.5517842,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f113e2b2-6781-5b9f-bb58-e95582521c21",
+    "name": "OSM-1613888772",
+    "lat": 43.4654906,
+    "lng": -80.5409434,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b6d0138b-544f-5757-b2ff-75ced9d207c0",
+    "name": "OSM-1613894921",
+    "lat": 43.4718983,
+    "lng": -80.5370162,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a1298bfc-eaa6-596f-9b49-cb56aa48524b",
+    "name": "OSM-1613894993",
+    "lat": 43.4713165,
+    "lng": -80.5379231,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "45196356-65fa-593f-bc5d-ee7ba70e028e",
+    "name": "OSM-1613895048",
+    "lat": 43.4704059,
+    "lng": -80.5380306,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8d259e17-da97-57f1-ae1c-29d830db3226",
+    "name": "OSM-1613895077",
+    "lat": 43.4695592,
+    "lng": -80.5384727,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "34eefb7e-0973-5b49-94ea-7363217204b9",
+    "name": "OSM-1613895103",
+    "lat": 43.4720762,
+    "lng": -80.5365417,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "df650e8f-1af3-547a-94fb-f97f48e6bffc",
+    "name": "OSM-1614937359",
+    "lat": 43.4740817,
+    "lng": -80.5424115,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "fa3ff396-d749-5a58-895d-3d827e367440",
+    "name": "OSM-1664677578",
+    "lat": 43.4710863,
+    "lng": -80.5359283,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "901841e4-f18c-5eb2-abb1-3c82df98acc0",
+    "name": "OSM-1664677627",
+    "lat": 43.4712738,
+    "lng": -80.5361184,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7e567559-fbe5-5427-bb21-9ebf38b65dad",
+    "name": "OSM-1668187683",
+    "lat": 43.4681589,
+    "lng": -80.5429842,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "06e69c22-71ea-5eb5-8120-94c3ed3ca4f7",
+    "name": "OSM-1675030664",
+    "lat": 43.4678609,
+    "lng": -80.5426096,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "deba514b-23d1-5ac1-a5f8-894b7e1eafe1",
+    "name": "OSM-1680975779",
+    "lat": 43.4739791,
+    "lng": -80.5414553,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "014afbd4-7618-5ba0-a96b-ce1fb36377c1",
+    "name": "OSM-1680975850",
+    "lat": 43.4748139,
+    "lng": -80.5410832,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2217a665-4d83-573a-821a-288ad6711a36",
+    "name": "OSM-1680975976",
+    "lat": 43.4752006,
+    "lng": -80.5400078,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4e600149-597d-5225-ab6e-ae4f3923a993",
+    "name": "OSM-1680976024",
+    "lat": 43.4753204,
+    "lng": -80.5396529,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "758d417c-dbf1-5f7f-a789-b819df390385",
+    "name": "OSM-1680976066",
+    "lat": 43.4755788,
+    "lng": -80.5405779,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4c2aafc9-6a13-5349-b3e6-71da47171699",
+    "name": "OSM-1680976132",
+    "lat": 43.475864,
+    "lng": -80.5404479,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "674aa04f-964e-5148-b28f-c097325da278",
+    "name": "OSM-1680976172",
+    "lat": 43.4761126,
+    "lng": -80.5416736,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3c5d9b8e-3632-5166-bae7-085e88aa2089",
+    "name": "OSM-1680976193",
+    "lat": 43.4764213,
+    "lng": -80.5401842,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1e38fbde-efe1-5729-95e6-a3b41895eff8",
+    "name": "OSM-1680976211",
+    "lat": 43.4766642,
+    "lng": -80.5400733,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6b355166-6d1e-5b72-a4a8-8b9465e7f68b",
+    "name": "OSM-1767875321",
+    "lat": 43.4711139,
+    "lng": -80.5421171,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8e1d58b1-a66a-5d33-8df6-1db5b4774063",
+    "name": "OSM-1813325411",
+    "lat": 43.4756245,
+    "lng": -80.545694,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "55509361-8e43-530f-a017-5a6424c8f078",
+    "name": "OSM-1813325412",
+    "lat": 43.4758912,
+    "lng": -80.5459623,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b358c424-7aca-5e6e-a146-7a8ff3e260a1",
+    "name": "OSM-1821041633",
+    "lat": 43.4716011,
+    "lng": -80.5375348,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "19c5a945-6f8d-5a0d-9c3c-96714981a252",
+    "name": "OSM-1863629743",
+    "lat": 43.4755372,
+    "lng": -80.5466978,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "abe202f1-77e8-53a6-9a11-44d289598090",
+    "name": "OSM-1863629764",
+    "lat": 43.4760469,
+    "lng": -80.5469573,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d5f727a5-f530-525a-b590-bf576b0d4202",
+    "name": "OSM-1863636922",
+    "lat": 43.4687935,
+    "lng": -80.5479334,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b5415acc-0da5-547c-887a-57da5b566caf",
+    "name": "OSM-1863652557",
+    "lat": 43.469183,
+    "lng": -80.5485465,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "96a08423-d3f5-5773-b8cb-35f4126badc9",
+    "name": "OSM-1863657089",
+    "lat": 43.4760428,
+    "lng": -80.5405937,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "60f4987b-f856-5607-87b4-34a37368e022",
+    "name": "OSM-1863666757",
+    "lat": 43.473143,
+    "lng": -80.5391656,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ed549de1-3533-5206-850d-2b86ba46dc37",
+    "name": "OSM-1863666759",
+    "lat": 43.4734799,
+    "lng": -80.5395886,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1c461e5c-efd1-535d-821b-1bd25de1106c",
+    "name": "OSM-1863666760",
+    "lat": 43.4737613,
+    "lng": -80.5375501,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9e6ddc99-3269-5892-a29e-dc79a7847194",
+    "name": "OSM-1863680148",
+    "lat": 43.4764481,
+    "lng": -80.5414643,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5ef7a7bd-89e4-50ce-b002-c6d2fce2f8f9",
+    "name": "OSM-1863691291",
+    "lat": 43.4758824,
+    "lng": -80.5444999,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "92a2ac6c-2079-5c2a-b525-544897f7e6d8",
+    "name": "OSM-1863693048",
+    "lat": 43.4756021,
+    "lng": -80.544914,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "421cbfbf-8326-59ab-9fe5-966433558fa4",
+    "name": "OSM-1863695400",
+    "lat": 43.4733357,
+    "lng": -80.5406208,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "680fd424-6551-52ac-b237-8cd1ce2fd184",
+    "name": "OSM-1923744268",
+    "lat": 43.4716825,
+    "lng": -80.5395446,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "11577161-7996-5094-b1f1-f1d503e80da3",
+    "name": "OSM-1923753488",
+    "lat": 43.4726711,
+    "lng": -80.5402999,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7e235659-eb55-55b9-945d-52c39f036955",
+    "name": "OSM-1923753497",
+    "lat": 43.4725374,
+    "lng": -80.5406539,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6423678a-7d93-509c-826f-15d6fb569563",
+    "name": "OSM-1924311116",
+    "lat": 43.4712766,
+    "lng": -80.539286,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "14564600-a142-5172-99e0-c7f31dc909c4",
+    "name": "OSM-1924311141",
+    "lat": 43.4728324,
+    "lng": -80.5419784,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6c3cc770-8941-5533-a8d2-8698ab5d165d",
+    "name": "OSM-1924342116",
+    "lat": 43.4719384,
+    "lng": -80.5433576,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "fd601462-cced-556c-a695-de77aa6f8c62",
+    "name": "OSM-1924342223",
+    "lat": 43.4717123,
+    "lng": -80.5436125,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "334db0ba-3406-5bc5-a5f5-bb63fc3e95a5",
+    "name": "OSM-1925449497",
+    "lat": 43.4715356,
+    "lng": -80.5446896,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f4a77db0-95e7-53fb-a50a-d6ac28605ba5",
+    "name": "OSM-1925449697",
+    "lat": 43.471762,
+    "lng": -80.5448501,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "be2529dd-4427-5a25-9458-a5f76eda2ca0",
+    "name": "OSM-1925449707",
+    "lat": 43.4701989,
+    "lng": -80.5398688,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "92a12dba-ff88-5969-a4dc-3099a891a375",
+    "name": "OSM-1925449718",
+    "lat": 43.4713422,
+    "lng": -80.5449197,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6f1b41bc-15d8-57b3-acf5-2cb3cf30e8f1",
+    "name": "OSM-1926299703",
+    "lat": 43.4734394,
+    "lng": -80.5415695,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "96ec5f28-a1ee-5d3c-ba50-431f33504b82",
+    "name": "OSM-1926335046",
+    "lat": 43.472352,
+    "lng": -80.5393604,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "34c9b463-4bbb-512c-9c1a-8bfadadf65da",
+    "name": "OSM-1926364703",
+    "lat": 43.4730594,
+    "lng": -80.5426691,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9ff4d410-b6cc-5a41-bf3f-e52107863c40",
+    "name": "OSM-1926390113",
+    "lat": 43.471771,
+    "lng": -80.5412948,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "27d131e3-486d-5e33-aa66-1b396ec3a9d0",
+    "name": "OSM-1926427506",
+    "lat": 43.4711908,
+    "lng": -80.5403606,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ba8a7481-f3d6-5e3e-9e24-f063bc67717b",
+    "name": "OSM-1927478776",
+    "lat": 43.4695854,
+    "lng": -80.5416945,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5ea831b4-87ec-5cf3-a6b3-2b1aff850c63",
+    "name": "OSM-1927478785",
+    "lat": 43.4692042,
+    "lng": -80.5415786,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6712af1f-836f-5561-8483-622b6a3bfa92",
+    "name": "OSM-1927722074",
+    "lat": 43.4735889,
+    "lng": -80.5423004,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "31fcd49e-5ddd-5140-a0ba-eeed946acce4",
+    "name": "OSM-1927722096",
+    "lat": 43.4734107,
+    "lng": -80.5424708,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "059f2e03-7d65-5e63-84b4-9a587130dba4",
+    "name": "OSM-1927976265",
+    "lat": 43.4711749,
+    "lng": -80.5434981,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a89321a5-5637-59be-8f69-2ed192fb110d",
+    "name": "OSM-1928130825",
+    "lat": 43.4737229,
+    "lng": -80.5446549,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5b5f8759-d4e8-51ce-8504-7d34fab8336e",
+    "name": "OSM-1928140548",
+    "lat": 43.4703471,
+    "lng": -80.5420644,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "51bd91fc-c638-533e-948e-844a85d9f396",
+    "name": "OSM-1928157696",
+    "lat": 43.4701068,
+    "lng": -80.5410758,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "600bf9f7-3850-58b6-a9a3-bc23ecd5f16a",
+    "name": "OSM-1928157703",
+    "lat": 43.4704802,
+    "lng": -80.5416733,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3a904ec4-8690-5988-a902-af4dc22c6447",
+    "name": "OSM-1928157723",
+    "lat": 43.4703968,
+    "lng": -80.542368,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d830da2c-09eb-5e4c-b5c6-b63e0a173319",
+    "name": "OSM-1928157755",
+    "lat": 43.4706554,
+    "lng": -80.5425236,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "75c2566d-9f5c-57b8-9858-838046f9c356",
+    "name": "OSM-1928157801",
+    "lat": 43.4698539,
+    "lng": -80.5419303,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "06cd8c9e-2d40-55d1-a4f4-fef4532ac600",
+    "name": "OSM-1928166961",
+    "lat": 43.4692539,
+    "lng": -80.5420515,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "58a3cde7-2d3a-543e-b9db-7211334c2ac6",
+    "name": "OSM-1928167048",
+    "lat": 43.4705344,
+    "lng": -80.5409809,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9461cea8-b5ef-537e-baf1-772633e61252",
+    "name": "OSM-1928272530",
+    "lat": 43.4696566,
+    "lng": -80.5399594,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ffcbff03-44d9-5537-a3fd-b7e7cd9a5617",
+    "name": "OSM-1928272538",
+    "lat": 43.4684422,
+    "lng": -80.5412089,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b5e678ab-efd5-5164-9c5c-0fb229318648",
+    "name": "OSM-1928274140",
+    "lat": 43.4687296,
+    "lng": -80.5421709,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e538d51e-6994-536d-8277-b79fae60fc6c",
+    "name": "OSM-1929374305",
+    "lat": 43.4715189,
+    "lng": -80.547587,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2cee87c8-1d35-58ff-8c4e-2e5897bf594b",
+    "name": "OSM-1929379860",
+    "lat": 43.4705543,
+    "lng": -80.5427766,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5f97308b-7762-5dda-8a36-da583adaff19",
+    "name": "OSM-1933039816",
+    "lat": 43.4697797,
+    "lng": -80.5405385,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "19d31257-7bfd-5054-a1a9-e5c576f5c14b",
+    "name": "OSM-1933039835",
+    "lat": 43.4733879,
+    "lng": -80.5444573,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "218387eb-2f63-55a2-9b6c-aa65dc07da5b",
+    "name": "OSM-1933039886",
+    "lat": 43.4735371,
+    "lng": -80.5440455,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "fb0528b1-dd61-55be-85b0-578c23d56549",
+    "name": "OSM-1936239792",
+    "lat": 43.4732755,
+    "lng": -80.5371873,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b6769c4f-48b1-5a03-9ddf-cad98dffeaec",
+    "name": "OSM-1976894046",
+    "lat": 43.4704974,
+    "lng": -80.5392984,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c9ba5648-3721-5e76-8270-207adf81e61f",
+    "name": "OSM-1976894054",
+    "lat": 43.4728066,
+    "lng": -80.5413491,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "17e5951f-9c4f-56e5-a4bb-e860d7fc60b4",
+    "name": "OSM-1976894065",
+    "lat": 43.4706601,
+    "lng": -80.5387769,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b85f970e-4d94-5d2f-a3a5-3a8df5c75ff5",
+    "name": "OSM-1976894067",
+    "lat": 43.4728579,
+    "lng": -80.54169,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "deb4eebf-d033-5077-b6e3-57b44f94caf9",
+    "name": "OSM-1976894099",
+    "lat": 43.4691293,
+    "lng": -80.5397406,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "763133fe-3031-50de-8fc6-86dca912b84a",
+    "name": "OSM-1976894107",
+    "lat": 43.4725374,
+    "lng": -80.5412468,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "03aac93a-33f1-580b-aff8-95b6ffb0b083",
+    "name": "OSM-1976894207",
+    "lat": 43.4726447,
+    "lng": -80.5415428,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5738a835-6359-52fd-8b1f-7240b8c52319",
+    "name": "OSM-1976914918",
+    "lat": 43.4701306,
+    "lng": -80.5401685,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3cfbcb2b-245a-58f6-af2b-8225761a8bb1",
+    "name": "OSM-1976914951",
+    "lat": 43.470625,
+    "lng": -80.5403723,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "bbce8962-2533-5ed5-8f53-1a9070f05730",
+    "name": "OSM-1976914959",
+    "lat": 43.4703532,
+    "lng": -80.5411642,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a5b7d06a-92b6-5da6-b793-cfee2ed5967b",
+    "name": "OSM-1976915060",
+    "lat": 43.4702357,
+    "lng": -80.5414667,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "21188d5b-46f4-5473-9dde-006d8fb8315d",
+    "name": "OSM-1978968386",
+    "lat": 43.4707105,
+    "lng": -80.5422413,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d4a11cfe-9d44-5a0e-901e-12beae1c4f17",
+    "name": "OSM-1978968396",
+    "lat": 43.4711154,
+    "lng": -80.542932,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7d73d4a4-f31e-5cb8-bed7-e9ebdece6d42",
+    "name": "OSM-1983396618",
+    "lat": 43.4700924,
+    "lng": -80.5417499,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "fa1247d6-3bdc-5339-abca-dec984f185b4",
+    "name": "OSM-1983396636",
+    "lat": 43.47009,
+    "lng": -80.5427414,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0187d02a-3e2c-5521-9fb7-f32b5ba15657",
+    "name": "OSM-1983396640",
+    "lat": 43.4695649,
+    "lng": -80.5404994,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2968b223-ee68-52b2-9668-ea56192baaa7",
+    "name": "OSM-1983396645",
+    "lat": 43.4702058,
+    "lng": -80.5424691,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "88fc68d9-ede4-5315-ab1f-f5475a094bfe",
+    "name": "OSM-1983396659",
+    "lat": 43.4700026,
+    "lng": -80.5408279,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b66b92fa-23ae-5a70-a4f8-dfe996a25434",
+    "name": "OSM-1983396679",
+    "lat": 43.4687885,
+    "lng": -80.541314,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "24bed48a-651d-5b3f-bed7-fa1b6f1137b7",
+    "name": "OSM-1983396712",
+    "lat": 43.469424,
+    "lng": -80.5412031,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5f644b9a-197d-5cdf-b89d-190d4e2d74e8",
+    "name": "OSM-1983404437",
+    "lat": 43.4689602,
+    "lng": -80.5422869,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b91fad41-04c2-5ecd-8e3c-4300826935b4",
+    "name": "OSM-1983412167",
+    "lat": 43.4688588,
+    "lng": -80.5406077,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c605e258-d1eb-51ff-84d2-b9c6122aaca8",
+    "name": "OSM-1983412178",
+    "lat": 43.4688494,
+    "lng": -80.5409794,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "552c6ced-e861-555f-8a91-4d442c50fcc7",
+    "name": "OSM-1983412203",
+    "lat": 43.4692043,
+    "lng": -80.5409697,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0b51f2bd-3c2c-5875-be18-af22d3590928",
+    "name": "OSM-1983412253",
+    "lat": 43.4690301,
+    "lng": -80.5407981,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7599ae46-c6b0-50ab-8bcf-cfad49a77855",
+    "name": "OSM-1983417703",
+    "lat": 43.4685113,
+    "lng": -80.5419649,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b8dac1a1-ecee-5927-a5db-72c4364ae654",
+    "name": "OSM-1983417720",
+    "lat": 43.4686519,
+    "lng": -80.541541,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c37da7d1-3527-5ba0-a8f7-58a507fdbe0b",
+    "name": "OSM-1999591932",
+    "lat": 43.47003,
+    "lng": -80.5421281,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5e874cdc-eec5-5ac9-9004-8a7c4642d654",
+    "name": "OSM-2017454865",
+    "lat": 43.4699488,
+    "lng": -80.5435495,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3340af79-da05-573d-89bb-c49c7c6e60ed",
+    "name": "OSM-2105113780",
+    "lat": 43.4699734,
+    "lng": -80.5392417,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a4147477-3276-5c59-8a0e-788012ebb2ea",
+    "name": "OSM-2290836066",
+    "lat": 43.4753569,
+    "lng": -80.5387342,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "330a5ecc-3f7e-548b-b92c-93ec9dc0e6a5",
+    "name": "OSM-2342870170",
+    "lat": 43.4683906,
+    "lng": -80.5429727,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2be53e0a-41b0-5a8a-a38a-358b8d5e3f7b",
+    "name": "OSM-256993752",
+    "lat": 43.4686539,
+    "lng": -80.5390435,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "bd488d1f-0e88-5a00-bb68-612ec9fb6659",
+    "name": "OSM-267812666",
+    "lat": 43.4689016,
+    "lng": -80.5399269,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e75a7b4d-284d-5ede-93ce-7dff35d1eb69",
+    "name": "OSM-267812712",
+    "lat": 43.46647,
+    "lng": -80.5413552,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f227ed62-1b36-5d61-aeb7-598817d31cf1",
+    "name": "OSM-267812714",
+    "lat": 43.4667209,
+    "lng": -80.5427754,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "80e59f3d-8b6c-52df-ae24-451b5d3ac8f5",
+    "name": "OSM-267812715",
+    "lat": 43.4669637,
+    "lng": -80.5431379,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "bee3721b-8eac-5e96-aa9e-444051bed756",
+    "name": "OSM-267812716",
+    "lat": 43.4674185,
+    "lng": -80.5435068,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "80f3411e-4252-5774-ba77-0420a514b5a0",
+    "name": "OSM-267812718",
+    "lat": 43.4707546,
+    "lng": -80.5445759,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "22bf024f-209b-5376-aca9-f476d20c5697",
+    "name": "OSM-267812719",
+    "lat": 43.4711659,
+    "lng": -80.5455521,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "eb6fbd4d-f8e6-5150-ac4f-5094572460f6",
+    "name": "OSM-267812720",
+    "lat": 43.4715702,
+    "lng": -80.5471739,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "49e9bf72-764f-5378-9bd2-e9c9c9a7a8df",
+    "name": "OSM-267812721",
+    "lat": 43.471716,
+    "lng": -80.5475205,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c02b3ff8-91d3-5c19-bf31-a3feb9a85619",
+    "name": "OSM-267812722",
+    "lat": 43.4719842,
+    "lng": -80.5478575,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "45c11778-5114-5c96-8f73-07894830c9a4",
+    "name": "OSM-267812723",
+    "lat": 43.4724725,
+    "lng": -80.5480761,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "65390d37-b052-559b-ad3e-e0b0dedd7215",
+    "name": "OSM-267812724",
+    "lat": 43.4728431,
+    "lng": -80.5480533,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1809193c-ce62-5b06-8939-95b769ea967b",
+    "name": "OSM-267812725",
+    "lat": 43.4732714,
+    "lng": -80.5477981,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "451129e2-1a2b-520a-87e2-bd760e1ee43f",
+    "name": "OSM-267812726",
+    "lat": 43.4735335,
+    "lng": -80.5474193,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "eb9b4a40-5533-592c-a625-66698a2be01e",
+    "name": "OSM-267812728",
+    "lat": 43.4740273,
+    "lng": -80.546008,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "519807da-82ad-5ad7-a851-3b7d863c59a3",
+    "name": "OSM-268012622",
+    "lat": 43.4728836,
+    "lng": -80.5487741,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "df3a1f24-5fcb-5a9c-863b-7240345445ee",
+    "name": "OSM-268012623",
+    "lat": 43.4729377,
+    "lng": -80.5491825,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a5b582ba-66bc-5454-8065-3bc89d277e05",
+    "name": "OSM-268012624",
+    "lat": 43.4728128,
+    "lng": -80.5497607,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d18456c3-e1d2-5dee-bb0a-2c9ede822b72",
+    "name": "OSM-268012625",
+    "lat": 43.4709594,
+    "lng": -80.5550546,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "052f33a3-da18-573c-bf1a-cedf8bcb21c7",
+    "name": "OSM-268012629",
+    "lat": 43.4702076,
+    "lng": -80.5549323,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e2b68310-cc55-58ed-b923-b497f2fc77f8",
+    "name": "OSM-2709026869",
+    "lat": 43.475642,
+    "lng": -80.5471768,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8f137444-f2db-5fa0-bfba-d53928390107",
+    "name": "OSM-2709076725",
+    "lat": 43.4769282,
+    "lng": -80.5403904,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "21bd51dc-f6f3-5eeb-8dac-f5d88b5c9ca6",
+    "name": "OSM-2716390809",
+    "lat": 43.4758069,
+    "lng": -80.5389475,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "98bc47cd-ea47-5c14-9487-7a14f2ef06b4",
+    "name": "OSM-2716390812",
+    "lat": 43.4742713,
+    "lng": -80.5378069,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f84484ce-f375-5aec-8293-07f022c87ef0",
+    "name": "OSM-2716390821",
+    "lat": 43.4765308,
+    "lng": -80.5394854,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6ce980a5-8311-5d17-b78b-a2ba8e55980c",
+    "name": "OSM-2716390837",
+    "lat": 43.4771733,
+    "lng": -80.5391085,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8f642531-a1af-5819-883a-7e6be8f075c3",
+    "name": "OSM-2716390853",
+    "lat": 43.476963,
+    "lng": -80.5396851,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "65af7c37-a79d-5249-a6bf-5fd58a578aba",
+    "name": "OSM-2716390868",
+    "lat": 43.4723709,
+    "lng": -80.5366356,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9089bfe0-5914-59b4-a202-b17d520d6fa3",
+    "name": "OSM-2716390870",
+    "lat": 43.4723223,
+    "lng": -80.5351804,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c1d16790-6841-58be-96c5-827180b75a86",
+    "name": "OSM-2716390904",
+    "lat": 43.4749516,
+    "lng": -80.5383169,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4b1b6895-b18c-5f97-9196-41dfd9bc2944",
+    "name": "OSM-2727953516",
+    "lat": 43.4727685,
+    "lng": -80.5366951,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5d7c25c3-a2b0-53b4-b054-5b16da51b6b9",
+    "name": "OSM-2738049703",
+    "lat": 43.4738368,
+    "lng": -80.5455426,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a8155683-d976-52c7-af31-1b5c48ce499c",
+    "name": "OSM-279396675",
+    "lat": 43.4746293,
+    "lng": -80.5464273,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "914f9704-e9d8-5396-9de2-84dc1fc19ce5",
+    "name": "OSM-281858836",
+    "lat": 43.4753873,
+    "lng": -80.5429996,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "fd78f351-ea70-5a64-a7c3-d22b61eafbe2",
+    "name": "OSM-281858862",
+    "lat": 43.4747356,
+    "lng": -80.5425583,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "44f36587-5297-5f96-84af-d6240da46ef1",
+    "name": "OSM-281858878",
+    "lat": 43.4744671,
+    "lng": -80.5423934,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "60bd2c7c-5663-5dc0-bb26-66c2288a1b54",
+    "name": "OSM-281858891",
+    "lat": 43.4740509,
+    "lng": -80.5421088,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "cd7018ea-8b55-5384-b85b-9521b156c416",
+    "name": "OSM-281858921",
+    "lat": 43.4732666,
+    "lng": -80.5414195,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "886696cb-ef77-55e4-8d96-f8957e5bb1ff",
+    "name": "OSM-281858958",
+    "lat": 43.4727183,
+    "lng": -80.540863,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "04869144-cea6-5566-bf27-172c09d0e9c8",
+    "name": "OSM-281858988",
+    "lat": 43.4718278,
+    "lng": -80.5397759,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "fc20526e-4d83-53d5-b76d-4aca5297f94e",
+    "name": "OSM-281859004",
+    "lat": 43.4715218,
+    "lng": -80.5392391,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ec79ed76-17ae-5997-abac-f54e71252910",
+    "name": "OSM-281859063",
+    "lat": 43.4707304,
+    "lng": -80.5379614,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "da89e840-6ab6-5236-a255-e7945d510aa0",
+    "name": "OSM-281859169",
+    "lat": 43.4698356,
+    "lng": -80.5363048,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8b01d040-51d7-55c9-9f58-ce53349ebc9c",
+    "name": "OSM-281859172",
+    "lat": 43.4691214,
+    "lng": -80.5350638,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a7b71984-399a-5fd2-8109-cf55a13eb7ca",
+    "name": "OSM-282742261",
+    "lat": 43.4662218,
+    "lng": -80.5410989,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3360ef07-ac90-5d02-8c66-b3481f2cf4b7",
+    "name": "OSM-282742262",
+    "lat": 43.466134,
+    "lng": -80.5407892,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2c8b4a8f-5428-5694-aa04-e6b0f4e401b8",
+    "name": "OSM-2878722569",
+    "lat": 43.470933,
+    "lng": -80.54391,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "41c4febf-1e8d-5dc1-959a-b64063999d86",
+    "name": "OSM-2878727418",
+    "lat": 43.4766775,
+    "lng": -80.5411004,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3d43c221-23f8-57cf-8604-99be4abc9647",
+    "name": "OSM-2878727425",
+    "lat": 43.4770285,
+    "lng": -80.5401456,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ca35ca19-b8b1-547d-bd72-620dc3220897",
+    "name": "OSM-2878727427",
+    "lat": 43.4771465,
+    "lng": -80.5397926,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3d471768-1f98-5c7e-b3a1-c5d92cb51f9b",
+    "name": "OSM-2878727430",
+    "lat": 43.4772815,
+    "lng": -80.5393958,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "bd44d4c7-ad8e-5d47-98c7-3370e5c83183",
+    "name": "OSM-2880932827",
+    "lat": 43.4737031,
+    "lng": -80.5449309,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "22df9d47-d751-503b-ab92-192d2d1e3183",
+    "name": "OSM-2880932832",
+    "lat": 43.4748016,
+    "lng": -80.545747,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "14e19685-a738-5c9a-b05b-61d76c096c98",
+    "name": "OSM-2880932836",
+    "lat": 43.4749911,
+    "lng": -80.5452208,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "965726c3-9071-5487-a931-29e13e8012da",
+    "name": "OSM-2880932841",
+    "lat": 43.475407,
+    "lng": -80.5448199,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "34207b21-113a-5537-bd09-254f57d79e63",
+    "name": "OSM-2880932849",
+    "lat": 43.4760379,
+    "lng": -80.5422773,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f24294ef-e093-5970-bff9-1314bac1086a",
+    "name": "OSM-2888358047",
+    "lat": 43.4731618,
+    "lng": -80.5503375,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6e8916f4-4fa1-5016-9be2-0ab9ab56d563",
+    "name": "OSM-2888358058",
+    "lat": 43.4736849,
+    "lng": -80.5488806,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9606d39c-65cc-5902-9cf7-57400df45e66",
+    "name": "OSM-2888358059",
+    "lat": 43.4737141,
+    "lng": -80.5495624,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "22370c93-ce51-5219-9521-8f9bc828ee74",
+    "name": "OSM-2888358068",
+    "lat": 43.4741218,
+    "lng": -80.5484279,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ccb9598c-51c6-5539-8910-9a4fe94e6b35",
+    "name": "OSM-2888358072",
+    "lat": 43.4743738,
+    "lng": -80.5469387,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b47abcbe-123f-5fd3-b0f2-3436838b64a5",
+    "name": "OSM-293015469",
+    "lat": 43.474808,
+    "lng": -80.543829,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e642e10b-67bd-5299-90bf-0e3685e672fc",
+    "name": "OSM-293015471",
+    "lat": 43.474883,
+    "lng": -80.5435233,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ab0bd870-ea69-5454-8e3d-1500ddd5d2e7",
+    "name": "OSM-293015476",
+    "lat": 43.4748437,
+    "lng": -80.5430608,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "dcdb42a0-57e9-5257-b6d2-d22d2a39f18e",
+    "name": "OSM-293015493",
+    "lat": 43.4710192,
+    "lng": -80.538647,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1db9cd8c-5b00-5d5b-9e36-567416ef901b",
+    "name": "OSM-293015495",
+    "lat": 43.4707947,
+    "lng": -80.5384709,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "590724e1-5532-5a8e-85ef-7b0fe4819771",
+    "name": "OSM-293015497",
+    "lat": 43.4705015,
+    "lng": -80.5384561,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0558b6e2-4338-56e6-a10c-0a1aef987946",
+    "name": "OSM-293015499",
+    "lat": 43.4702667,
+    "lng": -80.5385797,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "df05ec4b-f885-5db9-935c-77ccea897dc7",
+    "name": "OSM-293015500",
+    "lat": 43.4697151,
+    "lng": -80.5389598,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7356339d-dfdf-5606-b5c7-da061f263f0d",
+    "name": "OSM-293015501",
+    "lat": 43.4694089,
+    "lng": -80.5393197,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c5255f0d-f961-5083-bef5-75e7ae7ede3f",
+    "name": "OSM-295175254",
+    "lat": 43.4695133,
+    "lng": -80.5485399,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "21de9e12-0163-5660-b39f-c6df0d9a64d2",
+    "name": "OSM-295175266",
+    "lat": 43.4697859,
+    "lng": -80.547798,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "090ccb4c-e2ea-56e2-9fe2-16c0db4288b1",
+    "name": "OSM-295175274",
+    "lat": 43.4700977,
+    "lng": -80.5466105,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b68a8e01-0045-5654-996f-10b3e5d1f2ae",
+    "name": "OSM-295175277",
+    "lat": 43.4702174,
+    "lng": -80.5461426,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ccc1647e-f826-56d5-aff0-6221cd93ebb5",
+    "name": "OSM-295175278",
+    "lat": 43.4703006,
+    "lng": -80.545635,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "240e1f84-e0ef-5052-b177-2c1795910813",
+    "name": "OSM-295175284",
+    "lat": 43.4710979,
+    "lng": -80.5452613,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "afeed08e-04d3-5f08-ae7d-6c2b75bdad7c",
+    "name": "OSM-297626840",
+    "lat": 43.4665339,
+    "lng": -80.546135,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3f5fc9a9-4039-5c8b-b050-9b753ef482d0",
+    "name": "OSM-297626844",
+    "lat": 43.4675329,
+    "lng": -80.5472329,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1d6af547-b1d3-5f43-91e4-1f420bfdee46",
+    "name": "OSM-297626848",
+    "lat": 43.4677731,
+    "lng": -80.5472502,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "385d91f1-68dd-53bf-8629-d1bc726634df",
+    "name": "OSM-297626852",
+    "lat": 43.4681884,
+    "lng": -80.5465621,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0269e85b-067c-5122-83b9-7bc453bf93e5",
+    "name": "OSM-297626866",
+    "lat": 43.469175,
+    "lng": -80.5465355,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8ddbcffc-263e-5015-bcd9-f3c995decab0",
+    "name": "OSM-297626867",
+    "lat": 43.4691555,
+    "lng": -80.5456488,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b8e6fc00-3da9-5314-a051-09cc34012ae0",
+    "name": "OSM-297626871",
+    "lat": 43.4704677,
+    "lng": -80.5454358,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5e4654d7-5dba-58d2-9a2f-eff0c8e31f77",
+    "name": "OSM-297626878",
+    "lat": 43.466469,
+    "lng": -80.5455574,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9d6f3050-4906-598d-a202-c43791f30ef8",
+    "name": "OSM-297626881",
+    "lat": 43.4666781,
+    "lng": -80.5458917,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9544ef3b-f945-55d2-ba2c-12bb1fb958ef",
+    "name": "OSM-297626882",
+    "lat": 43.4670008,
+    "lng": -80.5456791,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ef9382f0-324f-5b37-97a0-a46e4792bc52",
+    "name": "OSM-297626883",
+    "lat": 43.4672116,
+    "lng": -80.5454796,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "48d0e6d3-0674-5057-a48d-3dbb5e642ffc",
+    "name": "OSM-297626884",
+    "lat": 43.4674004,
+    "lng": -80.5452801,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7e4d0a4c-8a1d-531a-947d-3975cfcb4717",
+    "name": "OSM-297626889",
+    "lat": 43.467687,
+    "lng": -80.5450308,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e60866e8-df49-50d3-930f-74f599160efd",
+    "name": "OSM-297626890",
+    "lat": 43.4678897,
+    "lng": -80.544848,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "70c65874-01c7-5735-801c-78d24d14785b",
+    "name": "OSM-297626894",
+    "lat": 43.4683227,
+    "lng": -80.5446797,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b1baf660-2456-5713-a95f-170dc6108b89",
+    "name": "OSM-297626895",
+    "lat": 43.4682932,
+    "lng": -80.5444005,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "bd0d0bc1-c97d-53cf-90e6-5a5b227ff8be",
+    "name": "OSM-297626897",
+    "lat": 43.4685972,
+    "lng": -80.5441524,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9ffcfc23-067d-5370-8eee-bc163052516e",
+    "name": "OSM-297626899",
+    "lat": 43.4688037,
+    "lng": -80.5440356,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4b78d90d-2635-5d2b-b153-8913bda200b8",
+    "name": "OSM-297626901",
+    "lat": 43.4690365,
+    "lng": -80.5438946,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e1516bd9-cf03-5780-9d36-d7da7e0afebf",
+    "name": "OSM-297626903",
+    "lat": 43.4692428,
+    "lng": -80.5434341,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8ca94566-bd28-5ce3-8198-61522b659d7a",
+    "name": "OSM-297626904",
+    "lat": 43.4693764,
+    "lng": -80.5430685,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "bb6e445c-c2e2-5e35-abea-faf262642d6f",
+    "name": "OSM-297626906",
+    "lat": 43.469569,
+    "lng": -80.5427108,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "186c9953-102f-55b5-883f-e9ce0dbdd583",
+    "name": "OSM-297626907",
+    "lat": 43.4697961,
+    "lng": -80.5428546,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "cd4e04ff-9a3e-5d86-9ba5-96fa45537bf0",
+    "name": "OSM-297626920",
+    "lat": 43.4713785,
+    "lng": -80.5432096,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "20a81507-fb53-5702-ae93-901e9fd63b4e",
+    "name": "OSM-297626928",
+    "lat": 43.4685437,
+    "lng": -80.542739,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5ab61845-16da-557a-bcc2-a035be5aed46",
+    "name": "OSM-297626929",
+    "lat": 43.468457,
+    "lng": -80.5432473,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d92ff167-efed-58d6-b261-8a0b65139035",
+    "name": "OSM-297626932",
+    "lat": 43.4665069,
+    "lng": -80.5427832,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3dc52cf6-6eda-5053-9a5c-fb661c38c041",
+    "name": "OSM-297626935",
+    "lat": 43.4661256,
+    "lng": -80.5427751,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c38eb185-dde1-5d71-8e97-82dd296e9724",
+    "name": "OSM-297626938",
+    "lat": 43.465747,
+    "lng": -80.5429494,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "73676b02-d845-5390-bdc9-4de580608926",
+    "name": "OSM-297626943",
+    "lat": 43.4653491,
+    "lng": -80.5425982,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "525ce6ee-f991-5f06-90f3-17ab2f680c24",
+    "name": "OSM-297626945",
+    "lat": 43.4652002,
+    "lng": -80.5423004,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "70f6f814-5715-5e62-b99d-425dd4011a23",
+    "name": "OSM-297626947",
+    "lat": 43.4652476,
+    "lng": -80.5419954,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4ecfd73d-fd69-50f9-8c84-0d42ea7534d7",
+    "name": "OSM-298025667",
+    "lat": 43.4735625,
+    "lng": -80.5419193,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5547f169-5e21-5161-9df8-750821193093",
+    "name": "OSM-308014974",
+    "lat": 43.4737382,
+    "lng": -80.5415892,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "fd4433d4-f3c4-5824-978e-40a225b8f5c4",
+    "name": "OSM-308436395",
+    "lat": 43.4762439,
+    "lng": -80.5420335,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "995f1c12-6bca-5f47-b4cd-bd708459e936",
+    "name": "OSM-308436407",
+    "lat": 43.4752861,
+    "lng": -80.5412503,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "dc96a75a-5912-5ec1-b237-1338ff5baad1",
+    "name": "OSM-309701374",
+    "lat": 43.4700091,
+    "lng": -80.5430075,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "842a2b08-6b22-5fc5-97da-d7cebdc624e6",
+    "name": "OSM-309701380",
+    "lat": 43.4701971,
+    "lng": -80.5432053,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b34c8378-c971-5d4b-bca1-84f0e7b42c5f",
+    "name": "OSM-3139407136",
+    "lat": 43.467594,
+    "lng": -80.5432416,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "37750bce-6e97-5074-8eef-d85d072db575",
+    "name": "OSM-3139407143",
+    "lat": 43.4676683,
+    "lng": -80.5423106,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5c75e1ad-dc98-5903-8311-42195adc147e",
+    "name": "OSM-3139407152",
+    "lat": 43.4679263,
+    "lng": -80.542339,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7bbd8f80-e898-531d-9188-86a074c9e28a",
+    "name": "OSM-3151287964",
+    "lat": 43.472575,
+    "lng": -80.5389121,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "196f159a-9565-59c7-9e04-28a3d86ef64d",
+    "name": "OSM-3151287973",
+    "lat": 43.4728473,
+    "lng": -80.5382278,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2b116b05-d881-593c-9483-c7156659f860",
+    "name": "OSM-3151288017",
+    "lat": 43.4733044,
+    "lng": -80.5382647,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7f9f1eeb-97f0-596a-be2a-014d36b4a62c",
+    "name": "OSM-3151288214",
+    "lat": 43.4746115,
+    "lng": -80.5503354,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "81df6924-c508-518b-bc4b-b78368f5dc26",
+    "name": "OSM-3151288215",
+    "lat": 43.4746832,
+    "lng": -80.549513,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ce4ac4b2-a39a-586a-a33a-5c8450857049",
+    "name": "OSM-3151288233",
+    "lat": 43.4748668,
+    "lng": -80.5496348,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c4aa7d06-543b-5d88-bf0a-d801a1e61f5b",
+    "name": "OSM-339375684",
+    "lat": 43.4721837,
+    "lng": -80.5433023,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "90dc0702-0ad0-5c19-aae2-8b4c06a337e1",
+    "name": "OSM-339375701",
+    "lat": 43.4716978,
+    "lng": -80.5433281,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5c9febfa-abc0-5a6f-85e7-f93713721fea",
+    "name": "OSM-339375765",
+    "lat": 43.4686229,
+    "lng": -80.5393145,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "887c782c-fbe7-51ef-9bb5-766bb20bbc7c",
+    "name": "OSM-339375767",
+    "lat": 43.4687999,
+    "lng": -80.538847,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "aa0f1cc2-b7ad-53fe-9f1f-7112c395d1b8",
+    "name": "OSM-3561474364",
+    "lat": 43.4729865,
+    "lng": -80.5435434,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "41f50d8c-7ac4-5114-9d67-28848aada4c6",
+    "name": "OSM-3561474717",
+    "lat": 43.4740592,
+    "lng": -80.5443517,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7d045a42-7042-57d9-b682-f9c17261c415",
+    "name": "OSM-3724977708",
+    "lat": 43.4732449,
+    "lng": -80.538672,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8a83f14c-31f0-5506-a7a6-68f5c0e5c9bc",
+    "name": "OSM-3725027794",
+    "lat": 43.4740868,
+    "lng": -80.5381751,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4de6e91b-95c0-5fe2-b2d9-3a6bc189e01c",
+    "name": "OSM-3725081643",
+    "lat": 43.4754943,
+    "lng": -80.5482541,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f6c9a92f-c5a5-5c67-b6ce-d544cbd86d9d",
+    "name": "OSM-3725159551",
+    "lat": 43.4723276,
+    "lng": -80.5475829,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d613b0eb-6078-58d2-afe1-284b2a8d0fc9",
+    "name": "OSM-3725159559",
+    "lat": 43.4711646,
+    "lng": -80.5444851,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e4ddd3ff-ee34-552c-b574-1d2d213d90a0",
+    "name": "OSM-3725314847",
+    "lat": 43.4704799,
+    "lng": -80.538967,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e00cfca9-5196-5613-8767-206e237472cf",
+    "name": "OSM-3725314855",
+    "lat": 43.4690426,
+    "lng": -80.5414161,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "618f6fbd-47c4-5fa5-8279-4a47f6bfffb4",
+    "name": "OSM-3725314866",
+    "lat": 43.4690233,
+    "lng": -80.5419289,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7b2774c1-67d6-5f41-879a-852050cdbe85",
+    "name": "OSM-3725314882",
+    "lat": 43.4681152,
+    "lng": -80.5435536,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "63e49384-3570-5322-a107-b950fe74a2bf",
+    "name": "OSM-3859844746",
+    "lat": 43.469388,
+    "lng": -80.5472781,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "184f209a-2b87-5da2-bfd9-442d576f3ba5",
+    "name": "OSM-3860943907",
+    "lat": 43.4731222,
+    "lng": -80.5466453,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4409d8ec-5c13-5689-bb60-ddd03f9ee450",
+    "name": "OSM-3860943909",
+    "lat": 43.4734298,
+    "lng": -80.5468506,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f68f41fb-45a8-53a1-8423-f58f1e22415f",
+    "name": "OSM-3860951690",
+    "lat": 43.469426,
+    "lng": -80.5409206,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6d3710a6-fb5b-57bf-87e8-e3651a5157f4",
+    "name": "OSM-416188580",
+    "lat": 43.4706911,
+    "lng": -80.5532956,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "707644ff-29c3-55ea-a9ab-b2c79e3dcdd8",
+    "name": "OSM-416232699",
+    "lat": 43.4728989,
+    "lng": -80.5509947,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "401390ff-bdc3-5634-b7b3-70dd98e9a111",
+    "name": "OSM-416251551",
+    "lat": 43.4740653,
+    "lng": -80.5480427,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1fe1bba6-1964-5f1b-a0c0-7c9b0acd01c5",
+    "name": "OSM-416261032",
+    "lat": 43.4754859,
+    "lng": -80.544045,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2ad9a9b0-5036-5b3f-9d9c-3357062049e6",
+    "name": "OSM-416286408",
+    "lat": 43.4701795,
+    "lng": -80.5529788,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "15338e1e-e705-59c2-bea1-eb625dd69e36",
+    "name": "OSM-416294335",
+    "lat": 43.4709748,
+    "lng": -80.55339,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b5e726a2-3575-56c7-a4a3-cf963afd0ef4",
+    "name": "OSM-4211152193",
+    "lat": 43.4748495,
+    "lng": -80.5407647,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0994bad4-9c62-5b84-b1b6-e30f8b5c7606",
+    "name": "OSM-4381024792",
+    "lat": 43.4689138,
+    "lng": -80.5461315,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "97e63234-fec7-5b3e-9854-ca00ca45eee9",
+    "name": "OSM-4381024794",
+    "lat": 43.4694056,
+    "lng": -80.5465016,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "cf493937-f08b-5805-8e19-1f97551efdfe",
+    "name": "OSM-4381024796",
+    "lat": 43.4691891,
+    "lng": -80.5460887,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9763d886-9bc9-585f-8493-17457d113ec4",
+    "name": "OSM-474770378",
+    "lat": 43.4719383,
+    "lng": -80.5373209,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2528ad4a-9b49-5025-b194-05d99c25a8b8",
+    "name": "OSM-474770394",
+    "lat": 43.4726412,
+    "lng": -80.5384756,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1bffbe6e-78dc-5156-aa74-ceae394494e6",
+    "name": "OSM-513829190",
+    "lat": 43.4686102,
+    "lng": -80.5402457,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1bfbbf56-9268-5bbc-8d90-2f5c5907dcb2",
+    "name": "OSM-533769787",
+    "lat": 43.4733555,
+    "lng": -80.5503933,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2850517d-ccc0-5045-a502-7960a97c427e",
+    "name": "OSM-542897914",
+    "lat": 43.4664946,
+    "lng": -80.5422315,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ebc03753-f933-5670-ba8d-4701f05a4eab",
+    "name": "OSM-542897919",
+    "lat": 43.4664042,
+    "lng": -80.5418541,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c539db99-f384-5391-9a1d-5111554028ae",
+    "name": "OSM-542897987",
+    "lat": 43.4722106,
+    "lng": -80.5480026,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "55cb24d8-f15a-58ee-aab9-b87ee5c4499f",
+    "name": "OSM-542897988",
+    "lat": 43.4726473,
+    "lng": -80.5482584,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5e80e72f-4762-5c53-ad2a-0639dc2c5332",
+    "name": "OSM-542898017",
+    "lat": 43.4677825,
+    "lng": -80.5436591,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "22fb775d-30b2-5ff2-9ae5-27bd13f07b61",
+    "name": "OSM-542898053",
+    "lat": 43.4695935,
+    "lng": -80.5440166,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4df9a01e-cf32-509a-b1ce-30cc4a0ab643",
+    "name": "OSM-542898120",
+    "lat": 43.4709741,
+    "lng": -80.5448407,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5a35d84d-8a90-54a7-8822-947a8cac3872",
+    "name": "OSM-542898269",
+    "lat": 43.4666834,
+    "lng": -80.5410738,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9a7374b0-87fa-5b97-a0a8-02140617913b",
+    "name": "OSM-542953690",
+    "lat": 43.469282,
+    "lng": -80.5488309,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4615ea78-c8cd-5910-974b-1bcd649e78ea",
+    "name": "OSM-542953700",
+    "lat": 43.4698161,
+    "lng": -80.5452109,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a734ed1a-e5e7-5837-ae46-bb93c78b4223",
+    "name": "OSM-542953705",
+    "lat": 43.4702178,
+    "lng": -80.5453725,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c5478d47-84b2-508d-961a-adaf6ea1f57b",
+    "name": "OSM-544515475",
+    "lat": 43.475046,
+    "lng": -80.540822,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f30221bc-e259-5277-a453-4d8feb7d2f2b",
+    "name": "OSM-544515476",
+    "lat": 43.4750671,
+    "lng": -80.5404034,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c10abf8e-441c-54cc-a895-39682caf5bbd",
+    "name": "OSM-544515528",
+    "lat": 43.4755594,
+    "lng": -80.5388846,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c3a1e7ba-9f08-5f1f-b4e1-a3aff57da2cf",
+    "name": "OSM-5512386636",
+    "lat": 43.4673383,
+    "lng": -80.5432122,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9acce27f-f49c-5a33-b359-9557e74f84cb",
+    "name": "OSM-5512394448",
+    "lat": 43.4699976,
+    "lng": -80.5453949,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9ba0fd17-51c2-509c-9cf0-121f4d602944",
+    "name": "OSM-5512394456",
+    "lat": 43.4697546,
+    "lng": -80.546691,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d6d5d4a0-a4d9-5d75-aa9d-57817711c1e5",
+    "name": "OSM-5512659934",
+    "lat": 43.4698008,
+    "lng": -80.5473774,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c61a8b55-e480-5116-88de-f93517e4ea34",
+    "name": "OSM-5512659939",
+    "lat": 43.4688972,
+    "lng": -80.5464523,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "8e6ee278-46be-5ce8-b606-daed8cac871e",
+    "name": "OSM-5512659945",
+    "lat": 43.4700634,
+    "lng": -80.5459525,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1b7d9a29-bbf4-5e5c-b1ed-0fa25522af04",
+    "name": "OSM-5512659946",
+    "lat": 43.4697176,
+    "lng": -80.5460177,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "09b04cfc-a246-5b1f-b6b1-5a411868d1ea",
+    "name": "OSM-5632914541",
+    "lat": 43.4735785,
+    "lng": -80.5380145,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "af821c8b-527c-5f38-889e-9864c8da76a6",
+    "name": "OSM-5840784691",
+    "lat": 43.4708424,
+    "lng": -80.5342906,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a8d0d956-6439-5299-bdbc-7844a7f02f68",
+    "name": "OSM-584768288",
+    "lat": 43.4728773,
+    "lng": -80.5447776,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6a302de5-e350-56c9-a1c4-e724fc87601c",
+    "name": "OSM-584768394",
+    "lat": 43.4721732,
+    "lng": -80.544575,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "833d9984-d4b3-5f9f-8083-bdacb47fe0b6",
+    "name": "OSM-584768426",
+    "lat": 43.4717728,
+    "lng": -80.5443232,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "c3cd1405-d521-5282-96f8-fdf0f5eb3e14",
+    "name": "OSM-5912631993",
+    "lat": 43.4726167,
+    "lng": -80.5396262,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "40fe3550-803f-5915-836d-ee92ac531528",
+    "name": "OSM-5912631994",
+    "lat": 43.4731622,
+    "lng": -80.5399586,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "50853aad-f868-5041-9f73-b1ccacb5b265",
+    "name": "OSM-591407990",
+    "lat": 43.4734752,
+    "lng": -80.5458417,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "91bb55fc-dfea-539c-bb0c-a4ad02b01bf0",
+    "name": "OSM-608632233",
+    "lat": 43.4723427,
+    "lng": -80.549639,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6365ca28-8ac9-5bd2-a33e-9b04cccb07eb",
+    "name": "OSM-608632236",
+    "lat": 43.4725669,
+    "lng": -80.5498428,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3ed85a89-eeb8-5356-bee0-4bbb13d31dd7",
+    "name": "OSM-6088996293",
+    "lat": 43.4724738,
+    "lng": -80.5447779,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "935400c3-8863-5e21-8a6e-fa7c87454421",
+    "name": "OSM-6088996294",
+    "lat": 43.4726072,
+    "lng": -80.5444337,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "bf154689-7451-5ddb-924a-5713dc11a053",
+    "name": "OSM-626123015",
+    "lat": 43.4702335,
+    "lng": -80.5450077,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ef9ea2bd-9637-5c77-a357-274ce888e6aa",
+    "name": "OSM-626123022",
+    "lat": 43.4702421,
+    "lng": -80.5446194,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "266849fa-71ec-5070-be48-0693eb25e0aa",
+    "name": "OSM-632543918",
+    "lat": 43.4716963,
+    "lng": -80.5458897,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f09aebff-4215-5087-b9ce-15a8a1177444",
+    "name": "OSM-6391917923",
+    "lat": 43.4728549,
+    "lng": -80.5451482,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2d1b860b-cad6-5898-a84d-3e32ff6706b1",
+    "name": "OSM-6450627419",
+    "lat": 43.4735337,
+    "lng": -80.5465594,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2151ae05-bd8f-511f-8251-706e9f362628",
+    "name": "OSM-648487902",
+    "lat": 43.47595,
+    "lng": -80.5432643,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "d6779dee-5324-5996-aaf4-3e18154ccc0f",
+    "name": "OSM-6571799114",
+    "lat": 43.4704045,
+    "lng": -80.53649,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9456ed1d-f77c-579e-934a-e8dd498438f6",
+    "name": "OSM-6672790465",
+    "lat": 43.4707223,
+    "lng": -80.5359533,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "ecec1f24-7023-5cfc-b8a7-30ecc0d3a067",
+    "name": "OSM-6672790466",
+    "lat": 43.4704234,
+    "lng": -80.5356344,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "939561c3-999f-5c6f-bcf9-58e4f68d0c28",
+    "name": "OSM-6672790469",
+    "lat": 43.4705196,
+    "lng": -80.5353249,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9fdde27f-39f6-5aeb-be3c-f4a93badf485",
+    "name": "OSM-6672790472",
+    "lat": 43.4702111,
+    "lng": -80.5353409,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3cb548c8-f6ea-5634-9c07-ead21aa7f36c",
+    "name": "OSM-6809281525",
+    "lat": 43.4752335,
+    "lng": -80.5486879,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "98b35165-d13a-5114-bf7f-2934ba2d2ebd",
+    "name": "OSM-6883986649",
+    "lat": 43.4688218,
+    "lng": -80.5402353,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "0776d54c-7aac-5951-af4d-40596a773592",
+    "name": "OSM-6943961119",
+    "lat": 43.4733961,
+    "lng": -80.5402282,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "fa69f879-74d3-55f8-8b6d-43a66b827be6",
+    "name": "OSM-6949950419",
+    "lat": 43.47392,
+    "lng": -80.5372857,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e0a34a06-a9d8-543c-ae9f-79f9b55a12b9",
+    "name": "OSM-6949950425",
+    "lat": 43.4739485,
+    "lng": -80.5367806,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6c7d8c3a-0997-5c08-89a5-4406c4208720",
+    "name": "OSM-6949950439",
+    "lat": 43.4734733,
+    "lng": -80.5367531,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "e646f03a-05f8-58c1-a93d-b847dba5b2b2",
+    "name": "OSM-6949965591",
+    "lat": 43.4751817,
+    "lng": -80.5380348,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a074f30c-a989-5bd8-8f0b-fbe647aea5e2",
+    "name": "OSM-6949965621",
+    "lat": 43.4747088,
+    "lng": -80.5381393,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6bd28de4-f37f-5ea5-9719-b7afedc4460e",
+    "name": "OSM-702788339",
+    "lat": 43.4675091,
+    "lng": -80.5415655,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "b61d8f6d-835a-56d1-ad87-93f34f74798b",
+    "name": "OSM-702796490",
+    "lat": 43.4681962,
+    "lng": -80.5423899,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "4d991bba-a32c-597a-8b51-d237e7b5d965",
+    "name": "OSM-702836881",
+    "lat": 43.467328,
+    "lng": -80.5426344,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "9cc35d41-d4d5-5020-810d-f229de5ed6bc",
+    "name": "OSM-702836885",
+    "lat": 43.4670681,
+    "lng": -80.5415419,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "1918f59c-4930-5da9-b9ca-a91ba6b54327",
+    "name": "OSM-702836914",
+    "lat": 43.4670649,
+    "lng": -80.5408835,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "15bfafda-9d01-536b-9f29-3997b5975c91",
+    "name": "OSM-702836921",
+    "lat": 43.4668847,
+    "lng": -80.5411799,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "23870c9f-2e70-5ddf-8bdb-02df5005001c",
+    "name": "OSM-702836949",
+    "lat": 43.4676183,
+    "lng": -80.5428209,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "f41f7434-26b3-51ef-a4b3-9ff7779302c5",
+    "name": "OSM-703741372",
+    "lat": 43.4684044,
+    "lng": -80.5402398,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "a077da36-d398-531f-a5a1-59ae0b16365f",
+    "name": "OSM-7596776453",
+    "lat": 43.4707189,
+    "lng": -80.5411093,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5113501a-5e8f-5b1f-a3d7-0188d303aa2e",
+    "name": "OSM-7613140841",
+    "lat": 43.4705086,
+    "lng": -80.5440526,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "7d166938-a414-5695-8d19-c29a3820f0d5",
+    "name": "OSM-7613140844",
+    "lat": 43.4704189,
+    "lng": -80.5429849,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "dee2cc4b-9784-57d1-b9a8-b4ef0411d9ab",
+    "name": "OSM-8945005316",
+    "lat": 43.4760946,
+    "lng": -80.5452869,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "6a83047e-b95c-53c6-b927-d85f927af5cc",
+    "name": "OSM-9091683397",
+    "lat": 43.4720935,
+    "lng": -80.5450045,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "aec4ce63-36f9-559e-9a9a-035ae252ed8b",
+    "name": "OSM-9091683398",
+    "lat": 43.47234,
+    "lng": -80.545178,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "5e30e0b3-e348-5e3d-8b4f-74c0bd79e2a4",
+    "name": "OSM-9356754556",
+    "lat": 43.4727442,
+    "lng": -80.5494551,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "69f53419-3ab2-5e33-8cf0-277fa3826e08",
+    "name": "OSM-9356754562",
+    "lat": 43.4724218,
+    "lng": -80.5487538,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "2e908036-37cf-5b56-a356-5f334071c11c",
+    "name": "OSM-9412123834",
+    "lat": 43.4742857,
+    "lng": -80.5403775,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "009487c0-c917-5d6b-a541-bc8a67fced01",
+    "name": "OSM-9851951805",
+    "lat": 43.4695772,
+    "lng": -80.5358455,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "3664b08f-863d-571b-ad80-2eb533306e00",
+    "name": "OSM-9991207491",
+    "lat": 43.4730166,
+    "lng": -80.5507329,
+    "floor": 1,
+    "building_id": null
+  },
+  {
+    "id": "45a1dbad-859b-50bf-89bf-3f6832a4508e",
+    "name": "OSM-9997829726",
+    "lat": 43.4767858,
+    "lng": -80.5395439,
+    "floor": 1,
+    "building_id": null
+  },
+  {
     "id": "27ca6b10-6a2e-4a81-ad7d-e6fae86fb030",
     "name": "PAC-F1",
     "lat": 43.4723,
     "lng": -80.5462,
+    "floor": 1,
+    "building_id": "b4aed3ed-d8c0-487b-b4d8-be283e42a128"
+  },
+  {
+    "id": "f6f008d0-d2bc-4d60-9285-4df1c5778e09",
+    "name": "PAC-F1-P1",
+    "lat": 43.472441,
+    "lng": -80.545616,
     "floor": 1,
     "building_id": "b4aed3ed-d8c0-487b-b4d8-be283e42a128"
   },
@@ -816,10 +6160,50 @@
     "building_id": "c7554f91-533b-43d7-9dfc-63a3ecf33ef7"
   },
   {
+    "id": "d02be608-d19a-5c84-b94e-4e8e87e058d7",
+    "name": "PAS-F2-E1",
+    "lat": 43.4672108,
+    "lng": -80.5424626,
+    "floor": 2,
+    "building_id": "c7554f91-533b-43d7-9dfc-63a3ecf33ef7"
+  },
+  {
+    "id": "49bdcfa3-02da-56bb-8581-5c3ed7d0863e",
+    "name": "PAS-F2-E2",
+    "lat": 43.4668528,
+    "lng": -80.5424385,
+    "floor": 2,
+    "building_id": "c7554f91-533b-43d7-9dfc-63a3ecf33ef7"
+  },
+  {
+    "id": "cf431955-d312-4c1e-8edb-09df740601c7",
+    "name": "PAS-F2-P1",
+    "lat": 43.467778,
+    "lng": -80.5427,
+    "floor": 2,
+    "building_id": "c7554f91-533b-43d7-9dfc-63a3ecf33ef7"
+  },
+  {
     "id": "4542e4d2-b7f8-40e0-b798-2df12900d4a3",
     "name": "PHY-F1",
     "lat": 43.4707,
     "lng": -80.5415,
+    "floor": 1,
+    "building_id": "e3642b17-3ca3-411f-a131-c92478e04ab0"
+  },
+  {
+    "id": "384e5f6a-e4f4-5100-89b8-40ba9ff87379",
+    "name": "PHY-F1-E1",
+    "lat": 43.4704867,
+    "lng": -80.5416682,
+    "floor": 1,
+    "building_id": "e3642b17-3ca3-411f-a131-c92478e04ab0"
+  },
+  {
+    "id": "47029fa8-68de-5913-9291-619375d98085",
+    "name": "PHY-F1-E2",
+    "lat": 43.4707163,
+    "lng": -80.5411626,
     "floor": 1,
     "building_id": "e3642b17-3ca3-411f-a131-c92478e04ab0"
   },
@@ -832,10 +6216,34 @@
     "building_id": "e3642b17-3ca3-411f-a131-c92478e04ab0"
   },
   {
+    "id": "e615fe7c-964d-4947-a532-079331b59af7",
+    "name": "PHY-F3-P1",
+    "lat": 43.470544,
+    "lng": -80.541391,
+    "floor": 3,
+    "building_id": "e3642b17-3ca3-411f-a131-c92478e04ab0"
+  },
+  {
+    "id": "ff4e7210-51cc-41d2-a688-0295265867be",
+    "name": "PHY-F3-P2",
+    "lat": 43.470941,
+    "lng": -80.541683,
+    "floor": 3,
+    "building_id": "e3642b17-3ca3-411f-a131-c92478e04ab0"
+  },
+  {
     "id": "d1df66f8-612e-4852-904b-040eb98c8f57",
     "name": "PLAZA-F1",
     "lat": 43.472169,
     "lng": -80.538052,
+    "floor": 1,
+    "building_id": "6955808d-f040-4a5c-9cad-e2b651161adf"
+  },
+  {
+    "id": "9d1ea313-cb2c-5d63-bb30-fad1e0fa0346",
+    "name": "PLAZA-F1-E1",
+    "lat": 43.4723048,
+    "lng": -80.5381738,
     "floor": 1,
     "building_id": "6955808d-f040-4a5c-9cad-e2b651161adf"
   },
@@ -848,10 +6256,42 @@
     "building_id": "0832f0bf-37f6-488e-b357-da6a51534583"
   },
   {
+    "id": "c27ad583-6a3b-5e57-ac35-743e156bf33b",
+    "name": "QNC-F1-E1",
+    "lat": 43.4711797,
+    "lng": -80.5443213,
+    "floor": 1,
+    "building_id": "0832f0bf-37f6-488e-b357-da6a51534583"
+  },
+  {
+    "id": "6b80136f-690a-5719-9349-163d7efdbe83",
+    "name": "QNC-F1-E2",
+    "lat": 43.4709472,
+    "lng": -80.5439201,
+    "floor": 1,
+    "building_id": "0832f0bf-37f6-488e-b357-da6a51534583"
+  },
+  {
     "id": "d0af3b09-783d-46b5-8386-3b6fb30025eb",
     "name": "QNC-F2",
     "lat": 43.4712,
     "lng": -80.5441,
+    "floor": 2,
+    "building_id": "0832f0bf-37f6-488e-b357-da6a51534583"
+  },
+  {
+    "id": "2b1cacb2-0bd6-4c65-a655-d720725438b2",
+    "name": "QNC-F2-P1",
+    "lat": 43.471182,
+    "lng": -80.543599,
+    "floor": 2,
+    "building_id": "0832f0bf-37f6-488e-b357-da6a51534583"
+  },
+  {
+    "id": "17506bd5-84f4-46c7-8b65-dca64073de15",
+    "name": "QNC-F2-P2",
+    "lat": 43.471408,
+    "lng": -80.543802,
     "floor": 2,
     "building_id": "0832f0bf-37f6-488e-b357-da6a51534583"
   },
@@ -864,10 +6304,26 @@
     "building_id": "13f73f9c-c182-4e2b-90ef-326fa62c0a0a"
   },
   {
+    "id": "0d5f1af0-ebbb-5faa-8ba1-546322d5116a",
+    "name": "RA2-F1-E1",
+    "lat": 43.4781861,
+    "lng": -80.5553786,
+    "floor": 1,
+    "building_id": "13f73f9c-c182-4e2b-90ef-326fa62c0a0a"
+  },
+  {
     "id": "9a6e0837-ec22-4921-a1be-415fa3488cbd",
     "name": "RAC-F1",
     "lat": 43.478787,
     "lng": -80.554869,
+    "floor": 1,
+    "building_id": "1cfe16a7-c821-476e-9210-900c8235ec30"
+  },
+  {
+    "id": "6e377a6e-0bc2-56df-baa2-1556a16113ca",
+    "name": "RAC-F1-E1",
+    "lat": 43.4786944,
+    "lng": -80.554524,
     "floor": 1,
     "building_id": "1cfe16a7-c821-476e-9210-900c8235ec30"
   },
@@ -888,10 +6344,42 @@
     "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2"
   },
   {
+    "id": "121323c1-d032-4cdf-9312-4cd578689c9c",
+    "name": "RCH-F2-P1",
+    "lat": 43.47052,
+    "lng": -80.54063,
+    "floor": 2,
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2"
+  },
+  {
+    "id": "8faf3ddc-0e04-4f16-8ba1-6c1bc344d095",
+    "name": "RCH-F2-P2",
+    "lat": 43.47008,
+    "lng": -80.54045,
+    "floor": 2,
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2"
+  },
+  {
     "id": "52cb8b32-6bf5-4ef3-9b83-ddb6ef36a1bc",
     "name": "RCH-F3",
     "lat": 43.4703,
     "lng": -80.5407,
+    "floor": 3,
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2"
+  },
+  {
+    "id": "b906f144-ce15-5f04-85f4-3761e21e0b78",
+    "name": "RCH-F3-E1",
+    "lat": 43.4703194,
+    "lng": -80.5404871,
+    "floor": 3,
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2"
+  },
+  {
+    "id": "234e5944-4021-5394-a6c4-4ea76ec10d80",
+    "name": "RCH-F3-E2",
+    "lat": 43.4700585,
+    "lng": -80.5408039,
     "floor": 3,
     "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2"
   },
@@ -904,12 +6392,20 @@
     "building_id": "3ff26945-2722-43c2-8ac1-1baa3a4f3c87"
   },
   {
-    "id": "ea23cf59-c8bc-44cc-b93f-5b2dd44962ab",
-    "name": "RESEARCH_CENTER",
-    "lat": 43.479612,
-    "lng": -80.550089,
+    "id": "a67443ce-3af0-5542-87da-d332fd9a9611",
+    "name": "REN-F1-E1",
+    "lat": 43.468881,
+    "lng": -80.5474135,
     "floor": 1,
-    "building_id": null
+    "building_id": "3ff26945-2722-43c2-8ac1-1baa3a4f3c87"
+  },
+  {
+    "id": "9d44e43b-f455-55d9-88f8-e5f64fde2f2e",
+    "name": "REN-F1-E2",
+    "lat": 43.46882,
+    "lng": -80.5478256,
+    "floor": 1,
+    "building_id": "3ff26945-2722-43c2-8ac1-1baa3a4f3c87"
   },
   {
     "id": "2d22efec-b672-4835-a421-286bb1ca8c52",
@@ -920,122 +6416,34 @@
     "building_id": "872d9f8e-5cf6-4cd8-91fb-4dded551bd7c"
   },
   {
-    "id": "d10a27fa-7dae-492c-a3e5-9d3a25e43075",
-    "name": "RING_ROAD_CPH_N",
-    "lat": 43.471601,
-    "lng": -80.539696,
+    "id": "5e56bab4-a89a-5dc5-9c5a-76d88811b898",
+    "name": "REV-F1-E1",
+    "lat": 43.4703961,
+    "lng": -80.5540829,
     "floor": 1,
-    "building_id": null
+    "building_id": "872d9f8e-5cf6-4cd8-91fb-4dded551bd7c"
   },
   {
-    "id": "2246d081-e01d-47a3-8e4c-abdd6d28ff9d",
-    "name": "RING_ROAD_CPH_S",
-    "lat": 43.470625,
-    "lng": -80.538816,
+    "id": "0c101c67-ee76-5119-a82f-a3766631d45d",
+    "name": "REV-F1-E2",
+    "lat": 43.4701652,
+    "lng": -80.5538231,
     "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "e6488ad1-024a-4769-8a42-c57c07f34402",
-    "name": "RING_ROAD_DC",
-    "lat": 43.473041,
-    "lng": -80.541501,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "de6d071d-a3c4-477f-91de-658b87be0a2e",
-    "name": "RING_ROAD_E3_NE",
-    "lat": 43.472375,
-    "lng": -80.540785,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "2b95c8b3-0b56-41fc-9826-6fc74eabfb2c",
-    "name": "RING_ROAD_EV3",
-    "lat": 43.468295,
-    "lng": -80.543749,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "1328c8fc-75d3-4e1a-bcb7-0b82ec65e619",
-    "name": "RING_ROAD_HH",
-    "lat": 43.467201,
-    "lng": -80.540884,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "fb778fdc-db94-45a4-9208-d27cd1929cde",
-    "name": "RING_ROAD_NH",
-    "lat": 43.469611,
-    "lng": -80.543926,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "494d39f9-7a93-4563-bf98-0f7adc7d2819",
-    "name": "RING_ROAD_PAS",
-    "lat": 43.467343,
-    "lng": -80.54332,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "a204ce3f-81b6-42a6-a711-a0a2641e6215",
-    "name": "RING_ROAD_QNC",
-    "lat": 43.471032,
-    "lng": -80.544881,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "473e922b-594d-4d2d-a571-58afee069e5a",
-    "name": "RING_ROAD_SCH",
-    "lat": 43.46899,
-    "lng": -80.53991,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "0336f165-52d8-4dc9-ab0a-15d39b397fab",
-    "name": "RING_ROAD_SLC",
-    "lat": 43.471141,
-    "lng": -80.545369,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "185d3447-a59d-4a44-9fbd-d18fceadb892",
-    "name": "RING_ROAD_STC",
-    "lat": 43.470366,
-    "lng": -80.544253,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "6238ae2d-8777-417e-8d8e-05442008c4d5",
-    "name": "RING_ROAD_V1",
-    "lat": 43.471554,
-    "lng": -80.547346,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "d5d5ef69-3cb9-40ef-bb8e-044ef886d04d",
-    "name": "RING_ROAD_V1_NE",
-    "lat": 43.472356,
-    "lng": -80.548099,
-    "floor": 1,
-    "building_id": null
+    "building_id": "872d9f8e-5cf6-4cd8-91fb-4dded551bd7c"
   },
   {
     "id": "371011d4-2626-4859-a61d-5307470788f1",
     "name": "SCH-F0",
     "lat": 43.4693,
     "lng": -80.5404,
+    "floor": 0,
+    "building_id": "e50678a8-4147-4745-8f0e-84f10160d49f"
+  },
+  {
+    "id": "dedbd1bc-d250-4c59-8dbe-948932567c9d",
+    "name": "SCH-F0-P1",
+    "lat": 43.469047,
+    "lng": -80.540321,
     "floor": 0,
     "building_id": "e50678a8-4147-4745-8f0e-84f10160d49f"
   },
@@ -1048,10 +6456,50 @@
     "building_id": "e50678a8-4147-4745-8f0e-84f10160d49f"
   },
   {
+    "id": "6a64777a-e766-510d-a6c9-883c16641242",
+    "name": "SCH-F1-E1",
+    "lat": 43.4693466,
+    "lng": -80.5403731,
+    "floor": 1,
+    "building_id": "e50678a8-4147-4745-8f0e-84f10160d49f"
+  },
+  {
+    "id": "9703e7a8-e0a8-526a-a17d-71141abb32d1",
+    "name": "SCH-F1-E2",
+    "lat": 43.4691826,
+    "lng": -80.5405731,
+    "floor": 1,
+    "building_id": "e50678a8-4147-4745-8f0e-84f10160d49f"
+  },
+  {
     "id": "0e8eb605-50a1-4a3c-9989-94e391b854f0",
     "name": "SLC-F1",
     "lat": 43.4719,
     "lng": -80.5452,
+    "floor": 1,
+    "building_id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00"
+  },
+  {
+    "id": "20c94994-a59e-5299-bac0-b348c8feee64",
+    "name": "SLC-F1-E1",
+    "lat": 43.4718939,
+    "lng": -80.5453722,
+    "floor": 1,
+    "building_id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00"
+  },
+  {
+    "id": "83ebce54-1733-5059-8002-1bfeebb2a1a2",
+    "name": "SLC-F1-E2",
+    "lat": 43.4718227,
+    "lng": -80.545004,
+    "floor": 1,
+    "building_id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00"
+  },
+  {
+    "id": "383d1763-8e62-428f-a8a1-0199d04dca12",
+    "name": "SLC-F1-P1",
+    "lat": 43.472484,
+    "lng": -80.545449,
     "floor": 1,
     "building_id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00"
   },
@@ -1064,36 +6512,12 @@
     "building_id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00"
   },
   {
-    "id": "9a044617-29b5-47ce-9f9f-432a9f90df31",
-    "name": "SOUTH_OF_DC",
-    "lat": 43.471972,
-    "lng": -80.541879,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "65c97e8e-1572-4ef7-8a80-b4d3bd85a595",
-    "name": "SOUTH_OF_LIB",
-    "lat": 43.469436,
-    "lng": -80.542016,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "fb7cb1f0-e8b0-47c4-b1ce-b1735ef03911",
-    "name": "SOUTH_OF_MC",
-    "lat": 43.471601,
-    "lng": -80.543505,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "304e6ab4-5687-49d1-9585-622faf5c4bf6",
-    "name": "SOUTH_OF_RAC",
-    "lat": 43.478322,
-    "lng": -80.554491,
-    "floor": 1,
-    "building_id": null
+    "id": "aebd0a34-1956-43d8-9204-375fbccfa432",
+    "name": "SLC-F2-P1",
+    "lat": 43.472105,
+    "lng": -80.54502,
+    "floor": 2,
+    "building_id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00"
   },
   {
     "id": "81550d6f-239c-4b24-b6b2-b8ca39bfc37c",
@@ -1104,10 +6528,50 @@
     "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92"
   },
   {
+    "id": "cb2c43e5-bfb5-59d2-9d76-fbd1df6187b3",
+    "name": "STC-F1-E1",
+    "lat": 43.4704579,
+    "lng": -80.5431846,
+    "floor": 1,
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92"
+  },
+  {
+    "id": "b280a611-659f-5811-b8c3-280e821fbf06",
+    "name": "STC-F1-E2",
+    "lat": 43.4705029,
+    "lng": -80.543623,
+    "floor": 1,
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92"
+  },
+  {
+    "id": "b113a0b9-8a2b-4aae-b008-5e8132894aed",
+    "name": "STC-F1-P1",
+    "lat": 43.470627,
+    "lng": -80.5433785,
+    "floor": 1,
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92"
+  },
+  {
     "id": "4c9023f7-b6f4-498c-b92b-b09f47a8961d",
     "name": "STC-F3",
     "lat": 43.4705,
     "lng": -80.5434,
+    "floor": 3,
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92"
+  },
+  {
+    "id": "0e4b732c-20e9-4aed-9436-3f6639a9fa30",
+    "name": "STC-F3-P1",
+    "lat": 43.470481,
+    "lng": -80.543692,
+    "floor": 3,
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92"
+  },
+  {
+    "id": "1b2f2a4b-50cf-40c3-8580-d95618bf4417",
+    "name": "STC-F3-P2",
+    "lat": 43.470627,
+    "lng": -80.5433785,
     "floor": 3,
     "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92"
   },
@@ -1128,10 +6592,34 @@
     "building_id": "a4e4189c-d15c-4440-a87b-8cdb6e9b1dcb"
   },
   {
+    "id": "d1e839b5-523b-5a7d-a72a-6a5b63c464d7",
+    "name": "STJ-F1-E1",
+    "lat": 43.4695335,
+    "lng": -80.5459181,
+    "floor": 1,
+    "building_id": "a4e4189c-d15c-4440-a87b-8cdb6e9b1dcb"
+  },
+  {
+    "id": "18b602e3-5d88-5214-aa90-ac47bd3432fa",
+    "name": "STJ-F1-E2",
+    "lat": 43.4693569,
+    "lng": -80.5457957,
+    "floor": 1,
+    "building_id": "a4e4189c-d15c-4440-a87b-8cdb6e9b1dcb"
+  },
+  {
     "id": "7b69c9b1-61e6-48e7-b02f-30b103da5797",
     "name": "TC-F0",
     "lat": 43.469,
     "lng": -80.5413,
+    "floor": 0,
+    "building_id": "14a4ac66-4c5b-4499-ac7a-7c30e04fafca"
+  },
+  {
+    "id": "6a8b781a-91c4-4515-97bc-0c201a3ecf54",
+    "name": "TC-F0-P1",
+    "lat": 43.468811,
+    "lng": -80.541091,
     "floor": 0,
     "building_id": "14a4ac66-4c5b-4499-ac7a-7c30e04fafca"
   },
@@ -1144,10 +6632,34 @@
     "building_id": "14a4ac66-4c5b-4499-ac7a-7c30e04fafca"
   },
   {
+    "id": "ae24a64a-3100-523d-9bc2-3f607590683e",
+    "name": "TC-F1-E1",
+    "lat": 43.4690256,
+    "lng": -80.5413697,
+    "floor": 1,
+    "building_id": "14a4ac66-4c5b-4499-ac7a-7c30e04fafca"
+  },
+  {
+    "id": "f6d1378f-6861-5124-8ecb-02748b9683be",
+    "name": "TC-F1-E2",
+    "lat": 43.469007,
+    "lng": -80.541183,
+    "floor": 1,
+    "building_id": "14a4ac66-4c5b-4499-ac7a-7c30e04fafca"
+  },
+  {
     "id": "3215e6d9-546d-4a3c-a71d-e73aab3c5858",
     "name": "TJB-F1",
     "lat": 43.4791,
     "lng": -80.5484,
+    "floor": 1,
+    "building_id": "3baf3d4c-84cb-4e1e-8389-5884ec83c0e2"
+  },
+  {
+    "id": "302eba0f-35f5-56d2-8e73-ad2b70794c71",
+    "name": "TJB-F1-E1",
+    "lat": 43.4789036,
+    "lng": -80.5483702,
     "floor": 1,
     "building_id": "3baf3d4c-84cb-4e1e-8389-5884ec83c0e2"
   },
@@ -1160,10 +6672,50 @@
     "building_id": "2ba0f680-5ff7-45be-91d5-0e938cebd3f1"
   },
   {
+    "id": "df64803f-2f17-5f67-be78-796f5441dc5a",
+    "name": "TRANSIT-F1-E1",
+    "lat": 43.4741435,
+    "lng": -80.5401491,
+    "floor": 1,
+    "building_id": "2ba0f680-5ff7-45be-91d5-0e938cebd3f1"
+  },
+  {
+    "id": "ad48e89b-f5f5-46a6-a669-f16d1ac87e0e",
+    "name": "TUNNEL_JCT_ARTS_EAST",
+    "lat": 43.46864,
+    "lng": -80.54162,
+    "floor": 0,
+    "building_id": null
+  },
+  {
+    "id": "2f258161-cd06-46b5-a957-678e4702412a",
+    "name": "TUNNEL_JCT_ARTS_WEST",
+    "lat": 43.46867,
+    "lng": -80.5422,
+    "floor": 0,
+    "building_id": null
+  },
+  {
     "id": "064f0103-8ad6-4cc4-aa89-2e69d0f81901",
     "name": "UC-F1",
     "lat": 43.4724,
     "lng": -80.5474,
+    "floor": 1,
+    "building_id": "5192c44f-face-4703-8ca5-885ec54c4f61"
+  },
+  {
+    "id": "5adb6778-cc72-5dc0-b05f-9bff387e5a6f",
+    "name": "UC-F1-E1",
+    "lat": 43.4723566,
+    "lng": -80.5475097,
+    "floor": 1,
+    "building_id": "5192c44f-face-4703-8ca5-885ec54c4f61"
+  },
+  {
+    "id": "97125161-aa75-55d6-b02d-b1a85c6d9e18",
+    "name": "UC-F1-E2",
+    "lat": 43.472497,
+    "lng": -80.5472281,
     "floor": 1,
     "building_id": "5192c44f-face-4703-8ca5-885ec54c4f61"
   },
@@ -1176,6 +6728,22 @@
     "building_id": "85514293-8890-4c40-bc17-f09b85dc08f0"
   },
   {
+    "id": "99a6234d-9a99-57b6-ace8-f3dde6bfda0f",
+    "name": "UTD-F1-E1",
+    "lat": 43.4679698,
+    "lng": -80.5462898,
+    "floor": 1,
+    "building_id": "85514293-8890-4c40-bc17-f09b85dc08f0"
+  },
+  {
+    "id": "d490c334-e1ae-5ebb-af73-9022bf4819de",
+    "name": "UTD-F1-E2",
+    "lat": 43.4676212,
+    "lng": -80.5463248,
+    "floor": 1,
+    "building_id": "85514293-8890-4c40-bc17-f09b85dc08f0"
+  },
+  {
     "id": "f3982607-e61a-4915-a336-bc9102bc6d8e",
     "name": "UWP-F1",
     "lat": 43.4707,
@@ -1184,12 +6752,20 @@
     "building_id": "355d720f-5c87-499d-89a9-291df1808783"
   },
   {
-    "id": "ae450f4a-91f7-4169-ab4a-282b8bb1c9cc",
-    "name": "UW_STATION",
-    "lat": 43.474781,
-    "lng": -80.546624,
+    "id": "766f6836-d4ea-57cc-b21b-4a482f30c103",
+    "name": "UWP-F1-E1",
+    "lat": 43.4708001,
+    "lng": -80.5357035,
     "floor": 1,
-    "building_id": null
+    "building_id": "355d720f-5c87-499d-89a9-291df1808783"
+  },
+  {
+    "id": "fb834459-54ec-56d5-b5a0-9f33fe2ae4a5",
+    "name": "UWP-F1-E2",
+    "lat": 43.4706642,
+    "lng": -80.5356915,
+    "floor": 1,
+    "building_id": "355d720f-5c87-499d-89a9-291df1808783"
   },
   {
     "id": "5a9798e7-20f2-4399-beff-f9e65c009d8d",
@@ -1200,27 +6776,11 @@
     "building_id": "2c35c309-b5f9-4808-bdc7-18bcd2e08acb"
   },
   {
-    "id": "5c537717-c7fe-4e2a-86f3-e4b7fffc8e6c",
-    "name": "WEST_OF_AL",
-    "lat": 43.468743,
-    "lng": -80.542126,
+    "id": "7cb9e0b0-162b-53f5-8fbe-ac67157c8aae",
+    "name": "V1-F1-E1",
+    "lat": 43.4714248,
+    "lng": -80.5502127,
     "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "b4f233f6-aeab-429b-a905-7993489f8646",
-    "name": "WEST_OF_DC",
-    "lat": 43.472428,
-    "lng": -80.542625,
-    "floor": 1,
-    "building_id": null
-  },
-  {
-    "id": "85b1123e-27f5-4ab4-9654-a75b9a81a81a",
-    "name": "WEST_OF_TJB",
-    "lat": 43.479005,
-    "lng": -80.549435,
-    "floor": 1,
-    "building_id": null
+    "building_id": "2c35c309-b5f9-4808-bdc7-18bcd2e08acb"
   }
 ]

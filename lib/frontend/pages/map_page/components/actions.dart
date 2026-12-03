@@ -49,8 +49,8 @@ class MapActions extends StatelessWidget {
                 final singleSelection =
                     mapState is MapIdeal &&
                             !hasRoute &&
-                            mapState.selectedBuildings.length == 1
-                        ? mapState.selectedBuildings.first
+                            mapState.selectedEndpoints.length == 1
+                        ? mapState.selectedEndpoints.first
                         : null;
 
                 return Stack(
@@ -64,7 +64,7 @@ class MapActions extends StatelessWidget {
                             maxWidth: routeCardMaxWidth,
                           ),
                           child: _SelectionHintChip(
-                            buildingName: singleSelection.name,
+                            endpointName: singleSelection.displayName,
                             onClear: () {
                               context.read<MapBloc>().add(MapClearSelection());
                             },
@@ -221,11 +221,11 @@ class _WeatherModeFab extends StatelessWidget {
 
 class _SelectionHintChip extends StatelessWidget {
   const _SelectionHintChip({
-    required this.buildingName,
+    required this.endpointName,
     required this.onClear,
   });
 
-  final String buildingName;
+  final String endpointName;
   final VoidCallback onClear;
 
   @override
@@ -254,7 +254,7 @@ class _SelectionHintChip extends StatelessWidget {
             const SizedBox(width: AppSpacing.xxs),
             Flexible(
               child: Text(
-                'From $buildingName — tap destination',
+                'From $endpointName — tap destination',
                 style: textTheme.labelMedium?.copyWith(
                   color: colorScheme.onSurface,
                 ),

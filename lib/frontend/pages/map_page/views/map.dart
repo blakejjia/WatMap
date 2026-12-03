@@ -97,6 +97,9 @@ class _OSMapState extends State<OSMap> {
           cameraConstraint: CameraConstraint.containCenter(
             bounds: campusBounds,
           ),
+          onTap: (_, latLng) {
+            context.read<MapBloc>().add(MapSelectPoint(latLng));
+          },
         ),
         children: [
           TileLayer(
@@ -129,6 +132,15 @@ class _OSMapState extends State<OSMap> {
             builder: (context, state) {
               final markers = _buildingMarkers(state, context);
               return MarkerLayer(markers: markers);
+            },
+          ),
+          BlocBuilder<MapBloc, MapState>(
+            builder: (context, state) {
+              final markers = _pointEndpointMarkers(state, context);
+              if (markers.isNotEmpty) {
+                return MarkerLayer(markers: markers);
+              }
+              return const SizedBox.shrink();
             },
           ),
           if (userLocation != null)

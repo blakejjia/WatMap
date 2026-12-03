@@ -1,7 +1,8 @@
 // ignore: depend_on_referenced_packages
 import 'package:bloc/bloc.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_map/flutter_map.dart';
+import 'package:latlong2/latlong.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../backend/model/models.dart';
 import '../../../backend/repositories/map_repository.dart';
@@ -20,6 +21,7 @@ class MapBloc extends Bloc<MapEvent, MapState> {
        super(MapInitial(camera: MapCamera.initialCamera(const MapOptions()))) {
     on<MapLoad>(_mapLoad);
     on<MapSelectBuilding>(_mapSelectBuilding);
+    on<MapSelectPoint>(_mapSelectPoint);
     on<MapClearSelection>(_mapClearSelection);
     on<_MapFindRoute>(_mapFindRoute);
     on<MapRecalculateRoute>(_mapRecalculateRoute);
@@ -40,37 +42,60 @@ class MapBloc extends Bloc<MapEvent, MapState> {
     emit(MapIdeal(const [], map, camera: state.camera));
   }
 
-  void _mapSelectBuilding(MapSelectBuilding event, Emitter<MapState> emit) {
+  bool _sameEndpoint(RouteEndpoint a, RouteEndpoint b) {
+    if (a is BuildingEndpoint && b is BuildingEndpoint) {
+      return a.building.id == b.building.id;
+    }
+    if (a is PointEndpoint && b is PointEndpoint) {
+      return const Distance().as(
+            LengthUnit.Meter,
+            a.position,
+            b.position,
+          ) <=
+          5.0;
+    }
+    return false;
+  }
+
+  void _selectEndpoint(RouteEndpoint endpoint, Emitter<MapState> emit) {
     if (state is! MapIdeal) return;
 
     final currentState = state as MapIdeal;
-    final currentSelection = currentState.selectedBuildings;
+    final currentSelection = currentState.selectedEndpoints;
 
-    if (currentSelection.contains(event.building)) {
-      // Remove the building and clear any active route
+    if (currentSelection.any((e) => _sameEndpoint(e, endpoint))) {
       final updated =
-          currentSelection
-              .whereType<Building>()
-              .where((b) => b != event.building)
-              .toList();
-
+          currentSelection.where((e) => !_sameEndpoint(e, endpoint)).toList();
       emit(MapIdeal(updated, currentState.map, camera: currentState.camera));
     } else {
-      final List<Building> updated;
+      final List<RouteEndpoint> updated;
       if (currentSelection.length == 2) {
-        // Clear and start over with new building
-        updated = [event.building];
+        updated = [endpoint];
       } else {
-        updated = [...currentSelection.whereType<Building>(), event.building];
+        updated = [...currentSelection, endpoint];
       }
 
       emit(MapIdeal(updated, currentState.map, camera: currentState.camera));
 
-      // Only find route if we have exactly 2 selected buildings
       if (updated.length == 2) {
         add(_MapFindRoute(updated[0], updated[1], _getWeather()));
       }
     }
+  }
+
+  void _mapSelectBuilding(MapSelectBuilding event, Emitter<MapState> emit) {
+    _selectEndpoint(BuildingEndpoint(event.building), emit);
+  }
+
+  void _mapSelectPoint(MapSelectPoint event, Emitter<MapState> emit) {
+    _selectEndpoint(
+      PointEndpoint(
+        event.point,
+        label: event.label,
+        isUserLocation: event.isUserLocation,
+      ),
+      emit,
+    );
   }
 
   void _mapClearSelection(MapClearSelection event, Emitter<MapState> emit) {
@@ -84,7 +109,7 @@ class MapBloc extends Bloc<MapEvent, MapState> {
     Emitter<MapState> emit,
   ) {
     if (state is! MapIdeal) return;
-    final selected = (state as MapIdeal).selectedBuildings.whereType<Building>().toList();
+    final selected = (state as MapIdeal).selectedEndpoints;
     if (selected.length == 2) {
       add(_MapFindRoute(selected[0], selected[1], event.weather));
     }
@@ -96,7 +121,7 @@ class MapBloc extends Bloc<MapEvent, MapState> {
   ) async {
     if (state is! MapIdeal) return;
     final currentState = state as MapIdeal;
-    final route = await findRoute(
+    final route = await findRouteForEndpoints(
       currentState.map,
       event.start,
       event.end,
@@ -105,7 +130,7 @@ class MapBloc extends Bloc<MapEvent, MapState> {
     if (route == null) return;
     emit(
       MapTriedFoundRoute(
-        currentState.selectedBuildings,
+        currentState.selectedEndpoints,
         route,
         route.isNotEmpty,
         currentState.map,

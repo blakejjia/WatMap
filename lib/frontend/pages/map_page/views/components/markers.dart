@@ -46,6 +46,84 @@ List<Marker> _buildingMarkers(MapState state, BuildContext context) {
   return [];
 }
 
+List<Marker> _pointEndpointMarkers(MapState state, BuildContext context) {
+  if (state is! MapIdeal) return const [];
+  final endpoints = state.selectedEndpoints;
+  if (endpoints.isEmpty) return const [];
+
+  final colorScheme = Theme.of(context).colorScheme;
+  final double rotation = -state.camera.rotation * pi / 180;
+  final List<Marker> markers = [];
+
+  for (int i = 0; i < endpoints.length; i++) {
+    final ep = endpoints[i];
+    if (ep is! PointEndpoint) continue;
+    final isDestination = i == 1;
+    final fillColor = isDestination ? colorScheme.tertiary : colorScheme.primary;
+    final onFillColor =
+        isDestination ? colorScheme.onTertiary : colorScheme.onPrimary;
+    final iconData =
+        isDestination ? Icons.flag_rounded : Icons.trip_origin_rounded;
+
+    markers.add(
+      Marker(
+        point: ep.position,
+        alignment: Alignment.center,
+        width: 40,
+        height: 40,
+        child: Semantics(
+          button: true,
+          selected: true,
+          label: ep.displayName,
+          child: Tooltip(
+            message: ep.displayName,
+            child: GestureDetector(
+              behavior: HitTestBehavior.opaque,
+              onTap: () {
+                context.read<MapBloc>().add(
+                  MapSelectPoint(
+                    ep.position,
+                    label: ep.label,
+                    isUserLocation: ep.isUserLocation,
+                  ),
+                );
+              },
+              child: Center(
+                child: Transform.rotate(
+                  angle: rotation,
+                  child: Container(
+                    width: 28,
+                    height: 28,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: fillColor,
+                      border: Border.all(
+                        color: colorScheme.surface,
+                        width: 2.0,
+                      ),
+                      boxShadow: [
+                        BoxShadow(
+                          color: colorScheme.shadow.withValues(alpha: 0.35),
+                          blurRadius: 6,
+                          offset: const Offset(0, 1),
+                        ),
+                      ],
+                    ),
+                    alignment: Alignment.center,
+                    child: Icon(iconData, size: 15, color: onFillColor),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  return markers;
+}
+
 Widget _buildingMarkerChip({
   required Building building,
   required double scalar,

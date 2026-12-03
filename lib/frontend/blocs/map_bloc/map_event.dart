@@ -11,6 +11,18 @@ final class MapSelectBuilding extends MapEvent {
   MapSelectBuilding(this.building);
 }
 
+final class MapSelectPoint extends MapEvent {
+  final LatLng point;
+  final String label;
+  final bool isUserLocation;
+
+  MapSelectPoint(
+    this.point, {
+    this.label = 'Selected Point',
+    this.isUserLocation = false,
+  });
+}
+
 final class MapClearSelection extends MapEvent {}
 
 final class MapRecalculateRoute extends MapEvent {
@@ -20,8 +32,8 @@ final class MapRecalculateRoute extends MapEvent {
 }
 
 final class _MapFindRoute extends MapEvent {
-  final Building start;
-  final Building end;
+  final RouteEndpoint start;
+  final RouteEndpoint end;
   final Weather weather;
 
   _MapFindRoute(this.start, this.end, this.weather);

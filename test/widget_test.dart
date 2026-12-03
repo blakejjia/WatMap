@@ -50,9 +50,13 @@ void main() {
     });
 
     test('loads all bundled buildings, locations, and paths', () {
-      expect(campusMap.buildings.length, 66);
-      expect(campusMap.locations.length, 153);
-      expect(campusMap.paths.length, 366);
+      expect(campusMap.buildings.length, 64);
+      expect(campusMap.locations.length, 848);
+      expect(campusMap.paths.length, 1365);
+      expect(
+        campusMap.buildings.any((b) => b.name == 'ARC' || b.name == 'DMS'),
+        isFalse,
+      );
     });
 
     test('finds a valid route between MC and DC in snowy and sunny modes', () async {
@@ -81,6 +85,25 @@ void main() {
       expect(sunnyRoute!.isNotEmpty, isTrue);
     });
 
+    test('QNC to B1 route splits bridge and bypasses B2 hub', () async {
+      final qnc = campusMap.buildings.firstWhere((b) => b.name == 'QNC');
+      final b1 = campusMap.buildings.firstWhere((b) => b.name == 'B1');
+      final route = await findRoute(
+        campusMap,
+        qnc,
+        b1,
+        weather: Weather.snowy,
+      );
+
+      expect(route, isNotNull);
+      expect(route!.paths.any((p) => p.pathType == PATH_BRIDGE), isTrue);
+      expect(route.paths.any((p) => p.pathType == PATH_INSIDE), isTrue);
+      expect(
+        route.locations.any((l) => l.name == 'B2-F2'),
+        isFalse,
+      );
+    });
+
     test('snowy mode penalizes outside paths compared to indoor paths', () {
       final locA = campusMap.locations.first;
       final locB = campusMap.locations.last;
@@ -106,6 +129,48 @@ void main() {
         outsidePath.getCost(campusMap, weather: Weather.sunny),
         equals(insidePath.getCost(campusMap, weather: Weather.sunny)),
       );
+    });
+
+    test('supports point-to-point, point-to-building, and building-to-point endpoints', () async {
+      final dc = campusMap.buildings.firstWhere((b) => b.name == 'DC');
+      const ptA = PointEndpoint(
+        LatLng(43.4724, -80.5446),
+        label: 'Ring Rd Walk',
+      );
+      const ptB = PointEndpoint(
+        LatLng(43.4703, -80.5407),
+        label: 'Engineering Courtyard',
+      );
+
+      final ptToPt = await findRouteForEndpoints(
+        campusMap,
+        ptA,
+        ptB,
+        weather: Weather.sunny,
+      );
+      expect(ptToPt, isNotNull);
+      expect(ptToPt!.isNotEmpty, isTrue);
+      expect(ptToPt.getMeter(campusMap), greaterThan(0));
+      expect(ptToPt.getTime(campusMap), greaterThan(0));
+      expect(ptToPt.buildLocationLookup(campusMap).containsKey(ptToPt.start.id), isTrue);
+
+      final ptToBldg = await findRouteForEndpoints(
+        campusMap,
+        ptA,
+        BuildingEndpoint(dc),
+        weather: Weather.snowy,
+      );
+      expect(ptToBldg, isNotNull);
+      expect(ptToBldg!.getMeter(campusMap), greaterThan(0));
+
+      final bldgToPt = await findRouteForEndpoints(
+        campusMap,
+        BuildingEndpoint(dc),
+        ptB,
+        weather: Weather.snowy,
+      );
+      expect(bldgToPt, isNotNull);
+      expect(bldgToPt!.getMeter(campusMap), greaterThan(0));
     });
   });
 

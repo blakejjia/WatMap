@@ -13,18 +13,6 @@
     }
   },
   {
-    "id": "310f352a-e638-4d51-9264-ce1b01dbac66",
-    "name": "ARC",
-    "full_name": "School of Architecture",
-    "lat": 43.3582,
-    "lng": -80.3167,
-    "main_floor": 1,
-    "description": "this is located in Melville Street, Cambridge. I have not been there yet.",
-    "other_info": {
-      "accessibility": "https://uwaterloo.ca/accessibility/getting-around/building-accessibility/architecture-arc"
-    }
-  },
-  {
     "id": "c841d290-bab8-4615-a587-b28729df8a81",
     "name": "AVR",
     "full_name": "Autonomous Vehicle Research and Intelligence Lab",
@@ -132,19 +120,6 @@
     "other_info": {
       "tag": "math buildings",
       "buildingNum": 37
-    }
-  },
-  {
-    "id": "9bc7379f-3106-43fb-8299-b9fb530569d0",
-    "name": "DMS",
-    "full_name": "Digital Media Stratford",
-    "lat": 43.368,
-    "lng": -80.9824,
-    "main_floor": 1,
-    "description": "Located in Stratford, a town near waterloo. I have some mates studying there.",
-    "other_info": {
-      "buildingNum": 55,
-      "accessibility": "https://uwaterloo.ca/accessibility/getting-around/building-accessibility/stratford-school-dms"
     }
   },
   {

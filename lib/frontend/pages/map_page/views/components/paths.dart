@@ -4,13 +4,18 @@ part of '../map.dart';
 List<LatLng> _segmentPoints(
   MyPath path,
   MyMap map, {
+  Map<String, Location>? locationLookup,
   LatLng? prependStart,
   LatLng? appendEnd,
 }) {
   if (path.pathType == PATH_STAIRS) return const [];
 
-  final locA = map.locations.firstWhere((e) => e.id == path.locAId);
-  final locB = map.locations.firstWhere((e) => e.id == path.locBId);
+  final locA =
+      locationLookup?[path.locAId] ??
+      map.locations.firstWhere((e) => e.id == path.locAId);
+  final locB =
+      locationLookup?[path.locBId] ??
+      map.locations.firstWhere((e) => e.id == path.locBId);
   final rawPoints = path.route?['route'] as List<dynamic>?;
 
   final List<LatLng> points = [
@@ -45,21 +50,11 @@ List<Polyline> _paths(MapTriedFoundRoute state, BuildContext context) {
 
   final List<Polyline> casingLayer = [];
   final List<Polyline> coreLayer = [];
+  final lookup = state.route.buildLocationLookup(state.map);
 
   for (int i = 0; i < nonStairs.length; i++) {
     final path = nonStairs[i];
-    final points = _segmentPoints(
-      path,
-      state.map,
-      prependStart:
-          i == 0
-              ? LatLng(state.route.start.lat, state.route.start.lng)
-              : null,
-      appendEnd:
-          i == nonStairs.length - 1
-              ? LatLng(state.route.end.lat, state.route.end.lng)
-              : null,
-    );
+    final points = _segmentPoints(path, state.map, locationLookup: lookup);
     if (points.length < 2) continue;
 
     switch (path.pathType) {
@@ -196,19 +191,22 @@ LatLng _polylineMidpoint(List<LatLng> points) {
 }
 
 /// Builds subtle midpoint micro-badges for [PATH_BRIDGE] and [PATH_TUNNEL]
-/// segments when zoomed in (`zoom >= 16.0`) and segment length >= 15m.
+/// segments when zoomed in (`zoom >= 16.0`) and segment length >= 5m.
 List<Marker> _pathBadges(MapTriedFoundRoute state, BuildContext context) {
   if (state.camera.zoom < 16.0 || state.route.paths.isEmpty) return const [];
 
   final colorScheme = Theme.of(context).colorScheme;
   final double rotation = -state.camera.rotation * pi / 180;
   final List<Marker> badges = [];
+  final lookup = state.route.buildLocationLookup(state.map);
 
   for (final path in state.route.paths) {
     if (path.pathType != PATH_BRIDGE && path.pathType != PATH_TUNNEL) continue;
-    if (path.getMeter(state.map) < 15) continue;
+    final locA = lookup[path.locAId];
+    final locB = lookup[path.locBId];
+    if (path.getMeter(state.map, locA: locA, locB: locB) < 5) continue;
 
-    final points = _segmentPoints(path, state.map);
+    final points = _segmentPoints(path, state.map, locationLookup: lookup);
     if (points.length < 2) continue;
 
     final midpoint = _polylineMidpoint(points);

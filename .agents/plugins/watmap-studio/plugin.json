@@ -1,0 +1,6 @@
+{
+  "name": "watmap-studio",
+  "displayName": "WatMap Studio",
+  "description": "Live campus map graph editor, WatMap A* route simulator, and diagnostics MCP server for assets/data/*.json.",
+  "version": "1.0.0"
+}

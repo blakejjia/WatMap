@@ -17,10 +17,15 @@ class RoutePage extends StatelessWidget {
   Widget build(BuildContext context) {
     final MyRoute route = state.route;
     final MyMap map = state.map;
+    final lookup = route.buildLocationLookup(map);
+    final title =
+        state.selectedEndpoints.length == 2
+            ? '${state.selectedEndpoints[0].displayName} → ${state.selectedEndpoints[1].displayName}'
+            : '${route.start.name} → ${route.end.name}';
 
     return Scaffold(
       appBar: AppBar(
-        title: Text('${route.start.name} → ${route.end.name}'),
+        title: Text(title),
       ),
       body: LayoutBuilder(
         builder: (context, constraints) {
@@ -46,7 +51,13 @@ class RoutePage extends StatelessWidget {
                   _EndpointCard(
                     icon: Icons.trip_origin_rounded,
                     label: 'Start',
-                    locationText: route.paths.first.toLocAString(map),
+                    locationText:
+                        route.paths.isNotEmpty
+                            ? route.paths.first.toLocAString(
+                              map,
+                              locationLookup: lookup,
+                            )
+                            : route.start.toReadableString(),
                     isDestination: false,
                   ),
                   const SizedBox(height: AppSpacing.xs),
@@ -54,6 +65,7 @@ class RoutePage extends StatelessWidget {
                     _PathStepCard(
                       path: route.paths[i],
                       map: map,
+                      locationLookup: lookup,
                       stepNumber: i + 1,
                     ),
                     const SizedBox(height: AppSpacing.xs),
@@ -61,7 +73,13 @@ class RoutePage extends StatelessWidget {
                   _EndpointCard(
                     icon: Icons.flag_rounded,
                     label: 'Arrive',
-                    locationText: route.paths.last.toLocBString(map),
+                    locationText:
+                        route.paths.isNotEmpty
+                            ? route.paths.last.toLocBString(
+                              map,
+                              locationLookup: lookup,
+                            )
+                            : route.end.toReadableString(),
                     isDestination: true,
                   ),
                 ],

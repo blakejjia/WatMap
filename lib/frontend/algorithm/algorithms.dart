@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:latlong2/latlong.dart';
 import 'package:uuid/uuid.dart';
 import 'package:watmap/backend/model/models.dart';
@@ -63,14 +65,14 @@ extension AlgorPath on MyPath {
     return pathType == PATH_BRIDGE || pathType == PATH_TUNNEL;
   }
 
-  List<LatLng> getRoute(MyMap map) {
+  List<LatLng> getRoute(MyMap map, {Location? locA, Location? locB}) {
     if (pathType == PATH_STAIRS) {
       return [];
     }
     final rawPoints = route?["route"] as List<dynamic>?;
     if (rawPoints == null || rawPoints.isEmpty) {
-      final a = map.locations.firstWhere((e) => e.id == locAId);
-      final b = map.locations.firstWhere((e) => e.id == locBId);
+      final a = locA ?? map.locations.firstWhere((e) => e.id == locAId);
+      final b = locB ?? map.locations.firstWhere((e) => e.id == locBId);
       return [LatLng(a.lat, a.lng), LatLng(b.lat, b.lng)];
     }
     return rawPoints
@@ -84,29 +86,27 @@ extension AlgorPath on MyPath {
         .toList();
   }
 
-  double getCost(MyMap map, {Weather weather = Weather.snowy}) {
-    final a = map.locations.firstWhere((e) => e.id == locAId);
-    final b = map.locations.firstWhere((e) => e.id == locBId);
+  double getCost(
+    MyMap map, {
+    Weather weather = Weather.snowy,
+    Location? locA,
+    Location? locB,
+  }) {
     if (pathType == PATH_STAIRS) {
+      final a = locA ?? map.locations.firstWhere((e) => e.id == locAId);
+      final b = locB ?? map.locations.firstWhere((e) => e.id == locBId);
       return (a.floor - b.floor).abs() * AppStrings.stairsCost;
     }
-    // Otherwise use the Euclidean distance.
-    double cost = const Distance().as(
-      LengthUnit.Meter,
-      LatLng(a.lat, a.lng),
-      LatLng(b.lat, b.lng),
-    );
-    // Penalize going outside.
-    cost *= typeMultiplier(weather);
-    return cost;
+    // Score edges using full polyline distance and weather multiplier.
+    return getMeter(map, locA: locA, locB: locB) * typeMultiplier(weather);
   }
 
-  double getMeter(MyMap map) {
+  double getMeter(MyMap map, {Location? locA, Location? locB}) {
     if (pathType == PATH_STAIRS) {
       return 0;
     }
-    final a = map.locations.firstWhere((e) => e.id == locAId);
-    final b = map.locations.firstWhere((e) => e.id == locBId);
+    final a = locA ?? map.locations.firstWhere((e) => e.id == locAId);
+    final b = locB ?? map.locations.firstWhere((e) => e.id == locBId);
     final rawPoints = route?["route"] as List<dynamic>?;
     if (rawPoints == null || rawPoints.isEmpty) {
       return const Distance().as(
@@ -136,49 +136,52 @@ extension AlgorPath on MyPath {
     return dist;
   }
 
-  double getTime(MyMap map) {
-    final a = map.locations.firstWhere((e) => e.id == locAId);
-    final b = map.locations.firstWhere((e) => e.id == locBId);
+  double getTime(MyMap map, {Location? locA, Location? locB}) {
     if (pathType == PATH_STAIRS) {
+      final a = locA ?? map.locations.firstWhere((e) => e.id == locAId);
+      final b = locB ?? map.locations.firstWhere((e) => e.id == locBId);
       final int floorDifference = (a.floor - b.floor).abs();
       return 50 + (floorDifference - 1) * 30;
     }
-    // Otherwise use the Euclidean distance.
-    final routePoints = getRoute(map);
-    double dist = 0;
-    for (int i = 0; i < routePoints.length - 1; i++) {
-      dist += const Distance().as(
-        LengthUnit.Meter,
-        routePoints[i],
-        routePoints[i + 1],
-      );
-    }
-    return dist / AppStrings.walkSpeed;
+    return getMeter(map, locA: locA, locB: locB) / AppStrings.walkSpeed;
   }
 }
 
 extension AlgorRoute on MyRoute {
   List<LatLng> getRoute(MyMap map) {
+    final lookup = buildLocationLookup(map);
     final List<LatLng> route = [];
     for (final p in paths) {
       if (p.pathType == PATH_STAIRS) continue;
-      route.addAll(p.getRoute(map));
+      route.addAll(
+        p.getRoute(map, locA: lookup[p.locAId], locB: lookup[p.locBId]),
+      );
     }
     return route;
   }
 
   double getTime(MyMap map) {
+    final lookup = buildLocationLookup(map);
     double time = 0;
     for (final path in paths) {
-      time += path.getTime(map);
+      time += path.getTime(
+        map,
+        locA: lookup[path.locAId],
+        locB: lookup[path.locBId],
+      );
     }
     return time;
   }
 
   double getMeter(MyMap map) {
+    final lookup = buildLocationLookup(map);
     double meter = 0;
     for (final path in paths) {
-      meter += path.getMeter(map);
+      meter += path.getMeter(
+        map,
+        locA: lookup[path.locAId],
+        locB: lookup[path.locBId],
+      );
     }
     return meter;
   }

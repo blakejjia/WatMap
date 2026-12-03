@@ -59,7 +59,9 @@ class RouteSummaryCard extends StatelessWidget {
                 const SizedBox(width: AppSpacing.xxs),
                 Expanded(
                   child: Text(
-                    '${state.route.start.name} → ${state.route.end.name}',
+                    state.selectedEndpoints.length == 2
+                        ? '${state.selectedEndpoints[0].displayName} → ${state.selectedEndpoints[1].displayName}'
+                        : '${state.route.start.name} → ${state.route.end.name}',
                     style: textTheme.titleSmall?.copyWith(
                       color: colorScheme.onSurface,
                       fontWeight: FontWeight.w700,
@@ -177,7 +179,7 @@ class RouteSummaryCard extends StatelessWidget {
               ],
             ),
             Text(
-              'Know a path between these buildings?',
+              'Know a path for this route?',
               style: textTheme.bodySmall?.copyWith(
                 color: colorScheme.onErrorContainer,
               ),

@@ -138,11 +138,13 @@ class _PathStepCard extends StatelessWidget {
     required this.path,
     required this.map,
     required this.stepNumber,
+    this.locationLookup,
   });
 
   final MyPath path;
   final MyMap map;
   final int stepNumber;
+  final Map<String, Location>? locationLookup;
 
   @override
   Widget build(BuildContext context) {
@@ -188,7 +190,7 @@ class _PathStepCard extends StatelessWidget {
                   ),
                   const SizedBox(height: AppSpacing.xxs),
                   Text(
-                    '${path.toLocAString(map)} → ${path.toLocBString(map)}',
+                    '${path.toLocAString(map, locationLookup: locationLookup)} → ${path.toLocBString(map, locationLookup: locationLookup)}',
                     style: textTheme.bodyMedium?.copyWith(
                       color: colorScheme.onSurfaceVariant,
                     ),

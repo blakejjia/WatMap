@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>WatMap Studio — Live Campus Graph &amp; MCP Editor</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  >
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div id="sr-status" class="visually-hidden" aria-live="polite"></div>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">WatMap Studio</span>
+      </div>
+      <span id="sse-badge" class="status-pill status-connecting" title="Server-Sent Events live sync status">
+        Connecting...
+      </span>
+      <span id="summary-pill" class="meta-pill">Loading...</span>
+    </div>
+
+    <div class="mode-group" role="group" aria-label="Editor interaction mode">
+      <button type="button" class="mode-btn active" data-mode="select">Select / Route</button>
+      <button type="button" class="mode-btn" data-mode="p2p">Point-to-Point</button>
+      <button type="button" class="mode-btn" data-mode="add_path">Add Path</button>
+      <button type="button" class="mode-btn" data-mode="add_node">Add Node</button>
+      <button type="button" class="mode-btn" data-mode="split_path">Split Path</button>
+    </div>
+
+    <div class="topbar-right">
+      <label class="toggle-chip" title="Toggle WatMap weather cost mode">
+        <span>Weather:</span>
+        <select id="weather-select" aria-label="Weather mode">
+          <option value="snowy" selected>Snowy (4x outside)</option>
+          <option value="sunny">Sunny (1x all)</option>
+        </select>
+      </label>
+
+      <label class="toggle-chip">
+        <input type="checkbox" id="toggle-all-paths" checked>
+        <span>Graph</span>
+      </label>
+      <label class="toggle-chip">
+        <input type="checkbox" id="toggle-nodes" checked>
+        <span>Nodes</span>
+      </label>
+      <label class="toggle-chip">
+        <input type="checkbox" id="toggle-badges" checked>
+        <span>Badges</span>
+      </label>
+
+      <select id="filter-path-type" class="compact-select" aria-label="Filter visible paths by type">
+        <option value="ALL">All Types</option>
+        <option value="BRIDGE">BRIDGE</option>
+        <option value="TUNNEL">TUNNEL</option>
+        <option value="INSIDE">INSIDE</option>
+        <option value="OUTSIDE">OUTSIDE</option>
+        <option value="BRIEFLY_OUTSIDE">BRIEFLY_OUTSIDE</option>
+        <option value="STAIRS">STAIRS</option>
+      </select>
+
+      <button type="button" id="btn-undo" class="btn btn-secondary" disabled title="Undo last graph mutation">
+        Undo (0)
+      </button>
+      <button type="button" id="btn-mcp-modal" class="btn btn-primary" command="show-modal" commandfor="mcp-dialog">
+        MCP Setup
+      </button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="map-stage" aria-label="Interactive campus map">
+      <div id="map"></div>
+
+      <!-- WatMap-style Floating Route Summary Card -->
+      <aside id="route-card" class="floating-card route-card hidden" aria-label="Active route summary">
+        <div class="route-card-header">
+          <div class="route-card-title-row">
+            <span id="route-card-title" class="route-card-title">MC → DC</span>
+            <span id="route-weather-badge" class="weather-badge">Snowy</span>
+          </div>
+          <button type="button" id="btn-clear-route" class="icon-btn" title="Clear active route" aria-label="Clear active route">
+            ✕
+          </button>
+        </div>
+        <div id="route-card-metrics" class="route-card-metrics">0 min · 0 m</div>
+        <div id="route-issues-banner" class="route-issues-banner hidden"></div>
+        <div id="route-card-steps" class="route-card-steps scroller"></div>
+      </aside>
+
+      <!-- Interactive Editing Action Banner -->
+      <div id="mode-banner" class="floating-card mode-banner hidden" aria-live="polite">
+        <div id="mode-banner-content" class="mode-banner-content"></div>
+      </div>
+
+      <!-- Compact Cartographic Legend -->
+      <div class="floating-card map-legend" aria-label="Map legend">
+        <span class="legend-item"><i class="swatch swatch-inside"></i>Inside</span>
+        <span class="legend-item"><i class="swatch swatch-bridge"></i>Bridge</span>
+        <span class="legend-item"><i class="swatch swatch-tunnel"></i>Tunnel</span>
+        <span class="legend-item"><i class="swatch swatch-outside"></i>Outside</span>
+        <span class="legend-item"><i class="swatch swatch-brief"></i>Briefly Out</span>
+        <span class="legend-item"><i class="dot-hub"></i>Hub</span>
+        <span class="legend-item"><i class="dot-portal"></i>Portal / Node</span>
+      </div>
+    </section>
+
+    <aside class="sidebar" aria-label="Studio inspector and diagnostics">
+      <nav class="tab-bar" role="tablist" aria-label="Sidebar panels">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="route">Route</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="inspector">Inspector</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="issues">
+          Issues <span id="issues-count-badge" class="count-badge">0</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="feed">Live Feed</button>
+      </nav>
+
+      <!-- Tab: Route -->
+      <div id="tab-route" class="tab-panel active scroller">
+        <div class="panel-section">
+          <h2 class="section-title">Test WatMap Routing</h2>
+          <div class="route-picker-grid">
+            <label class="field">
+              <span>Start Building</span>
+              <select id="route-start-select"></select>
+            </label>
+            <button type="button" id="btn-swap-route" class="btn btn-secondary swap-btn" title="Swap start and end">⇄</button>
+            <label class="field">
+              <span>End Building</span>
+              <select id="route-end-select"></select>
+            </label>
+          </div>
+          <div class="preset-row">
+            <span class="muted-label">Quick inspect:</span>
+            <button type="button" class="chip-btn route-preset" data-start="QNC" data-end="B1">QNC → B1</button>
+            <button type="button" class="chip-btn route-preset" data-start="MC" data-end="DC">MC → DC</button>
+            <button type="button" class="chip-btn route-preset" data-start="QNC" data-end="DC">QNC → DC</button>
+            <button type="button" class="chip-btn route-preset" data-start="STC" data-end="B1">STC → B1</button>
+          </div>
+        </div>
+
+        <div id="route-segments-panel" class="panel-section">
+          <p class="empty-hint">Click two buildings on the map or pick a preset above to inspect every route segment and detect modeling issues.</p>
+        </div>
+      </div>
+
+      <!-- Tab: Inspector -->
+      <div id="tab-inspector" class="tab-panel scroller">
+        <div id="inspector-content" class="panel-section">
+          <p class="empty-hint">Click any path polyline or location node on the map to inspect coordinates, change path types, drag waypoints, or split edges.</p>
+        </div>
+      </div>
+
+      <!-- Tab: Issues -->
+      <div id="tab-issues" class="tab-panel scroller">
+        <div class="panel-section issues-header">
+          <div class="severity-filters">
+            <button type="button" class="chip-btn active" data-sev="ALL">All</button>
+            <button type="button" class="chip-btn" data-sev="error">Errors</button>
+            <button type="button" class="chip-btn" data-sev="warning">Warnings</button>
+            <button type="button" class="chip-btn" data-sev="info">Info</button>
+          </div>
+          <button type="button" id="btn-dedup-stairs" class="btn btn-secondary btn-sm">
+            Clean Duplicate STAIRS
+          </button>
+        </div>
+        <div id="issues-code-summary" class="issues-code-summary"></div>
+        <div id="issues-list" class="issues-list"></div>
+      </div>
+
+      <!-- Tab: Live Feed -->
+      <div id="tab-feed" class="tab-panel scroller">
+        <div class="panel-section">
+          <h2 class="section-title">Real-time MCP &amp; Editor Activity</h2>
+          <p class="muted-text">Any path edit, split, node creation, or route preview from an AI agent via MCP or direct JSON edits appears here immediately.</p>
+        </div>
+        <div id="feed-list" class="feed-list"></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Native Modal Dialog: MCP Setup -->
+  <dialog id="mcp-dialog" aria-labelledby="mcp-dialog-title">
+    <div class="dialog-header">
+      <h1 id="mcp-dialog-title">Connect AI Agent via MCP</h1>
+      <form method="dialog">
+        <button type="submit" value="close" class="icon-btn" aria-label="Close MCP dialog">✕</button>
+      </form>
+    </div>
+    <div class="dialog-body scroller">
+      <p>WatMap Studio exposes both a <strong>Streamable HTTP MCP</strong> endpoint (on this running server) and a <strong>stdio MCP</strong> server that syncs live updates straight into this browser window.</p>
+
+      <h3>Option 1: Streamable HTTP MCP (recommended while Studio is running)</h3>
+      <pre id="mcp-http-snippet" class="code-block"></pre>
+
+      <h3>Option 2: Stdio MCP (auto-launches with your AI client)</h3>
+      <pre id="mcp-stdio-snippet" class="code-block"></pre>
+
+      <h3>Available MCP Tools (17)</h3>
+      <ul class="tool-list">
+        <li><code>find_route</code>, <code>preview_in_studio</code> — run WatMap A* and push route/focus live to the browser</li>
+        <li><code>run_diagnostics</code>, <code>get_map_summary</code>, <code>list_buildings</code>, <code>list_locations</code>, <code>list_paths</code>, <code>get_path</code></li>
+        <li><code>add_location</code>, <code>update_location</code>, <code>delete_location</code></li>
+        <li><code>add_path</code>, <code>update_path</code>, <code>delete_path</code>, <code>split_path</code>, <code>deduplicate_paths</code>, <code>undo_last_change</code></li>
+      </ul>
+    </div>
+    <div class="dialog-footer">
+      <form method="dialog">
+        <button type="submit" value="close" class="btn btn-primary" autofocus>Done</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Native Modal Dialog: Delete Confirmation -->
+  <dialog id="confirm-dialog" aria-labelledby="confirm-dialog-title">
+    <div class="dialog-header">
+      <h1 id="confirm-dialog-title">Confirm Deletion</h1>
+    </div>
+    <div class="dialog-body">
+      <p id="confirm-dialog-message">Delete this item?</p>
+      <label id="confirm-cascade-wrap" class="checkbox-row hidden">
+        <input type="checkbox" id="confirm-cascade-checkbox">
+        <span>Also delete attached paths (cascade)</span>
+      </label>
+    </div>
+    <div class="dialog-footer">
+      <form method="dialog" class="dialog-actions">
+        <button type="submit" value="cancel" class="btn btn-secondary" autofocus>Cancel</button>
+        <button type="submit" value="confirm" class="btn btn-danger">Delete</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
