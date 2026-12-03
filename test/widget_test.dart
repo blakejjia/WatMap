@@ -1,12 +1,14 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:latlong2/latlong.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:watmap/backend/model/models.dart';
 import 'package:watmap/backend/services/github_issue_service.dart';
 import 'package:watmap/frontend/algorithm/algorithms.dart';
 import 'package:watmap/frontend/blocs/settings_bloc/settings_bloc.dart';
+import 'package:watmap/frontend/pages/map_page/views/map.dart';
 import 'package:watmap/frontend/pages/settings_page/pages/message_us/message_us_page.dart';
 import 'package:watmap/frontend/pages/settings_page/pages/report_route/report_route_page.dart';
 import 'package:watmap/frontend/pages/settings_page/settings_page.dart';
@@ -206,6 +208,14 @@ void main() {
       expect(find.text('Start location'), findsOneWidget);
       expect(find.text('Destination'), findsOneWidget);
       expect(find.text('Path details'), findsOneWidget);
+    });
+
+    test('campusBounds contains UW campus and excludes off-campus points', () {
+      const uwCenter = LatLng(43.4723, -80.5449);
+      const toronto = LatLng(43.6532, -79.3832);
+
+      expect(campusBounds.contains(uwCenter), isTrue);
+      expect(campusBounds.contains(toronto), isFalse);
     });
   });
 }

@@ -1,25 +1,256 @@
 part of '../map.dart';
 
+/// Builds connected geographic coordinates for a single non-stairs [MyPath].
+List<LatLng> _segmentPoints(
+  MyPath path,
+  MyMap map, {
+  LatLng? prependStart,
+  LatLng? appendEnd,
+}) {
+  if (path.pathType == PATH_STAIRS) return const [];
+
+  final locA = map.locations.firstWhere((e) => e.id == path.locAId);
+  final locB = map.locations.firstWhere((e) => e.id == path.locBId);
+  final rawPoints = path.route?['route'] as List<dynamic>?;
+
+  final List<LatLng> points = [
+    if (prependStart != null) prependStart,
+    LatLng(locA.lat, locA.lng),
+    if (rawPoints != null && rawPoints.isNotEmpty)
+      ...rawPoints.map((p) {
+        final pair = p as List<dynamic>;
+        return LatLng(
+          (pair[0] as num).toDouble(),
+          (pair[1] as num).toDouble(),
+        );
+      }),
+    LatLng(locB.lat, locB.lng),
+    if (appendEnd != null) appendEnd,
+  ];
+
+  return points;
+}
+
+/// Builds per-segment styled [Polyline]s using intuitive cartographic patterns:
+/// - INSIDE: solid primary line
+/// - BRIDGE: elevated double-rail primary line with bright deck + subtle shadow
+/// - TUNNEL: dashed primary line (universal underground convention)
+/// - OUTSIDE / BRIEFLY_OUTSIDE: dotted tertiary walking line
 List<Polyline> _paths(MapTriedFoundRoute state, BuildContext context) {
   if (state.route.paths.isEmpty) return [];
   final colorScheme = Theme.of(context).colorScheme;
-  final List<LatLng> points = state.route.paths
-      .expand((e) => e.getRoute(state.map))
-      .toList();
-  points.insert(0, LatLng(state.route.start.lat, state.route.start.lng));
-  points.add(LatLng(state.route.end.lat, state.route.end.lng));
+  final nonStairs =
+      state.route.paths.where((p) => p.pathType != PATH_STAIRS).toList();
+  if (nonStairs.isEmpty) return [];
 
-  return [
-    // Subtle surface casing for contrast against busy OSM map tiles
-    Polyline(
-      points: points,
-      strokeWidth: 7.5,
-      color: colorScheme.surface.withValues(alpha: 0.9),
-    ),
-    Polyline(
-      points: points,
-      strokeWidth: 4.5,
-      color: colorScheme.primary,
-    ),
-  ];
+  final List<Polyline> casingLayer = [];
+  final List<Polyline> coreLayer = [];
+
+  for (int i = 0; i < nonStairs.length; i++) {
+    final path = nonStairs[i];
+    final points = _segmentPoints(
+      path,
+      state.map,
+      prependStart:
+          i == 0
+              ? LatLng(state.route.start.lat, state.route.start.lng)
+              : null,
+      appendEnd:
+          i == nonStairs.length - 1
+              ? LatLng(state.route.end.lat, state.route.end.lng)
+              : null,
+    );
+    if (points.length < 2) continue;
+
+    switch (path.pathType) {
+      case PATH_BRIDGE:
+        // Elevated shadow + double-rail bridge silhouette
+        casingLayer.add(
+          Polyline(
+            points: points,
+            strokeWidth: 10.5,
+            color: colorScheme.shadow.withValues(alpha: 0.22),
+          ),
+        );
+        casingLayer.add(
+          Polyline(
+            points: points,
+            strokeWidth: 8.0,
+            color: colorScheme.primary,
+          ),
+        );
+        coreLayer.add(
+          Polyline(
+            points: points,
+            strokeWidth: 3.5,
+            color: colorScheme.primaryContainer,
+          ),
+        );
+      case PATH_TUNNEL:
+        // Underground dashed passage
+        casingLayer.add(
+          Polyline(
+            points: points,
+            strokeWidth: 7.5,
+            color: colorScheme.surface.withValues(alpha: 0.78),
+          ),
+        );
+        coreLayer.add(
+          Polyline(
+            points: points,
+            strokeWidth: 4.5,
+            color: colorScheme.primary.withValues(alpha: 0.88),
+            pattern: StrokePattern.dashed(segments: const [8, 6]),
+          ),
+        );
+      case PATH_OUTSIDE:
+        // Dotted outdoor walking path
+        casingLayer.add(
+          Polyline(
+            points: points,
+            strokeWidth: 7.5,
+            color: colorScheme.surface.withValues(alpha: 0.88),
+            pattern: const StrokePattern.dotted(spacingFactor: 1.8),
+          ),
+        );
+        coreLayer.add(
+          Polyline(
+            points: points,
+            strokeWidth: 4.5,
+            color: colorScheme.tertiary,
+            pattern: const StrokePattern.dotted(spacingFactor: 1.8),
+          ),
+        );
+      case PATH_BRIEFLY_OUTSIDE:
+        // Denser dotted briefly-outdoor path
+        casingLayer.add(
+          Polyline(
+            points: points,
+            strokeWidth: 7.5,
+            color: colorScheme.surface.withValues(alpha: 0.88),
+            pattern: const StrokePattern.dotted(spacingFactor: 1.4),
+          ),
+        );
+        coreLayer.add(
+          Polyline(
+            points: points,
+            strokeWidth: 4.5,
+            color: colorScheme.tertiary,
+            pattern: const StrokePattern.dotted(spacingFactor: 1.4),
+          ),
+        );
+      case PATH_INSIDE:
+      default:
+        // Solid indoor corridor
+        casingLayer.add(
+          Polyline(
+            points: points,
+            strokeWidth: 7.5,
+            color: colorScheme.surface.withValues(alpha: 0.92),
+          ),
+        );
+        coreLayer.add(
+          Polyline(
+            points: points,
+            strokeWidth: 4.5,
+            color: colorScheme.primary,
+          ),
+        );
+    }
+  }
+
+  return [...casingLayer, ...coreLayer];
+}
+
+/// Computes the exact arc-length midpoint along a polyline [points].
+LatLng _polylineMidpoint(List<LatLng> points) {
+  if (points.length == 1) return points.first;
+  const distCalc = Distance();
+  double totalMeters = 0;
+  final List<double> segLengths = [];
+
+  for (int i = 0; i < points.length - 1; i++) {
+    final len = distCalc.as(LengthUnit.Meter, points[i], points[i + 1]);
+    segLengths.add(len);
+    totalMeters += len;
+  }
+
+  if (totalMeters <= 0) return points[points.length ~/ 2];
+
+  final half = totalMeters / 2;
+  double walked = 0;
+  for (int i = 0; i < segLengths.length; i++) {
+    final len = segLengths[i];
+    if (walked + len >= half && len > 0) {
+      final t = (half - walked) / len;
+      final a = points[i];
+      final b = points[i + 1];
+      return LatLng(
+        a.latitude + (b.latitude - a.latitude) * t,
+        a.longitude + (b.longitude - a.longitude) * t,
+      );
+    }
+    walked += len;
+  }
+  return points[points.length ~/ 2];
+}
+
+/// Builds subtle midpoint micro-badges for [PATH_BRIDGE] and [PATH_TUNNEL]
+/// segments when zoomed in (`zoom >= 16.0`) and segment length >= 15m.
+List<Marker> _pathBadges(MapTriedFoundRoute state, BuildContext context) {
+  if (state.camera.zoom < 16.0 || state.route.paths.isEmpty) return const [];
+
+  final colorScheme = Theme.of(context).colorScheme;
+  final double rotation = -state.camera.rotation * pi / 180;
+  final List<Marker> badges = [];
+
+  for (final path in state.route.paths) {
+    if (path.pathType != PATH_BRIDGE && path.pathType != PATH_TUNNEL) continue;
+    if (path.getMeter(state.map) < 15) continue;
+
+    final points = _segmentPoints(path, state.map);
+    if (points.length < 2) continue;
+
+    final midpoint = _polylineMidpoint(points);
+    final label = path.pathType == PATH_BRIDGE ? 'Bridge' : 'Tunnel';
+
+    badges.add(
+      Marker(
+        point: midpoint,
+        width: 22,
+        height: 22,
+        alignment: Alignment.center,
+        child: Transform.rotate(
+          angle: rotation,
+          child: Semantics(
+            label: label,
+            child: Container(
+              width: 20,
+              height: 20,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: colorScheme.surfaceContainerHigh,
+                border: Border.all(color: colorScheme.primary, width: 1.5),
+                boxShadow: [
+                  BoxShadow(
+                    color: colorScheme.shadow.withValues(alpha: 0.25),
+                    blurRadius: 4,
+                    offset: const Offset(0, 1),
+                  ),
+                ],
+              ),
+              alignment: Alignment.center,
+              child: PathTypeIcon(
+                pathType: path.pathType,
+                color: colorScheme.primary,
+                size: 12,
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  return badges;
 }

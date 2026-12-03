@@ -7,6 +7,7 @@ import 'package:hydrated_bloc/hydrated_bloc.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:watmap/backend/repositories/map_repository.dart';
 import 'package:watmap/backend/services/github_issue_service.dart';
+import 'package:watmap/backend/services/location_service.dart';
 import 'package:watmap/backend/services/map_asset_service.dart';
 import 'package:watmap/frontend/blocs/map_bloc/map_bloc.dart';
 import 'package:watmap/frontend/blocs/settings_bloc/settings_bloc.dart';
@@ -41,6 +42,7 @@ Future<void> init() async {
     MapRepository(assetService: getIt<MapAssetService>()),
   );
   getIt.registerSingleton<GitHubIssueService>(const GitHubIssueService());
+  getIt.registerSingleton<LocationService>(const LocationService());
   getIt.registerSingleton<SettingsBloc>(SettingsBloc());
   getIt.registerSingleton<MapBloc>(
     MapBloc(

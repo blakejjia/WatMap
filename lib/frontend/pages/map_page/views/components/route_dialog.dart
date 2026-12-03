@@ -1,21 +1,20 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:watmap/frontend/algorithm/algorithms.dart';
 import 'package:watmap/frontend/blocs/map_bloc/map_bloc.dart';
-import 'package:watmap/frontend/pages/map_page/route_page/route_page.dart';
+import 'package:watmap/frontend/pages/map_page/views/path_style.dart';
 import 'package:watmap/frontend/pages/settings_page/pages/report_route/report_route_page.dart';
 import 'package:watmap/frontend/theme/app_theme.dart';
 
-/// Material Design 3 floating route summary sheet/card for the map screen.
+/// Compact Material Design 3 top-left route card that displays all route steps
+/// with matching path-type icons while keeping the map unobstructed.
 class RouteSummaryCard extends StatelessWidget {
   const RouteSummaryCard({
     super.key,
     required this.state,
-    required this.isCompact,
   });
 
   final MapTriedFoundRoute state;
-  final bool isCompact;
 
   @override
   Widget build(BuildContext context) {
@@ -26,9 +25,7 @@ class RouteSummaryCard extends StatelessWidget {
       return _buildNotFoundCard(context, colorScheme, textTheme);
     }
 
-    final formattedSteps = formatRoute(state);
-    final previewSteps = formattedSteps.take(3).toList();
-    final remainingCount = formattedSteps.length - previewSteps.length;
+    final steps = formatRouteSteps(state);
     final minutes = Duration(
       seconds: state.route.getTime(state.map).round(),
     ).inMinutes;
@@ -36,57 +33,49 @@ class RouteSummaryCard extends StatelessWidget {
 
     return Card(
       elevation: 3,
-      color: colorScheme.surfaceContainerHigh,
+      color: colorScheme.surfaceContainerHigh.withValues(alpha: 0.96),
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(
-          isCompact ? AppRadii.extraLarge : AppRadii.large,
-        ),
+        borderRadius: BorderRadius.circular(AppRadii.medium),
         side: BorderSide(color: colorScheme.outlineVariant),
       ),
       child: Padding(
         padding: const EdgeInsets.fromLTRB(
-          AppSpacing.md,
           AppSpacing.sm,
-          AppSpacing.md,
-          AppSpacing.md,
+          AppSpacing.xs,
+          AppSpacing.xs,
+          AppSpacing.sm,
         ),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            if (isCompact) ...[
-              Center(
-                child: Container(
-                  width: 32,
-                  height: 4,
-                  margin: const EdgeInsets.only(bottom: AppSpacing.sm),
-                  decoration: BoxDecoration(
-                    color: colorScheme.onSurfaceVariant.withValues(alpha: 0.4),
-                    borderRadius: BorderRadius.circular(AppRadii.full),
-                  ),
-                ),
-              ),
-            ],
             Row(
               children: [
                 Icon(
                   Icons.route_rounded,
                   color: colorScheme.primary,
-                  size: 20,
+                  size: 16,
                 ),
-                const SizedBox(width: AppSpacing.xs),
+                const SizedBox(width: AppSpacing.xxs),
                 Expanded(
                   child: Text(
                     '${state.route.start.name} → ${state.route.end.name}',
-                    style: textTheme.titleMedium?.copyWith(
+                    style: textTheme.titleSmall?.copyWith(
                       color: colorScheme.onSurface,
-                      fontWeight: FontWeight.w600,
+                      fontWeight: FontWeight.w700,
                     ),
                     overflow: TextOverflow.ellipsis,
                   ),
                 ),
                 IconButton(
                   tooltip: 'Clear route',
+                  visualDensity: VisualDensity.compact,
+                  padding: EdgeInsets.zero,
+                  constraints: const BoxConstraints(
+                    minWidth: 32,
+                    minHeight: 32,
+                  ),
+                  iconSize: 18,
                   icon: const Icon(Icons.close_rounded),
                   onPressed: () {
                     context.read<MapBloc>().add(MapClearSelection());
@@ -94,92 +83,37 @@ class RouteSummaryCard extends StatelessWidget {
                 ),
               ],
             ),
-            const SizedBox(height: AppSpacing.xs),
-            Wrap(
-              spacing: AppSpacing.xs,
-              runSpacing: AppSpacing.xs,
-              children: [
-                _MetricPill(
-                  icon: Icons.schedule_rounded,
-                  label: '$minutes min',
-                ),
-                _MetricPill(
-                  icon: Icons.straighten_rounded,
-                  label: '$meters m',
-                ),
-              ],
+            Text(
+              '$minutes min · $meters m',
+              style: textTheme.labelMedium?.copyWith(
+                color: colorScheme.primary,
+                fontWeight: FontWeight.w600,
+              ),
             ),
-            if (previewSteps.isNotEmpty) ...[
-              const SizedBox(height: AppSpacing.sm),
-              ...previewSteps.map(
-                (parts) => Padding(
-                  padding: const EdgeInsets.only(bottom: AppSpacing.xxs),
-                  child: Row(
+            if (steps.isNotEmpty) ...[
+              const SizedBox(height: AppSpacing.xs),
+              const Divider(height: 1),
+              const SizedBox(height: AppSpacing.xs),
+              ConstrainedBox(
+                constraints: const BoxConstraints(maxHeight: 220),
+                child: SingleChildScrollView(
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Padding(
-                        padding: const EdgeInsets.only(top: 6),
-                        child: Icon(
-                          Icons.circle,
-                          size: 6,
-                          color: colorScheme.primary,
-                        ),
-                      ),
-                      const SizedBox(width: AppSpacing.xs),
-                      Expanded(
-                        child: Text.rich(
-                          TextSpan(
-                            style: textTheme.bodyMedium?.copyWith(
-                              color: colorScheme.onSurfaceVariant,
-                            ),
-                            children: [
-                              for (int i = 0; i < parts.length; i++)
-                                TextSpan(
-                                  text:
-                                      i == parts.length - 1
-                                          ? parts[i]
-                                          : '${parts[i]} ',
-                                  style:
-                                      i == parts.length - 1
-                                          ? TextStyle(
-                                            fontWeight: FontWeight.w600,
-                                            color: colorScheme.onSurface,
-                                          )
-                                          : null,
-                                ),
-                            ],
+                      for (int s = 0; s < steps.length; s++)
+                        Padding(
+                          padding: EdgeInsets.only(
+                            bottom:
+                                s == steps.length - 1 ? 0 : AppSpacing.xxs,
                           ),
+                          child: _RouteStepRow(step: steps[s]),
                         ),
-                      ),
                     ],
                   ),
                 ),
               ),
-              if (remainingCount > 0)
-                Padding(
-                  padding: const EdgeInsets.only(left: 14, top: 2),
-                  child: Text(
-                    '+$remainingCount more step${remainingCount == 1 ? '' : 's'}',
-                    style: textTheme.labelMedium?.copyWith(
-                      color: colorScheme.onSurfaceVariant,
-                    ),
-                  ),
-                ),
             ],
-            const SizedBox(height: AppSpacing.sm),
-            SizedBox(
-              width: double.infinity,
-              child: FilledButton.tonalIcon(
-                onPressed: () {
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(builder: (context) => RoutePage(state)),
-                  );
-                },
-                icon: const Icon(Icons.list_alt_rounded),
-                label: const Text('View step-by-step directions'),
-              ),
-            ),
           ],
         ),
       ),
@@ -195,12 +129,15 @@ class RouteSummaryCard extends StatelessWidget {
       elevation: 3,
       color: colorScheme.errorContainer,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(
-          isCompact ? AppRadii.extraLarge : AppRadii.large,
-        ),
+        borderRadius: BorderRadius.circular(AppRadii.medium),
       ),
       child: Padding(
-        padding: const EdgeInsets.all(AppSpacing.md),
+        padding: const EdgeInsets.fromLTRB(
+          AppSpacing.sm,
+          AppSpacing.xs,
+          AppSpacing.xs,
+          AppSpacing.sm,
+        ),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -209,13 +146,14 @@ class RouteSummaryCard extends StatelessWidget {
               children: [
                 Icon(
                   Icons.wrong_location_outlined,
+                  size: 16,
                   color: colorScheme.onErrorContainer,
                 ),
-                const SizedBox(width: AppSpacing.xs),
+                const SizedBox(width: AppSpacing.xxs),
                 Expanded(
                   child: Text(
                     'Route not found',
-                    style: textTheme.titleMedium?.copyWith(
+                    style: textTheme.titleSmall?.copyWith(
                       color: colorScheme.onErrorContainer,
                       fontWeight: FontWeight.w600,
                     ),
@@ -223,6 +161,13 @@ class RouteSummaryCard extends StatelessWidget {
                 ),
                 IconButton(
                   tooltip: 'Dismiss',
+                  visualDensity: VisualDensity.compact,
+                  padding: EdgeInsets.zero,
+                  constraints: const BoxConstraints(
+                    minWidth: 32,
+                    minHeight: 32,
+                  ),
+                  iconSize: 18,
                   color: colorScheme.onErrorContainer,
                   icon: const Icon(Icons.close_rounded),
                   onPressed: () {
@@ -231,15 +176,22 @@ class RouteSummaryCard extends StatelessWidget {
                 ),
               ],
             ),
-            const SizedBox(height: AppSpacing.xxs),
             Text(
-              'If you know a connection between these buildings, let us know so we can add it.',
-              style: textTheme.bodyMedium?.copyWith(
+              'Know a path between these buildings?',
+              style: textTheme.bodySmall?.copyWith(
                 color: colorScheme.onErrorContainer,
               ),
             ),
-            const SizedBox(height: AppSpacing.sm),
-            FilledButton.tonalIcon(
+            const SizedBox(height: AppSpacing.xs),
+            TextButton.icon(
+              style: TextButton.styleFrom(
+                foregroundColor: colorScheme.onErrorContainer,
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.xs,
+                  vertical: 2,
+                ),
+                visualDensity: VisualDensity.compact,
+              ),
               onPressed: () {
                 Navigator.push(
                   context,
@@ -248,8 +200,8 @@ class RouteSummaryCard extends StatelessWidget {
                   ),
                 );
               },
-              icon: const Icon(Icons.add_location_alt_outlined),
-              label: const Text('Report a missing route'),
+              icon: const Icon(Icons.add_location_alt_outlined, size: 16),
+              label: const Text('Report route'),
             ),
           ],
         ),
@@ -258,39 +210,67 @@ class RouteSummaryCard extends StatelessWidget {
   }
 }
 
-class _MetricPill extends StatelessWidget {
-  const _MetricPill({required this.icon, required this.label});
+class _RouteStepRow extends StatelessWidget {
+  const _RouteStepRow({required this.step});
 
-  final IconData icon;
-  final String label;
+  final RouteStep step;
 
   @override
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
     final textTheme = Theme.of(context).textTheme;
+    final iconColor = pathTypeColor(step.pathType, colorScheme);
 
-    return Container(
-      padding: const EdgeInsets.symmetric(
-        horizontal: AppSpacing.sm,
-        vertical: AppSpacing.xxs,
-      ),
-      decoration: BoxDecoration(
-        color: colorScheme.secondaryContainer,
-        borderRadius: BorderRadius.circular(AppRadii.full),
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Icon(icon, size: 16, color: colorScheme.onSecondaryContainer),
-          const SizedBox(width: AppSpacing.xxs),
-          Text(
-            label,
-            style: textTheme.labelLarge?.copyWith(
-              color: colorScheme.onSecondaryContainer,
+    final Widget leadingIcon;
+    if (step.isStart) {
+      leadingIcon = Icon(
+        Icons.trip_origin_rounded,
+        size: 13,
+        color: colorScheme.primary,
+      );
+    } else if (step.isEnd) {
+      leadingIcon = Icon(
+        Icons.flag_rounded,
+        size: 13,
+        color: colorScheme.tertiary,
+      );
+    } else {
+      leadingIcon = PathTypeIcon(
+        pathType: step.pathType ?? '',
+        color: iconColor,
+        size: 13,
+      );
+    }
+
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Padding(
+          padding: const EdgeInsets.only(top: 2),
+          child: SizedBox(width: 15, height: 15, child: Center(child: leadingIcon)),
+        ),
+        const SizedBox(width: 6),
+        Expanded(
+          child: Text.rich(
+            TextSpan(
+              style: textTheme.bodySmall?.copyWith(
+                color: colorScheme.onSurfaceVariant,
+                height: 1.3,
+              ),
+              children: [
+                TextSpan(text: '${step.prefix} '),
+                TextSpan(
+                  text: step.highlight,
+                  style: TextStyle(
+                    fontWeight: FontWeight.w600,
+                    color: colorScheme.onSurface,
+                  ),
+                ),
+              ],
             ),
           ),
-        ],
-      ),
+        ),
+      ],
     );
   }
 }
