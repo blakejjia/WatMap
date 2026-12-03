@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:watmap/frontend/pages/map_page/views/map.dart';
 
 import 'components/actions.dart';

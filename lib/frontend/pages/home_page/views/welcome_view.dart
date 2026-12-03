@@ -1,7 +1,8 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 import 'package:watmap/frontend/blocs/settings_bloc/settings_bloc.dart';
-import 'package:watmap/frontend/pages/home_page/animations/delay_fade_in.dart';
+import 'package:watmap/frontend/theme/app_theme.dart';
 
 class WelcomeView extends StatefulWidget {
   const WelcomeView({super.key});
@@ -11,215 +12,164 @@ class WelcomeView extends StatefulWidget {
 }
 
 class _WelcomeViewState extends State<WelcomeView> {
+  final PageController _pageController = PageController();
   int _currentPage = 0;
 
-  void _nextPage() {
-    if (_currentPage < 3) {
-      setState(() => _currentPage += 1);
-    }
-  }
-
-  void _prevPage() {
-    if (_currentPage > 0) {
-      setState(() => _currentPage -= 1);
-    }
-  }
+  static const _pages = [
+    (
+      icon: Icons.map_rounded,
+      title: 'Welcome to WatMap',
+      description:
+          'Discover a smarter way to navigate and explore the University of Waterloo campus.',
+    ),
+    (
+      icon: Icons.explore_rounded,
+      title: 'Explore with Confidence',
+      description:
+          'Find the best indoor corridors, bridges, and underground tunnels effortlessly.',
+    ),
+    (
+      icon: Icons.add_location_alt_rounded,
+      title: 'Community Powered',
+      description:
+          'Report newly discovered routes or suggest improvements directly on GitHub.',
+    ),
+    (
+      icon: Icons.celebration_rounded,
+      title: 'Ready to Go',
+      description:
+          'Tap any two buildings on the map to get step-by-step campus directions.',
+    ),
+  ];
 
   @override
-  Widget build(BuildContext context) {
-    final pages = List.generate(4, (index) => _buildPage(context, index));
+  void dispose() {
+    _pageController.dispose();
+    super.dispose();
+  }
 
-    return Column(
-      mainAxisAlignment: MainAxisAlignment.center,
-      crossAxisAlignment: CrossAxisAlignment.center,
-      children: [
-        Expanded(child: pages[_currentPage]),
-        Row(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: List.generate(
-            4,
-            (index) => GestureDetector(
-              onTap: () => setState(() => _currentPage = index),
-              child: Container(
-                margin: const EdgeInsets.symmetric(horizontal: 4),
-                width: 8,
-                height: 8,
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  color:
-                      _currentPage == index
-                          ? Theme.of(context).colorScheme.primary
-                          : Colors.grey,
-                ),
-              ),
-            ),
-          ),
-        ),
-        const SizedBox(height: 30),
-      ],
+  void _completeOnboarding() {
+    context.read<SettingsBloc>().add(NotNewUsr());
+  }
+
+  void _goToPage(int index) {
+    _pageController.animateToPage(
+      index,
+      duration: AppMotion.enterDuration,
+      curve: AppMotion.emphasizedDecelerate,
     );
   }
 
-  Widget _buildPage(BuildContext context, int index) {
-    switch (index) {
-      case 0:
-        return PageContent(
-          icon: Icons.map,
-          title: "Welcome to WatMap!",
-          description:
-              "Discover a smarter way to navigate and explore your waterloo.",
-          onNext: _nextPage,
-          onPrev: _prevPage,
-        );
-      case 1:
-        return PageContent(
-          icon: Icons.explore,
-          title: "Explore with Confidence",
-          description:
-              "Find the best routes, tunnels, and hidden tunnels effortlessly.",
-          onNext: _nextPage,
-          onPrev: _prevPage,
-        );
-      case 2:
-        return PageContent(
-          icon: Icons.add_location_alt_rounded,
-          title: "Powerful Reporting",
-          description:
-              "Easily report correct routes or suggest modifying ones to improve the WatMap experience for everyone.",
-          onNext: _nextPage,
-          onPrev: _prevPage,
-        );
-      case 3:
-        return PageContent(
-          icon: Icons.celebration,
-          title: "Get Started",
-          description:
-              "Grant location access to unlock the full potential of WatMap and start your journey today.",
-          onPrev: _prevPage,
-          onNext: () {
-            context.read<SettingsBloc>().add(NotNewUsr());
-          },
-        );
-      default:
-        return const SizedBox.shrink();
-    }
-  }
-}
-
-class PageContent extends StatelessWidget {
-  final IconData icon;
-  final String title;
-  final String description;
-  final VoidCallback? onNext;
-  final VoidCallback? onPrev;
-
-  const PageContent({
-    super.key,
-    required this.icon,
-    required this.title,
-    required this.description,
-    this.onNext,
-    this.onPrev,
-  });
-
   @override
   Widget build(BuildContext context) {
-    return GestureDetector(
-      onHorizontalDragEnd: (details) {
-        if (details.primaryVelocity != null) {
-          if (details.primaryVelocity! > 0) {
-            // Swipe right
-            if (onPrev != null) {
-              onPrev!();
-            }
-          } else if (details.primaryVelocity! < 0) {
-            // Swipe left
-            if (onNext != null) {
-              onNext!();
-            }
-          }
-        }
-      },
-      child: Stack(
-        children: [
-          // cover for guestures
-          Container(
-            color: Colors.transparent,
-            height: double.infinity,
-            width: double.infinity,
-          ),
+    final colorScheme = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
+    final isLastPage = _currentPage == _pages.length - 1;
 
-          // next button
-          Positioned(
-            bottom: 40,
-            right: 30,
-            child: DelayFadeInEffect(
-              delayAmount: 0.5,
-              duration: const Duration(milliseconds: 1500),
-              child: InkWell(
-                key: ValueKey(title),
-                onTap: onNext,
-                child: Container(
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: Theme.of(context).colorScheme.primaryContainer,
-                  ),
-                  child: Padding(
-                    padding: const EdgeInsets.all(10),
-                    child: Icon(
-                      Icons.arrow_forward,
-                      color: Theme.of(context).colorScheme.onPrimaryContainer,
-                      size: 40,
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ),
-          AnimatedSwitcher(
-            duration: const Duration(milliseconds: 500),
-            transitionBuilder: (child, animation) {
-              return FadeTransition(
-                opacity: animation.drive(CurveTween(curve: Curves.easeIn)),
-                child: child,
-              );
-            },
-            child: Center(
+    return Scaffold(
+      body: SafeArea(
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 480),
+            child: Padding(
+              padding: const EdgeInsets.all(AppSpacing.lg),
               child: Column(
-                key: ValueKey(title),
-                mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Icon(
-                    icon,
-                    size: 80,
-                    color: Theme.of(context).colorScheme.primary,
+                  Align(
+                    alignment: Alignment.centerRight,
+                    child:
+                        isLastPage
+                            ? const SizedBox(height: 48)
+                            : TextButton(
+                              onPressed: _completeOnboarding,
+                              child: const Text('Skip'),
+                            ),
                   ),
-                  Text(
-                    title,
-                    style: Theme.of(context).textTheme.headlineLarge?.copyWith(
-                      fontWeight: FontWeight.bold,
+                  Expanded(
+                    child: PageView.builder(
+                      controller: _pageController,
+                      itemCount: _pages.length,
+                      onPageChanged: (index) {
+                        setState(() => _currentPage = index);
+                      },
+                      itemBuilder: (context, index) {
+                        final page = _pages[index];
+                        return Column(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            Container(
+                              width: 96,
+                              height: 96,
+                              decoration: BoxDecoration(
+                                color: colorScheme.primaryContainer,
+                                borderRadius: BorderRadius.circular(
+                                  AppRadii.extraLarge,
+                                ),
+                              ),
+                              child: Icon(
+                                page.icon,
+                                size: 48,
+                                color: colorScheme.onPrimaryContainer,
+                              ),
+                            ),
+                            const SizedBox(height: AppSpacing.xl),
+                            Text(
+                              page.title,
+                              style: textTheme.headlineMedium?.copyWith(
+                                color: colorScheme.onSurface,
+                                fontWeight: FontWeight.w600,
+                              ),
+                              textAlign: TextAlign.center,
+                            ),
+                            const SizedBox(height: AppSpacing.sm),
+                            Text(
+                              page.description,
+                              style: textTheme.bodyLarge?.copyWith(
+                                color: colorScheme.onSurfaceVariant,
+                              ),
+                              textAlign: TextAlign.center,
+                            ),
+                          ],
+                        );
+                      },
                     ),
                   ),
-                  Padding(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 16.0,
-                      vertical: 8.0,
+                  SmoothPageIndicator(
+                    controller: _pageController,
+                    count: _pages.length,
+                    onDotClicked: _goToPage,
+                    effect: ExpandingDotsEffect(
+                      dotHeight: 8,
+                      dotWidth: 8,
+                      activeDotColor: colorScheme.primary,
+                      dotColor: colorScheme.outlineVariant,
                     ),
-                    child: Text(
-                      description,
-                      style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                        color: Theme.of(
-                          context,
-                        ).textTheme.bodyMedium?.color?.withAlpha(170),
+                  ),
+                  const SizedBox(height: AppSpacing.lg),
+                  Row(
+                    children: [
+                      if (_currentPage > 0)
+                        TextButton(
+                          onPressed: () => _goToPage(_currentPage - 1),
+                          child: const Text('Back'),
+                        )
+                      else
+                        const Spacer(),
+                      if (_currentPage > 0) const Spacer(),
+                      FilledButton(
+                        onPressed:
+                            isLastPage
+                                ? _completeOnboarding
+                                : () => _goToPage(_currentPage + 1),
+                        child: Text(isLastPage ? 'Get started' : 'Next'),
                       ),
-                      textAlign: TextAlign.center,
-                    ),
+                    ],
                   ),
                 ],
               ),
             ),
           ),
-        ],
+        ),
       ),
     );
   }

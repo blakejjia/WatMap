@@ -1,39 +1,51 @@
 part of '../settings_page.dart';
 
-/// [GroupedTile] is special designed for Settings page
-///
-/// * Creates vertical array of [Widget]
-/// * [Divider] will be given between Widgets
+/// [GroupedTile] groups related settings items into an MD3 tonal surface card
+/// with an optional section header and inset dividers.
 class GroupedTile extends StatelessWidget {
-  /// [Widget] being
   final List<Widget> children;
-
-  /// Determine a title
-  /// if not null, it will be displayed before children
-  // TODO: if title given, add widget
   final String? title;
+
   const GroupedTile({required this.children, this.title, super.key});
 
   @override
   Widget build(BuildContext context) {
-    // white background
-    return Container(
-      padding: EdgeInsets.symmetric(horizontal: 12, vertical: 6),
-      decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(12),
-      ),
+    final colorScheme = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
 
-      // display widget
-      child: Column(
-        children: List.generate(children.length * 2 - 1, (index) {
-          if (index.isOdd) {
-            return const Divider(); // Divider between children
-          } else {
-            return children[index ~/ 2]; // Actual child widget
-          }
-        }),
-      ),
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        if (title != null)
+          Padding(
+            padding: const EdgeInsets.only(
+              left: AppSpacing.md,
+              bottom: AppSpacing.xs,
+            ),
+            child: Text(
+              title!,
+              style: textTheme.labelLarge?.copyWith(
+                color: colorScheme.primary,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+          ),
+        Card(
+          color: colorScheme.surfaceContainerLow,
+          clipBehavior: Clip.antiAlias,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(AppRadii.medium),
+          ),
+          child: Column(
+            children: List.generate(children.length * 2 - 1, (index) {
+              if (index.isOdd) {
+                return const Divider(height: 1, indent: 56);
+              }
+              return children[index ~/ 2];
+            }),
+          ),
+        ),
+      ],
     );
   }
 }

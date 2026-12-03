@@ -1,8 +1,6 @@
 part of '../settings_page.dart';
 
-/// [InfoView] is where information present
-///
-/// loaded from json file located in "assets/lang/"
+/// [InfoView] displays application information loaded from "assets/lang/appInfo.json".
 class InfoView extends StatefulWidget {
   const InfoView({super.key});
 
@@ -19,14 +17,13 @@ class InfoViewState extends State<InfoView> {
     _loadJson();
   }
 
-  // read json file here
   Future<void> _loadJson() async {
-    String jsonString = await rootBundle.loadString('assets/lang/appInfo.json');
+    final jsonString = await rootBundle.loadString('assets/lang/appInfo.json');
     final Map<String, List<dynamic>> jsonData = Map<String, List<dynamic>>.from(
       jsonDecode(jsonString),
     );
 
-    // update state is json file is read
+    if (!mounted) return;
     setState(() {
       data = jsonData;
     });
@@ -34,51 +31,83 @@ class InfoViewState extends State<InfoView> {
 
   @override
   Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
+
     if (data == null) {
       return Scaffold(
-        appBar: AppBar(title: Text('Info Page')),
-        body: Center(child: CircularProgressIndicator()),
+        appBar: AppBar(title: const Text('Software information')),
+        body: const Center(child: CircularProgressIndicator()),
       );
     }
 
     return Scaffold(
-      appBar: AppBar(title: Text('Info')),
-      body: ListView(
-        children:
-            data!.entries.map((entry) {
-              final title = entry.key;
-              final contentLines = entry.value;
+      appBar: AppBar(title: const Text('Software information')),
+      body: LayoutBuilder(
+        builder: (context, constraints) {
+          final horizontalPadding = AppBreakpoints.pageHorizontalPadding(
+            constraints.maxWidth,
+          );
 
-              return Column(
-                children: [
-                  // title
-                  Padding(
-                    padding: const EdgeInsets.all(20.0),
-                    child: Text(
-                      title,
-                      style: Theme.of(context).textTheme.titleLarge,
-                      textAlign: TextAlign.center,
-                    ),
-                  ),
-                  // content
-                  for (var line in contentLines)
-                    Padding(
-                      padding: const EdgeInsets.symmetric(horizontal: 20.0),
-                      child: Text(
-                        line,
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          color:
-                              line.isEmpty
-                                  ? Theme.of(context).hintColor
-                                  : Colors.black,
-                        ),
+          return Center(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(
+                maxWidth: AppBreakpoints.contentMaxWidth,
+              ),
+              child: ListView.separated(
+                padding: EdgeInsets.fromLTRB(
+                  horizontalPadding,
+                  AppSpacing.md,
+                  horizontalPadding,
+                  AppSpacing.xl,
+                ),
+                itemCount: data!.entries.length,
+                separatorBuilder:
+                    (_, __) => const SizedBox(height: AppSpacing.md),
+                itemBuilder: (context, index) {
+                  final entry = data!.entries.elementAt(index);
+                  final title = entry.key;
+                  final contentLines = entry.value;
+
+                  return Card(
+                    color: colorScheme.surfaceContainerLow,
+                    child: Padding(
+                      padding: const EdgeInsets.all(AppSpacing.md),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            title,
+                            style: textTheme.titleMedium?.copyWith(
+                              color: colorScheme.primary,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                          const SizedBox(height: AppSpacing.xs),
+                          for (final line in contentLines)
+                            if (line.toString().isEmpty)
+                              const SizedBox(height: AppSpacing.xs)
+                            else
+                              Padding(
+                                padding: const EdgeInsets.only(
+                                  bottom: AppSpacing.xxs,
+                                ),
+                                child: Text(
+                                  line.toString(),
+                                  style: textTheme.bodyMedium?.copyWith(
+                                    color: colorScheme.onSurfaceVariant,
+                                  ),
+                                ),
+                              ),
+                        ],
                       ),
                     ),
-                  Divider(),
-                ],
-              );
-            }).toList(),
+                  );
+                },
+              ),
+            ),
+          );
+        },
       ),
     );
   }

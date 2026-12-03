@@ -59,51 +59,51 @@ class _InputFieldState extends State<_InputField> {
     }
   }
 
+  Widget _sectionHeader(BuildContext context, String text) {
+    final colorScheme = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
+
+    return Padding(
+      padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+      child: Text(
+        text,
+        style: textTheme.titleMedium?.copyWith(
+          color: colorScheme.primary,
+          fontWeight: FontWeight.w600,
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Form(
       key: formKey,
       child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          /// LocationA ----------------------------
-          Padding(
-            padding: const EdgeInsets.all(8.0),
-            child: Container(
-              alignment: Alignment.centerLeft,
-              child: const Text("BuildingA:", style: TextStyle(fontSize: 20)),
-            ),
-          ),
+          _sectionHeader(context, 'Start location'),
           TextFormField(
             controller: buildingAController,
+            textCapitalization: TextCapitalization.characters,
             decoration: const InputDecoration(
-              border: OutlineInputBorder(),
-              labelText: 'Enter buildingA (e.g. MC, DC, QNC)',
+              labelText: 'Building code',
+              hintText: 'e.g. MC, DC, QNC',
             ),
             validator: (value) {
               if (value == null || value.trim().isEmpty) {
-                return 'BuildingA is required';
+                return 'Start building is required';
               }
               if (value.trim().length > 6) {
-                return 'Use building code indicated on map';
+                return 'Use the building code shown on the map';
               }
               return null;
             },
           ),
-
-          /// Floor A ----------------------------
-          Padding(
-            padding: const EdgeInsets.all(8.0),
-            child: Container(
-              alignment: Alignment.centerLeft,
-              child: const Text("FloorA:", style: TextStyle(fontSize: 20)),
-            ),
-          ),
+          const SizedBox(height: AppSpacing.md),
           DropdownButtonFormField<String>(
-            decoration: const InputDecoration(
-              border: OutlineInputBorder(),
-              labelText: 'Select FloorA',
-            ),
-            value: floorA,
+            decoration: const InputDecoration(labelText: 'Floor'),
+            initialValue: floorA,
             items: List.generate(
               8,
               (index) => DropdownMenuItem(
@@ -113,57 +113,40 @@ class _InputFieldState extends State<_InputField> {
             ),
             validator: (value) {
               if (value == null || value.isEmpty) {
-                return 'FloorA is required';
+                return 'Start floor is required';
               }
               return null;
             },
-            onChanged: (value) {
-              setState(() {
-                floorA = value;
-              });
-            },
+            onChanged: (value) => setState(() => floorA = value),
           ),
 
-          /// Location B ----------------------------
-          const Padding(padding: EdgeInsets.all(24.0), child: Divider()),
-          Padding(
-            padding: const EdgeInsets.all(8.0),
-            child: Container(
-              alignment: Alignment.centerLeft,
-              child: const Text("BuildingB:", style: TextStyle(fontSize: 20)),
-            ),
+          const Padding(
+            padding: EdgeInsets.symmetric(vertical: AppSpacing.lg),
+            child: Divider(),
           ),
+
+          _sectionHeader(context, 'Destination'),
           TextFormField(
             controller: buildingBController,
+            textCapitalization: TextCapitalization.characters,
             decoration: const InputDecoration(
-              border: OutlineInputBorder(),
-              labelText: 'Enter buildingB (e.g. MC, DC, QNC)',
+              labelText: 'Building code',
+              hintText: 'e.g. MC, DC, QNC',
             ),
             validator: (value) {
               if (value == null || value.trim().isEmpty) {
-                return 'BuildingB is required';
+                return 'Destination building is required';
               }
               if (value.trim().length > 6) {
-                return 'Use building code indicated on map';
+                return 'Use the building code shown on the map';
               }
               return null;
             },
           ),
-
-          /// Floor B ----------------------------
-          Padding(
-            padding: const EdgeInsets.all(8.0),
-            child: Container(
-              alignment: Alignment.centerLeft,
-              child: const Text("FloorB:", style: TextStyle(fontSize: 20)),
-            ),
-          ),
+          const SizedBox(height: AppSpacing.md),
           DropdownButtonFormField<String>(
-            decoration: const InputDecoration(
-              border: OutlineInputBorder(),
-              labelText: 'Select FloorB',
-            ),
-            value: floorB,
+            decoration: const InputDecoration(labelText: 'Floor'),
+            initialValue: floorB,
             items: List.generate(
               8,
               (index) => DropdownMenuItem(
@@ -173,70 +156,60 @@ class _InputFieldState extends State<_InputField> {
             ),
             validator: (value) {
               if (value == null || value.isEmpty) {
-                return 'FloorB is required';
+                return 'Destination floor is required';
               }
               return null;
             },
-            onChanged: (value) {
-              setState(() {
-                floorB = value;
-              });
-            },
+            onChanged: (value) => setState(() => floorB = value),
           ),
 
-          /// PATH TYPE ----------------------------
-          const Padding(padding: EdgeInsets.all(24.0), child: Divider()),
-          Padding(
-            padding: const EdgeInsets.all(8.0),
-            child: Container(
-              alignment: Alignment.centerLeft,
-              child: const Text("Path Type:", style: TextStyle(fontSize: 20)),
-            ),
+          const Padding(
+            padding: EdgeInsets.symmetric(vertical: AppSpacing.lg),
+            child: Divider(),
           ),
+
+          _sectionHeader(context, 'Path details'),
           DropdownButtonFormField<String>(
-            decoration: const InputDecoration(
-              border: OutlineInputBorder(),
-              labelText: 'Select Path Type',
-            ),
-            value: pathType,
+            decoration: const InputDecoration(labelText: 'Path type'),
+            initialValue: pathType,
             items: const [
-              DropdownMenuItem(value: 'TUNNEL', child: Text('TUNNEL')),
-              DropdownMenuItem(value: 'BRIDGE', child: Text('BRIDGE')),
-              DropdownMenuItem(value: 'INSIDE', child: Text('INSIDE')),
+              DropdownMenuItem(value: 'TUNNEL', child: Text('Tunnel')),
+              DropdownMenuItem(value: 'BRIDGE', child: Text('Bridge')),
+              DropdownMenuItem(value: 'INSIDE', child: Text('Inside')),
               DropdownMenuItem(
                 value: 'BRIEFLY_OUTSIDE',
-                child: Text('BRIEFLY_OUTSIDE'),
+                child: Text('Briefly outside'),
               ),
-              DropdownMenuItem(value: 'OUTSIDE', child: Text('OUTSIDE')),
+              DropdownMenuItem(value: 'OUTSIDE', child: Text('Outside')),
             ],
             validator: (value) {
               if (value == null || value.isEmpty) {
-                return 'Path Type is required';
+                return 'Path type is required';
               }
               return null;
             },
-            onChanged: (value) {
-              setState(() {
-                pathType = value;
-              });
-            },
+            onChanged: (value) => setState(() => pathType = value),
           ),
-          const SizedBox(height: 16),
+          const SizedBox(height: AppSpacing.md),
           TextFormField(
             controller: notesController,
-            maxLines: 3,
+            minLines: 2,
+            maxLines: 4,
             decoration: const InputDecoration(
-              border: OutlineInputBorder(),
               labelText: 'Additional notes (optional)',
+              hintText: 'Landmarks, door access, or directions',
+              alignLabelWithHint: true,
             ),
           ),
 
-          /// Submit ----------------------------
-          const Padding(padding: EdgeInsets.all(24.0), child: Divider()),
-          ElevatedButton.icon(
-            onPressed: _submit,
-            icon: const Icon(Icons.open_in_new),
-            label: const Text("Open GitHub Issue"),
+          const SizedBox(height: AppSpacing.lg),
+          Align(
+            alignment: Alignment.centerRight,
+            child: FilledButton.icon(
+              onPressed: _submit,
+              icon: const Icon(Icons.open_in_new_rounded),
+              label: const Text('Open GitHub Issue'),
+            ),
           ),
         ],
       ),

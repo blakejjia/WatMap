@@ -1,5 +1,6 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:watmap/backend/services/github_issue_service.dart';
+import 'package:watmap/frontend/theme/app_theme.dart';
 import 'package:watmap/main.dart';
 
 part 'components/input_field.dart';
@@ -10,15 +11,30 @@ class ReportRoutePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("New route")),
-      body: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 720),
-          child: ListView(
-            padding: const EdgeInsets.all(16.0),
-            children: const [_InputField()],
-          ),
-        ),
+      appBar: AppBar(title: const Text('Report a new route')),
+      body: LayoutBuilder(
+        builder: (context, constraints) {
+          final horizontalPadding = AppBreakpoints.pageHorizontalPadding(
+            constraints.maxWidth,
+          );
+
+          return Center(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(
+                maxWidth: AppBreakpoints.contentMaxWidth,
+              ),
+              child: ListView(
+                padding: EdgeInsets.fromLTRB(
+                  horizontalPadding,
+                  AppSpacing.md,
+                  horizontalPadding,
+                  AppSpacing.xl,
+                ),
+                children: const [_InputField()],
+              ),
+            ),
+          );
+        },
       ),
     );
   }

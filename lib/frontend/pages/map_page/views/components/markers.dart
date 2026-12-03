@@ -1,74 +1,120 @@
 part of '../map.dart';
 
 List<Marker> _buildingMarkers(MapState state, BuildContext context) {
-  double scalar = max((state.camera.zoom - 15), 0.5);
-  double rotation = -state.camera.rotation * pi / 180;
+  final double scalar = max((state.camera.zoom - 15), 0.75);
+  final double rotation = -state.camera.rotation * pi / 180;
 
   if (state is MapIdeal || state is MapTriedFoundRoute) {
+    final idealState = state as MapIdeal;
+    final selected = idealState.selectedBuildings.whereType<Building>().toSet();
+    final unselected =
+        idealState.map.buildings.where((b) => !selected.contains(b)).toList();
+
     return [
-      ...(state as MapIdeal).map.buildings.map((building) {
+      ...unselected.map((building) {
         return Marker(
           point: LatLng(building.lat, building.lng),
           alignment: Alignment.center,
-          height: 20,
-          width: 20,
-          child: _buildings(building, scalar, rotation, context, false),
+          width: 48,
+          height: 48,
+          child: _buildingMarkerChip(
+            building: building,
+            scalar: scalar,
+            rotation: rotation,
+            context: context,
+            isSelected: false,
+          ),
         );
       }),
-      ...state.selectedBuildings.map((building) {
+      ...selected.map((building) {
         return Marker(
-          point: LatLng(building!.lat, building.lng),
-          width: 20,
-          height: 20,
-          child: _buildings(building, scalar, rotation, context, true),
+          point: LatLng(building.lat, building.lng),
+          alignment: Alignment.center,
+          width: 48,
+          height: 48,
+          child: _buildingMarkerChip(
+            building: building,
+            scalar: scalar,
+            rotation: rotation,
+            context: context,
+            isSelected: true,
+          ),
         );
       }),
     ];
-  } else {
-    return [];
   }
+  return [];
 }
 
-Widget _buildings(
-  Building building,
-  double scalar,
-  double rotation,
-  BuildContext context,
-  bool isSelected,
-) {
-  return Transform(
-    alignment: Alignment.center,
-    transform:
-        Matrix4.identity()
-          ..scale(scalar)
-          ..rotateZ(rotation),
-    child: InkWell(
-      onTap: () {
-        context.read<MapBloc>().add(MapSelectBuilding(building));
-      },
-      child: Stack(
-        children: [
-          Icon(
-            Icons.circle,
-            color:
-                isSelected
-                    ? Theme.of(context).colorScheme.error
-                    : Theme.of(context).colorScheme.primary,
-            size: 20,
-          ),
+Widget _buildingMarkerChip({
+  required Building building,
+  required double scalar,
+  required double rotation,
+  required BuildContext context,
+  required bool isSelected,
+}) {
+  final colorScheme = Theme.of(context).colorScheme;
+  final textTheme = Theme.of(context).textTheme;
 
-          Center(
-            child: Text(
-              building.name,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: building.name.length <= 3 ? 7 : 3.5,
-                color: Colors.white,
-                fontWeight: FontWeight.bold,
+  final Color fillColor =
+      isSelected ? colorScheme.tertiary : colorScheme.primary;
+  final Color onFillColor =
+      isSelected ? colorScheme.onTertiary : colorScheme.onPrimary;
+  final double badgeSize = (isSelected ? 26.0 : 22.0) * scalar.clamp(0.75, 1.35);
+
+  return Semantics(
+    button: true,
+    selected: isSelected,
+    label: 'Building ${building.name}',
+    child: Tooltip(
+      message: building.name,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: () {
+          context.read<MapBloc>().add(MapSelectBuilding(building));
+        },
+        child: Center(
+          child: Transform.rotate(
+            angle: rotation,
+            child: AnimatedContainer(
+              duration: AppMotion.standardDuration,
+              curve: AppMotion.standard,
+              width: badgeSize,
+              height: badgeSize,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: fillColor,
+                border: Border.all(
+                  color: colorScheme.surface,
+                  width: isSelected ? 2.0 : 1.5,
+                ),
+                boxShadow: [
+                  BoxShadow(
+                    color: colorScheme.shadow.withValues(
+                      alpha: isSelected ? 0.35 : 0.2,
+                    ),
+                    blurRadius: isSelected ? 6 : 3,
+                    offset: const Offset(0, 1),
+                  ),
+                ],
+              ),
+              alignment: Alignment.center,
+              padding: const EdgeInsets.symmetric(horizontal: 2),
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  building.name,
+                  textAlign: TextAlign.center,
+                  style: textTheme.labelSmall?.copyWith(
+                    color: onFillColor,
+                    fontWeight: FontWeight.w700,
+                    height: 1.0,
+                  ),
+                ),
               ),
             ),
           ),
-        ],
+        ),
       ),
     ),
   );

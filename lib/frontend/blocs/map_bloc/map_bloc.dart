@@ -1,6 +1,6 @@
 // ignore: depend_on_referenced_packages
 import 'package:bloc/bloc.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_map/flutter_map.dart';
 
 import '../../../backend/model/models.dart';
@@ -20,6 +20,7 @@ class MapBloc extends Bloc<MapEvent, MapState> {
        super(MapInitial(camera: MapCamera.initialCamera(const MapOptions()))) {
     on<MapLoad>(_mapLoad);
     on<MapSelectBuilding>(_mapSelectBuilding);
+    on<MapClearSelection>(_mapClearSelection);
     on<_MapFindRoute>(_mapFindRoute);
     on<MapRecalculateRoute>(_mapRecalculateRoute);
     on<UpdateMapCameraState>(_mapChangeZoom);
@@ -70,6 +71,12 @@ class MapBloc extends Bloc<MapEvent, MapState> {
         add(_MapFindRoute(updated[0], updated[1], _getWeather()));
       }
     }
+  }
+
+  void _mapClearSelection(MapClearSelection event, Emitter<MapState> emit) {
+    if (state is! MapIdeal) return;
+    final currentState = state as MapIdeal;
+    emit(MapIdeal(const [], currentState.map, camera: currentState.camera));
   }
 
   void _mapRecalculateRoute(

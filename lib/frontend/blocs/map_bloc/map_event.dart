@@ -11,6 +11,8 @@ final class MapSelectBuilding extends MapEvent {
   MapSelectBuilding(this.building);
 }
 
+final class MapClearSelection extends MapEvent {}
+
 final class MapRecalculateRoute extends MapEvent {
   final Weather weather;
 

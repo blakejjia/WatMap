@@ -1,6 +1,5 @@
-import 'package:animations/animations.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_map_tile_caching/flutter_map_tile_caching.dart';
 import 'package:get_it/get_it.dart';
@@ -12,6 +11,7 @@ import 'package:watmap/backend/services/map_asset_service.dart';
 import 'package:watmap/frontend/blocs/map_bloc/map_bloc.dart';
 import 'package:watmap/frontend/blocs/settings_bloc/settings_bloc.dart';
 import 'package:watmap/frontend/pages/home_page/home_page.dart';
+import 'package:watmap/frontend/theme/app_theme.dart';
 
 final getIt = GetIt.instance;
 
@@ -64,32 +64,9 @@ class MyApp extends StatelessWidget {
         builder: (context, state) {
           return MaterialApp(
             title: 'WatMap',
-            theme: ThemeData(
-              pageTransitionsTheme: const PageTransitionsTheme(
-                builders: {
-                  TargetPlatform.android: FadeThroughPageTransitionsBuilder(),
-                  TargetPlatform.iOS: FadeThroughPageTransitionsBuilder(),
-                },
-              ),
-              colorScheme: ColorScheme.fromSeed(
-                seedColor:
-                    state.weather == Weather.snowy
-                        ? Colors.blue
-                        : Colors.yellow,
-              ),
-              snackBarTheme: SnackBarThemeData(
-                backgroundColor:
-                    Theme.of(context).colorScheme.secondaryContainer,
-                behavior: SnackBarBehavior.floating,
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(16),
-                ),
-                contentTextStyle: TextStyle(
-                  color: Theme.of(context).colorScheme.onSecondaryContainer,
-                  fontSize: 15,
-                ),
-              ),
-            ),
+            theme: AppTheme.light(state.weather),
+            darkTheme: AppTheme.dark(state.weather),
+            themeMode: ThemeMode.system,
             debugShowCheckedModeBanner: false,
             home: const Homepage(),
           );

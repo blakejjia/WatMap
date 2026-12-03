@@ -1,177 +1,218 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:watmap/frontend/blocs/map_bloc/map_bloc.dart';
 import 'package:watmap/frontend/blocs/settings_bloc/settings_bloc.dart';
+import 'package:watmap/frontend/pages/map_page/views/components/route_dialog.dart';
+import 'package:watmap/frontend/theme/app_theme.dart';
 import '../../settings_page/settings_page.dart';
 
-const double actionSize = 55;
-
+/// Material Design 3 responsive map overlay layer:
+/// - Top-right: elevated Settings action button inside [SafeArea].
+/// - Top-left (Medium+): docked floating [RouteSummaryCard] (Supporting Pane).
+/// - Bottom (Compact): Weather Extended FAB stacked cleanly above [RouteSummaryCard]
+///   so controls never collide.
 class MapActions extends StatelessWidget {
   const MapActions({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return Stack(
-      children: [
-        Positioned(
-          bottom: 16.0,
-          right: 16.0,
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: const [_ActionWidget()],
-          ),
-        ),
-      ],
-    );
-  }
-}
+    return SafeArea(
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final isCompact = AppBreakpoints.isCompact(constraints.maxWidth);
+          final edgePadding = AppBreakpoints.pageHorizontalPadding(
+            constraints.maxWidth,
+          );
 
-class _ActionWidget extends StatefulWidget {
-  const _ActionWidget();
+          return Padding(
+            padding: EdgeInsets.all(edgePadding),
+            child: BlocBuilder<MapBloc, MapState>(
+              builder: (context, mapState) {
+                final hasRoute = mapState is MapTriedFoundRoute;
+                final singleSelection =
+                    mapState is MapIdeal &&
+                            !hasRoute &&
+                            mapState.selectedBuildings.length == 1
+                        ? mapState.selectedBuildings.first
+                        : null;
 
-  @override
-  State<_ActionWidget> createState() => _ActionWidgetState();
-}
-
-class _ActionWidgetState extends State<_ActionWidget>
-    with SingleTickerProviderStateMixin {
-  late AnimationController _controller;
-  Weather? _previousWeather;
-
-  @override
-  void initState() {
-    super.initState();
-    _controller = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 500),
-    );
-  }
-
-  @override
-  void dispose() {
-    _controller.dispose();
-    super.dispose();
-  }
-
-  Color _getColor(Weather weather) {
-    return Theme.of(context).colorScheme.surface;
-  }
-
-  IconData _getIcon(Weather weather) {
-    switch (weather) {
-      case Weather.snowy:
-        return Icons.snowing;
-      case Weather.sunny:
-        return Icons.sunny;
-    }
-  }
-
-  String _getText(Weather weather) {
-    switch (weather) {
-      case Weather.snowy:
-        return "Snowy";
-      case Weather.sunny:
-        return "Sunny";
-    }
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return BlocConsumer<SettingsBloc, SettingsState>(
-      listenWhen: (prev, curr) => prev.weather != curr.weather,
-      listener: (_, state) {
-        _controller.forward(from: 0);
-      },
-      builder: (context, state) {
-        final weather = state.weather;
-        _controller.forward(from: 0);
-
-        return AnimatedBuilder(
-          animation: _controller,
-          builder: (context, child) {
-            final colorTween = ColorTween(
-              begin: _getColor(_previousWeather ?? weather),
-              end: _getColor(weather),
-            );
-            final scaleTween = Tween<double>(begin: 0.8, end: 1.0);
-
-            final color = colorTween.evaluate(_controller);
-            final scale = scaleTween.evaluate(_controller);
-
-            return Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                InkWell(
-                  onTap: () {
-                    context.read<SettingsBloc>().add(ChangeWeather(weather));
-                  },
-                  child: Container(
-                    width: actionSize,
-                    height: actionSize,
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(12),
-                      color: color,
-                    ),
-                    child: Center(
-                      child: AnimatedSwitcher(
-                        duration: const Duration(milliseconds: 300),
-                        transitionBuilder: (child, animation) {
-                          return FadeTransition(
-                            opacity: animation,
-                            child: child,
-                          );
-                        },
-                        child: Transform.scale(
-                          scale: scale,
-                          child: Column(
-                            key: ValueKey(weather),
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Icon(_getIcon(weather), grade: 1),
-                              Text(
-                                _getText(weather),
-                                style: TextStyle(
-                                  color:
-                                      Theme.of(
-                                        context,
-                                      ).colorScheme.onPrimaryContainer,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 8,
-                                ),
-                              ),
-                            ],
+                return Stack(
+                  children: [
+                    // Top-left: single-selection prompt OR docked route panel on Medium+
+                    if (singleSelection != null)
+                      Align(
+                        alignment: Alignment.topLeft,
+                        child: _SelectionHintChip(
+                          buildingName: singleSelection.name,
+                          onClear: () {
+                            context.read<MapBloc>().add(MapClearSelection());
+                          },
+                        ),
+                      ),
+                    if (hasRoute && !isCompact)
+                      Align(
+                        alignment: Alignment.topLeft,
+                        child: ConstrainedBox(
+                          constraints: const BoxConstraints(
+                            maxWidth: AppBreakpoints.sidePaneMaxWidth,
+                          ),
+                          child: RouteSummaryCard(
+                            state: mapState,
+                            isCompact: false,
                           ),
                         ),
                       ),
+
+                    // Top-right: Settings utility button
+                    const Align(
+                      alignment: Alignment.topRight,
+                      child: _SettingsMapButton(),
                     ),
-                  ),
-                ),
-                const SizedBox(height: 16.0),
-                Container(
-                  width: actionSize,
-                  height: actionSize,
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: color,
-                  ),
-                  child: IconButton(
-                    onPressed: () {
-                      Navigator.of(context).push(
-                        MaterialPageRoute(
-                          builder: (context) => const SettingsPage(),
-                        ),
-                      );
-                    },
-                    icon: Icon(
-                      Icons.settings_rounded,
-                      color: Theme.of(context).colorScheme.onSurface,
+
+                    // Bottom: Weather FAB (+ RouteSummaryCard on Compact)
+                    Align(
+                      alignment: Alignment.bottomCenter,
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          const Align(
+                            alignment: Alignment.centerRight,
+                            child: _WeatherModeFab(),
+                          ),
+                          if (hasRoute && isCompact) ...[
+                            const SizedBox(height: AppSpacing.md),
+                            RouteSummaryCard(
+                              state: mapState,
+                              isCompact: true,
+                            ),
+                          ],
+                        ],
+                      ),
                     ),
-                  ),
-                ),
-              ],
-            );
-          },
+                  ],
+                );
+              },
+            ),
+          );
+        },
+      ),
+    );
+  }
+}
+
+class _SettingsMapButton extends StatelessWidget {
+  const _SettingsMapButton();
+
+  @override
+  Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+
+    return FloatingActionButton.small(
+      heroTag: 'map_settings_fab',
+      tooltip: 'Settings',
+      backgroundColor: colorScheme.surfaceContainerHigh,
+      foregroundColor: colorScheme.onSurface,
+      elevation: 3,
+      onPressed: () {
+        Navigator.of(context).push(
+          MaterialPageRoute(builder: (context) => const SettingsPage()),
         );
       },
+      child: const Icon(Icons.settings_rounded),
+    );
+  }
+}
+
+class _WeatherModeFab extends StatelessWidget {
+  const _WeatherModeFab();
+
+  @override
+  Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+
+    return BlocBuilder<SettingsBloc, SettingsState>(
+      builder: (context, state) {
+        final isSnowy = state.weather == Weather.snowy;
+        final label = isSnowy ? 'Snowy' : 'Sunny';
+        final icon = isSnowy ? Icons.ac_unit_rounded : Icons.wb_sunny_rounded;
+
+        return FloatingActionButton.extended(
+          heroTag: 'map_weather_fab',
+          tooltip:
+              isSnowy
+                  ? 'Snowy mode: prefers indoor tunnels & bridges. Tap to switch to Sunny.'
+                  : 'Sunny mode: shortest path. Tap to switch to Snowy.',
+          backgroundColor: colorScheme.primaryContainer,
+          foregroundColor: colorScheme.onPrimaryContainer,
+          elevation: 3,
+          onPressed: () {
+            context.read<SettingsBloc>().add(ChangeWeather(state.weather));
+          },
+          icon: AnimatedSwitcher(
+            duration: AppMotion.standardDuration,
+            switchInCurve: AppMotion.emphasizedDecelerate,
+            switchOutCurve: AppMotion.emphasizedAccelerate,
+            child: Icon(icon, key: ValueKey(icon)),
+          ),
+          label: AnimatedSwitcher(
+            duration: AppMotion.standardDuration,
+            child: Text(label, key: ValueKey(label)),
+          ),
+        );
+      },
+    );
+  }
+}
+
+class _SelectionHintChip extends StatelessWidget {
+  const _SelectionHintChip({
+    required this.buildingName,
+    required this.onClear,
+  });
+
+  final String buildingName;
+  final VoidCallback onClear;
+
+  @override
+  Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
+
+    return Material(
+      elevation: 3,
+      color: colorScheme.surfaceContainerHigh,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppRadii.full),
+        side: BorderSide(color: colorScheme.outlineVariant),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.only(
+          left: AppSpacing.md,
+          right: AppSpacing.xxs,
+          top: AppSpacing.xxs,
+          bottom: AppSpacing.xxs,
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(Icons.trip_origin_rounded, size: 18, color: colorScheme.primary),
+            const SizedBox(width: AppSpacing.xs),
+            Text(
+              'From $buildingName — tap a destination',
+              style: textTheme.labelLarge?.copyWith(
+                color: colorScheme.onSurface,
+              ),
+            ),
+            IconButton(
+              tooltip: 'Clear selection',
+              visualDensity: VisualDensity.compact,
+              icon: const Icon(Icons.close_rounded, size: 18),
+              onPressed: onClear,
+            ),
+          ],
+        ),
+      ),
     );
   }
 }

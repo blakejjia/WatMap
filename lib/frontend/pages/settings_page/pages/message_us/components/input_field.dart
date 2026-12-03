@@ -53,13 +53,16 @@ class _InputFieldState extends State<_InputField> {
     return Form(
       key: _formKey,
       child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           TextFormField(
             controller: messageController,
+            minLines: 5,
             maxLines: 8,
             decoration: const InputDecoration(
-              border: OutlineInputBorder(),
-              labelText: 'Enter your message',
+              labelText: 'Message',
+              hintText: 'Describe your feedback, bug, or suggestion',
+              alignLabelWithHint: true,
             ),
             validator: (value) {
               if (value == null || value.trim().isEmpty) {
@@ -68,19 +71,22 @@ class _InputFieldState extends State<_InputField> {
               return null;
             },
           ),
-          const SizedBox(height: 16),
+          const SizedBox(height: AppSpacing.md),
           TextFormField(
             controller: contactController,
             decoration: const InputDecoration(
-              border: OutlineInputBorder(),
               labelText: 'Contact information (optional)',
+              hintText: 'Email or GitHub handle',
             ),
           ),
-          const SizedBox(height: 16),
-          ElevatedButton.icon(
-            onPressed: _submit,
-            icon: const Icon(Icons.open_in_new),
-            label: const Text("Open GitHub Issue"),
+          const SizedBox(height: AppSpacing.lg),
+          Align(
+            alignment: Alignment.centerRight,
+            child: FilledButton.icon(
+              onPressed: _submit,
+              icon: const Icon(Icons.open_in_new_rounded),
+              label: const Text('Open GitHub Issue'),
+            ),
           ),
         ],
       ),

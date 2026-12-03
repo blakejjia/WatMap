@@ -1,11 +1,16 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:watmap/backend/model/models.dart';
 import 'package:watmap/backend/services/github_issue_service.dart';
 import 'package:watmap/frontend/algorithm/algorithms.dart';
 import 'package:watmap/frontend/blocs/settings_bloc/settings_bloc.dart';
+import 'package:watmap/frontend/pages/settings_page/pages/message_us/message_us_page.dart';
+import 'package:watmap/frontend/pages/settings_page/pages/report_route/report_route_page.dart';
+import 'package:watmap/frontend/pages/settings_page/settings_page.dart';
+import 'package:watmap/frontend/theme/app_theme.dart';
 
 MyMap _loadRealCampusMap() {
   final buildingsJson =
@@ -134,6 +139,73 @@ void main() {
       expect(uri.queryParameters['labels'], 'feedback');
       expect(uri.queryParameters['body'], contains('Great app!'));
       expect(uri.queryParameters['body'], contains('student@uwaterloo.ca'));
+    });
+  });
+
+  group('Material Design 3 Theme & UI', () {
+    test('AppTheme generates valid light and dark MD3 themes per weather', () {
+      for (final weather in Weather.values) {
+        final light = AppTheme.light(weather);
+        final dark = AppTheme.dark(weather);
+
+        expect(light.useMaterial3, isTrue);
+        expect(dark.useMaterial3, isTrue);
+        expect(light.colorScheme.brightness, Brightness.light);
+        expect(dark.colorScheme.brightness, Brightness.dark);
+        expect(
+          light.snackBarTheme.backgroundColor,
+          light.colorScheme.inverseSurface,
+        );
+        expect(
+          light.snackBarTheme.contentTextStyle?.color,
+          light.colorScheme.onInverseSurface,
+        );
+        expect(
+          dark.snackBarTheme.backgroundColor,
+          dark.colorScheme.inverseSurface,
+        );
+      }
+    });
+
+    testWidgets('SettingsPage renders MD3 SliverAppBar and grouped sections', (
+      tester,
+    ) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.light(Weather.snowy),
+          home: const SettingsPage(),
+        ),
+      );
+
+      expect(find.byType(SliverAppBar), findsOneWidget);
+      expect(find.text('Settings'), findsWidgets);
+      expect(find.text('Contribute'), findsOneWidget);
+      expect(find.text('About'), findsOneWidget);
+      expect(find.text('Tell us an undiscovered route'), findsOneWidget);
+      expect(find.text('Software information'), findsOneWidget);
+      expect(find.text('Send us a message'), findsOneWidget);
+    });
+
+    testWidgets('MessageUsPage and ReportRoutePage use FilledButton CTAs', (
+      tester,
+    ) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.light(Weather.sunny),
+          home: const MessageUsPage(),
+        ),
+      );
+      expect(find.text('Open GitHub Issue'), findsOneWidget);
+
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.dark(Weather.snowy),
+          home: const ReportRoutePage(),
+        ),
+      );
+      expect(find.text('Start location'), findsOneWidget);
+      expect(find.text('Destination'), findsOneWidget);
+      expect(find.text('Path details'), findsOneWidget);
     });
   });
 }
