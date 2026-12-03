@@ -11,34 +11,38 @@ class RoutePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    MyRoute route = state.route;
-    MyMap map = state.map;
+    final MyRoute route = state.route;
+    final MyMap map = state.map;
     return Scaffold(
       appBar: AppBar(
         title: Text(
           "From ${route.paths[0].toLocAString(map)} "
           "to ${route.paths[route.paths.length - 1].toLocBString(map)}",
-          style: TextStyle(fontSize: 18),
+          style: const TextStyle(fontSize: 18),
         ),
       ),
-      body: ListView.builder(
-        itemCount: route.paths.length + 2,
-        itemBuilder: (context, index) {
-          if (index == 0) {
-            return Column(
-              children: [
-                _construction(),
-                _startCard(route.paths[0], map),
-              ],
-            );
-          } else if (index == route.paths.length + 1) {
-            return _endCard(route.paths[route.paths.length - 1], map);
-          } else {
-            return _pathCard(route.paths[index - 1], map, index);
-          }
-        },
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 720),
+          child: ListView.builder(
+            itemCount: route.paths.length + 2,
+            itemBuilder: (context, index) {
+              if (index == 0) {
+                return Column(
+                  children: [
+                    _construction(),
+                    _startCard(route.paths[0], map),
+                  ],
+                );
+              } else if (index == route.paths.length + 1) {
+                return _endCard(route.paths[route.paths.length - 1], map);
+              } else {
+                return _pathCard(route.paths[index - 1], map, index);
+              }
+            },
+          ),
+        ),
       ),
     );
   }
 }
-

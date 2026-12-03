@@ -1,0 +1,25 @@
+name: Feedback / Bug Report
+description: Report a bug, wrong route, or suggest a feature for WatMap
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: Feedback or Bug Description
+      placeholder: Describe what happened or what you would like to see improved.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Web
+        - Android
+        - iOS
+  - type: input
+    id: contact
+    attributes:
+      label: Contact (optional)
+      placeholder: Optional email or handle if you would like a reply

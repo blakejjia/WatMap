@@ -10,18 +10,12 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  drift: ^2.26.0
   get_it: ^8.0.3
-  drift_flutter: ^0.2.4
-  fluttertoast: ^8.2.12
   bloc: ^9.0.0
   flutter_bloc: ^9.1.0
   hydrated_bloc: ^10.0.0
   path_provider: ^2.1.5
   smooth_page_indicator: ^1.2.1
-  supabase_flutter: ^2.8.4
-  json_annotation: ^4.9.0
-  flutter_dotenv: ^5.2.1
   vector_math: ^2.1.4
   animations: ^2.0.11
   flutter_map: ^8.1.1
@@ -29,15 +23,13 @@ dependencies:
   flutter_map_tile_caching: ^10.1.1
   uuid: ^4.5.1
   flutter_map_cancellable_tile_provider: ^3.1.0
+  url_launcher: ^6.3.1
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_launcher_icons: ^0.14.3
   flutter_lints: ^5.0.0
-  build_runner: ^2.4.15
-  drift_dev: ^2.26.0
-  json_serializable: ^6.9.4
   change_app_package_name: ^1.5.0
 
 flutter_launcher_icons:
@@ -50,4 +42,6 @@ flutter:
   uses-material-design: true
   assets:
     - assets/lang/appInfo.json
-    - config/.env
+    - assets/data/buildings.json
+    - assets/data/locations.json
+    - assets/data/paths.json

@@ -2,8 +2,6 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:watmap/frontend/blocs/settings_bloc/settings_bloc.dart';
 import 'package:watmap/frontend/pages/settings_page/pages/message_us/message_us_page.dart';
 import 'package:watmap/frontend/pages/settings_page/pages/report_route/report_route_page.dart';
 
@@ -17,9 +15,10 @@ class SettingsPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(),
-      body: BlocBuilder<SettingsBloc, SettingsState>(
-        builder: (context, state) {
-          return ListView(
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 720),
+          child: ListView(
             children: [
               SizedBox(
                 height: 200,
@@ -30,33 +29,7 @@ class SettingsPage extends StatelessWidget {
                   ),
                 ),
               ),
-              // ========== basic settings ==========
-              GroupedTile(
-                children: [
-                  InkWell(
-                    onTap: () {
-                      context.read<SettingsBloc>().add(RefreshMapEvent());
-                    },
-                    child: ListTile(
-                      title: Text("refresh map"),
-                      leading: Icon(Icons.refresh),
-                      trailing: Text(state.lastMapRefreshTime),
-                    ),
-                  ),
-                  InkWell(
-                    onTap: () {
-                      context.read<SettingsBloc>().add(UpdateDataEvent());
-                    },
-                    child: ListTile(
-                      leading: Icon(Icons.cloud_download),
-                      title: Text("update data"),
-                      trailing: Text(state.lastUpdateTime),
-                    ),
-                  ),
-                ],
-              ),
               // ========== report ============
-              SizedBox(height: 20),
               GroupedTile(
                 children: [
                   InkWell(
@@ -64,20 +37,20 @@ class SettingsPage extends StatelessWidget {
                       Navigator.push(
                         context,
                         MaterialPageRoute(
-                          builder: (context) => ReportRoutePage(),
+                          builder: (context) => const ReportRoutePage(),
                         ),
                       );
                     },
-                    child: ListTile(
+                    child: const ListTile(
                       leading: Icon(Icons.add_location_alt),
-                      title: Text("Tell us a undiscovered route"),
+                      title: Text("Tell us an undiscovered route"),
+                      subtitle: Text("Opens a prefilled GitHub issue"),
                     ),
                   ),
                 ],
               ),
-
               // ========== about ============
-              SizedBox(height: 20),
+              const SizedBox(height: 20),
               GroupedTile(
                 children: [
                   InkWell(
@@ -89,7 +62,7 @@ class SettingsPage extends StatelessWidget {
                         ),
                       );
                     },
-                    child: ListTile(
+                    child: const ListTile(
                       leading: Icon(Icons.info_outline),
                       title: Text("Software information"),
                     ),
@@ -99,20 +72,21 @@ class SettingsPage extends StatelessWidget {
                       Navigator.push(
                         context,
                         MaterialPageRoute(
-                          builder: (context) => MessageUsPage(),
+                          builder: (context) => const MessageUsPage(),
                         ),
                       );
                     },
-                    child: ListTile(
+                    child: const ListTile(
                       leading: Icon(Icons.message),
                       title: Text("Send us a message"),
+                      subtitle: Text("Opens a GitHub issue"),
                     ),
                   ),
                 ],
               ),
             ],
-          );
-        },
+          ),
+        ),
       ),
     );
   }

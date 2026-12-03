@@ -1,0 +1,791 @@
+[
+  {
+    "id": "76a5c9a3-8661-48b2-a3a8-05647b1bde34",
+    "name": "AL",
+    "full_name": "Arts Lecture Hall",
+    "lat": 43.4689,
+    "lng": -80.5418,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "art building",
+      "accessibility": "https://uwaterloo.ca/accessibility/arts-lecture-hall-al"
+    }
+  },
+  {
+    "id": "310f352a-e638-4d51-9264-ce1b01dbac66",
+    "name": "ARC",
+    "full_name": "School of Architecture",
+    "lat": 43.3582,
+    "lng": -80.3167,
+    "main_floor": 1,
+    "description": "this is located in Melville Street, Cambridge. I have not been there yet.",
+    "other_info": {
+      "accessibility": "https://uwaterloo.ca/accessibility/getting-around/building-accessibility/architecture-arc"
+    }
+  },
+  {
+    "id": "c841d290-bab8-4615-a587-b28729df8a81",
+    "name": "AVR",
+    "full_name": "Autonomous Vehicle Research and Intelligence Lab",
+    "lat": 43.4741,
+    "lng": -80.5397,
+    "main_floor": 1,
+    "description": "before collecting this information, I have no idea this place exist. But it is a lab for autonomous vehicle research.",
+    "other_info": {
+      "homepage": "https://uwaterloo.ca/autonomous-vehicle-research-intelligence-lab/about/construction-avril"
+    }
+  },
+  {
+    "id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "name": "B1",
+    "full_name": "Biology 1",
+    "lat": 43.4708,
+    "lng": -80.543,
+    "main_floor": 1,
+    "description": "We all love Biology! don't we? But to be honest I always go through B1 to STC, never actually stays at B1",
+    "other_info": {
+      "tag": "science building",
+      "accessibility": "https://uwaterloo.ca/accessibility/getting-around/building-accessibility/biology0-b1"
+    }
+  },
+  {
+    "id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "name": "B2",
+    "full_name": "Biology 2",
+    "lat": 43.4708,
+    "lng": -80.5437,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "science building",
+      "accessibility": "https://uwaterloo.ca/accessibility/getting-around/building-accessibility/biology-2-b2"
+    }
+  },
+  {
+    "id": "7cbdf9ef-0b19-4fad-a957-c8c40fbfb866",
+    "name": "BMH",
+    "full_name": "B.C. Matthews Hall",
+    "lat": 43.4736,
+    "lng": -80.5456,
+    "main_floor": 1,
+    "description": "huggggge building! There is also a green area inside!",
+    "other_info": {
+      "accessibility": "https://uwaterloo.ca/accessibility/getting-around/building-accessibility/bc-matthews-hall-bmh"
+    }
+  },
+  {
+    "id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "name": "C2",
+    "full_name": "Chemistry 2",
+    "lat": 43.4721,
+    "lng": -80.5429,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "science building"
+    }
+  },
+  {
+    "id": "2e5faf92-c30a-4e24-b3ea-b8b55bb2a611",
+    "name": "CIF",
+    "full_name": "Columbia Icefield",
+    "lat": 43.4753,
+    "lng": -80.5483,
+    "main_floor": 1,
+    "description": "The big field for sports! remember to bring your watcard with you.",
+    "other_info": null
+  },
+  {
+    "id": "867f6390-3408-4db9-9c43-6fabf058ac89",
+    "name": "COM",
+    "full_name": "Commissary",
+    "lat": 43.4741,
+    "lng": -80.5428,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "buildingNum": 15
+    }
+  },
+  {
+    "id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "name": "CPH",
+    "full_name": "Carl A. Pollock Hall",
+    "lat": 43.4709,
+    "lng": -80.5393,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "engineering building",
+      "buildingNum": 29
+    }
+  },
+  {
+    "id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "name": "DC",
+    "full_name": "William G. Davis Computer Research Centre",
+    "lat": 43.4727,
+    "lng": -80.5421,
+    "main_floor": 1,
+    "description": "I think this is the place where I spend most of time in the school",
+    "other_info": {
+      "tag": "math buildings",
+      "buildingNum": 37
+    }
+  },
+  {
+    "id": "9bc7379f-3106-43fb-8299-b9fb530569d0",
+    "name": "DMS",
+    "full_name": "Digital Media Stratford",
+    "lat": 43.368,
+    "lng": -80.9824,
+    "main_floor": 1,
+    "description": "Located in Stratford, a town near waterloo. I have some mates studying there.",
+    "other_info": {
+      "buildingNum": 55,
+      "accessibility": "https://uwaterloo.ca/accessibility/getting-around/building-accessibility/stratford-school-dms"
+    }
+  },
+  {
+    "id": "86dc81f5-246a-44db-80e8-a9469043f402",
+    "name": "DWE",
+    "full_name": "Douglas Wright Engineering Building",
+    "lat": 43.4699,
+    "lng": -80.54,
+    "main_floor": 3,
+    "description": "Very first educational building!!! (the ever first builging is GH) Full of old intelligents. Old but still good now!",
+    "other_info": {
+      "tag": "engineering building",
+      "buildingNum": 1
+    }
+  },
+  {
+    "id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b",
+    "name": "E2",
+    "full_name": "Engineering 2",
+    "lat": 43.4709,
+    "lng": -80.5403,
+    "main_floor": 1,
+    "description": "A lot of office of engineering phD and master students. There is a shop there to buy engineering stuff. Very impressive.",
+    "other_info": {
+      "tag": "engineering building",
+      "buildingNum": 2
+    }
+  },
+  {
+    "id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "name": "E3",
+    "full_name": "Engineering 3",
+    "lat": 43.4717,
+    "lng": -80.5408,
+    "main_floor": 2,
+    "description": "Huge building connecting many buildings. Many times I got lost here.",
+    "other_info": {
+      "tag": "engineering building",
+      "buildingNum": 3
+    }
+  },
+  {
+    "id": "6d49c1e3-7914-4e43-a004-5a0da79ac294",
+    "name": "E5",
+    "full_name": "Engineering 5",
+    "lat": 43.4729,
+    "lng": -80.5401,
+    "main_floor": 2,
+    "description": "connected with E7, the bridge to DC is very impressive. We all have photos on that bridge.",
+    "other_info": {
+      "tag": "engineering building",
+      "buildingNum": 53
+    }
+  },
+  {
+    "id": "36fea7a6-5c24-44ba-918d-46d438a1d161",
+    "name": "E6",
+    "full_name": "Engineering 6",
+    "lat": 43.473,
+    "lng": -80.5387,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "buildingNum": 60
+    }
+  },
+  {
+    "id": "96b5714a-07f7-42c1-8d06-34ce34e29415",
+    "name": "E7",
+    "full_name": "Engineering 7",
+    "lat": 43.473,
+    "lng": -80.5396,
+    "main_floor": 1,
+    "description": "famous engineering 7 and famous engineering 7 bridge. We all love that place.",
+    "other_info": {
+      "buildingNum": 67
+    }
+  },
+  {
+    "id": "8b5aa0e6-6d8d-48e6-9173-1b2ce425b5ae",
+    "name": "EC1",
+    "full_name": "East Campus 1",
+    "lat": 43.4762,
+    "lng": -80.5403,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "buildingNum": 62
+    }
+  },
+  {
+    "id": "fb1405f8-2ae9-4cee-bb16-e4c83412801e",
+    "name": "EC2",
+    "full_name": "East Campus 2",
+    "lat": 43.4746,
+    "lng": -80.5414,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "buildingNum": 63
+    }
+  },
+  {
+    "id": "dea3b7d4-674a-41a5-ac89-5d0a55a81a54",
+    "name": "EC3",
+    "full_name": "East Campus 3",
+    "lat": 43.4757,
+    "lng": -80.5422,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "buildingNum": 64
+    }
+  },
+  {
+    "id": "1fbbeaaf-def4-487b-90e7-5aeed8273465",
+    "name": "EC4",
+    "full_name": "East Campus 4",
+    "lat": 43.4749,
+    "lng": -80.5398,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "buildingNum": 65
+    }
+  },
+  {
+    "id": "5dff9033-80bf-4b9b-89ae-835ed55d69a1",
+    "name": "EC5",
+    "full_name": "East Campus 5",
+    "lat": 43.4755,
+    "lng": -80.5407,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "buildingNum": 66
+    }
+  },
+  {
+    "id": "9e61be57-5d4b-463f-9677-4ae682fac5fd",
+    "name": "ECH",
+    "full_name": "East Campus Hall",
+    "lat": 43.4737,
+    "lng": -80.5387,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "buildingNum": 36
+    }
+  },
+  {
+    "id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "name": "EIT",
+    "full_name": "Centre for Environmental and Information Technology",
+    "lat": 43.4716,
+    "lng": -80.542,
+    "main_floor": 1,
+    "description": "There is a observatory on the top!! you can book the tour to see her.",
+    "other_info": {
+      "tag": "engineering building"
+    }
+  },
+  {
+    "id": "abbcc8f1-4512-4aae-8a08-a50db818ca3a",
+    "name": "ERC",
+    "full_name": "Energy Research Centre",
+    "lat": 43.4736,
+    "lng": -80.5444,
+    "main_floor": 1,
+    "description": null,
+    "other_info": null
+  },
+  {
+    "id": "828dd1b8-116a-4942-a80c-4bde9ccf985c",
+    "name": "ESC",
+    "full_name": "Earth Sciences & Chemistry",
+    "lat": 43.4715,
+    "lng": -80.5428,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "science building"
+    }
+  },
+  {
+    "id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b",
+    "name": "EV1",
+    "full_name": "Environment 1",
+    "lat": 43.4684,
+    "lng": -80.5426,
+    "main_floor": 2,
+    "description": null,
+    "other_info": {
+      "tag": "environment building"
+    }
+  },
+  {
+    "id": "490229fd-a514-4b12-ab1e-f33f32080983",
+    "name": "EV2",
+    "full_name": "Environment 2",
+    "lat": 43.4681,
+    "lng": -80.5429,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "environment building",
+      "buildingNum": 34
+    }
+  },
+  {
+    "id": "7720dfaf-9b0c-409d-83b6-3dc24007556d",
+    "name": "EV3",
+    "full_name": "Environment 3",
+    "lat": 43.4682,
+    "lng": -80.5435,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "environment building"
+    }
+  },
+  {
+    "id": "a39857c0-a0e5-4928-8b28-e85c74b8345c",
+    "name": "EXP",
+    "full_name": "Health Expansion Building",
+    "lat": 43.4735,
+    "lng": -80.5462,
+    "main_floor": 1,
+    "description": "we often pass by from bus to main school",
+    "other_info": {
+      "accessibility": "https://uwaterloo.ca/accessibility/getting-around/building-accessibility/hlth-expansion-building-exp"
+    }
+  },
+  {
+    "id": "6a793695-4342-4af5-a146-08c761f548ea",
+    "name": "FED",
+    "full_name": "Federation Hall",
+    "lat": 43.4732,
+    "lng": -80.5486,
+    "main_floor": 1,
+    "description": "Sometimes use for activities, we love that place!",
+    "other_info": {
+      "buildingNum": 35
+    }
+  },
+  {
+    "id": "a7077511-91e0-4632-9e56-b34e461c8e44",
+    "name": "GH",
+    "full_name": "Graduate House",
+    "lat": 43.4697,
+    "lng": -80.5409,
+    "main_floor": 1,
+    "description": "ever first building! now it is more like a resturant. (but things are over-priced somehow)",
+    "other_info": {
+      "buildingNum": 104
+    }
+  },
+  {
+    "id": "50e2bfd8-633c-4a63-94e8-640051253642",
+    "name": "GSC",
+    "full_name": "General Services Complex",
+    "lat": 43.4734,
+    "lng": -80.5428,
+    "main_floor": 1,
+    "description": "It is also called UW Plant Operations, do you have idea that it does?",
+    "other_info": null
+  },
+  {
+    "id": "54327f84-281d-4d77-ac8c-f67b97b230cc",
+    "name": "HH",
+    "full_name": "J.G. Hagey Hall of the Humanities",
+    "lat": 43.4678,
+    "lng": -80.5415,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "art building"
+    }
+  },
+  {
+    "id": "05495ac1-ecae-4112-a2ad-725df5126261",
+    "name": "HS",
+    "full_name": "Health Services",
+    "lat": 43.4705,
+    "lng": -80.5462,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "buildingNum": 22
+    }
+  },
+  {
+    "id": "3fb749bc-d00a-481b-905b-e9b00f854d8b",
+    "name": "LHI",
+    "full_name": "Lyle S. Hallman Institute for Health Promotion",
+    "lat": 43.4732,
+    "lng": -80.546,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "accessibility": "https://uwaterloo.ca/accessibility/getting-around/building-accessibility/lyle-s-hallman-institute-health-promotion-lhi"
+    }
+  },
+  {
+    "id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f",
+    "name": "LIB",
+    "full_name": "Dana Porter Library",
+    "lat": 43.4698,
+    "lng": -80.5423,
+    "main_floor": 1,
+    "description": "We love to study! but DP is not connected to tunnel system in the school. I highly recommend adding a tunnel!",
+    "other_info": {
+      "tag": "art building"
+    }
+  },
+  {
+    "id": "c072e191-cfe9-4cfe-9837-9c55f39c199d",
+    "name": "M3",
+    "full_name": "Mathematics 3",
+    "lat": 43.4732,
+    "lng": -80.5441,
+    "main_floor": 1,
+    "description": "quite new building. most of it are offices.",
+    "other_info": {
+      "tag": "math buildings",
+      "buildingNum": 56,
+      "accessibility": "https://uwaterloo.ca/accessibility/getting-around/building-accessibility/mathematics-3-m3"
+    }
+  },
+  {
+    "id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "name": "MC",
+    "full_name": "Mathematics & Computer Building",
+    "lat": 43.4722,
+    "lng": -80.5439,
+    "main_floor": 2,
+    "description": null,
+    "other_info": {
+      "tag": "math buildings",
+      "buildingNum": 17
+    }
+  },
+  {
+    "id": "513fc6b4-c122-4b83-9959-5563750f7405",
+    "name": "MHR",
+    "full_name": "Minota Hagey Residence",
+    "lat": 43.4658,
+    "lng": -80.5426,
+    "main_floor": 1,
+    "description": null,
+    "other_info": null
+  },
+  {
+    "id": "aef344ee-1251-4863-8a33-ae40f9bfaade",
+    "name": "MKV",
+    "full_name": "William Lyon Mackenzie King Village",
+    "lat": 43.4711,
+    "lng": -80.5524,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "residence",
+      "campus-housing": "https://uwaterloo.ca/campus-housing/residences/mkv"
+    }
+  },
+  {
+    "id": "8c89408e-37cd-45fd-abd0-36025288ef99",
+    "name": "ML",
+    "full_name": "Modern Languages",
+    "lat": 43.469,
+    "lng": -80.5428,
+    "main_floor": 2,
+    "description": null,
+    "other_info": {
+      "tag": "art building"
+    }
+  },
+  {
+    "id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8",
+    "name": "NH",
+    "full_name": "Ira G. Needles Hall",
+    "lat": 43.47,
+    "lng": -80.5438,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "student building"
+    }
+  },
+  {
+    "id": "5c5e4632-c997-488c-9b1c-e8591c2622a0",
+    "name": "OPT",
+    "full_name": "School of Optometry and Vision Science",
+    "lat": 43.4758,
+    "lng": -80.5455,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "buildingNum": 33
+    }
+  },
+  {
+    "id": "b4aed3ed-d8c0-487b-b4d8-be283e42a128",
+    "name": "PAC",
+    "full_name": "Physical Activities Complex",
+    "lat": 43.4723,
+    "lng": -80.5462,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "student building"
+    }
+  },
+  {
+    "id": "c7554f91-533b-43d7-9dfc-63a3ecf33ef7",
+    "name": "PAS",
+    "full_name": "Psychology, Anthropology & Sociology",
+    "lat": 43.4671,
+    "lng": -80.5423,
+    "main_floor": 2,
+    "description": null,
+    "other_info": {
+      "tag": "art building"
+    }
+  },
+  {
+    "id": "e3642b17-3ca3-411f-a131-c92478e04ab0",
+    "name": "PHY",
+    "full_name": "Physics",
+    "lat": 43.4707,
+    "lng": -80.5415,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "science building"
+    }
+  },
+  {
+    "id": "6955808d-f040-4a5c-9cad-e2b651161adf",
+    "name": "PLAZA",
+    "full_name": "university plaza",
+    "lat": 43.4722,
+    "lng": -80.5381,
+    "main_floor": 1,
+    "description": "where we have food",
+    "other_info": null
+  },
+  {
+    "id": "0832f0bf-37f6-488e-b357-da6a51534583",
+    "name": "QNC",
+    "full_name": "Quantum Nano Centre",
+    "lat": 43.4712,
+    "lng": -80.5441,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "science building",
+      "buildingNum": 50
+    }
+  },
+  {
+    "id": "13f73f9c-c182-4e2b-90ef-326fa62c0a0a",
+    "name": "RA2",
+    "full_name": "Research Advancement Centre 2",
+    "lat": 43.4783,
+    "lng": -80.5556,
+    "main_floor": 1,
+    "description": null,
+    "other_info": null
+  },
+  {
+    "id": "1cfe16a7-c821-476e-9210-900c8235ec30",
+    "name": "RAC",
+    "full_name": "Research Advancement Centre",
+    "lat": 43.4788,
+    "lng": -80.5549,
+    "main_floor": 1,
+    "description": null,
+    "other_info": null
+  },
+  {
+    "id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2",
+    "name": "RCH",
+    "full_name": "J.R. Coutts Engineering Lecture Hall",
+    "lat": 43.4703,
+    "lng": -80.5407,
+    "main_floor": 3,
+    "description": "a kinda underground building.",
+    "other_info": {
+      "tag": "engineering building",
+      "buildingNum": 11
+    }
+  },
+  {
+    "id": "3ff26945-2722-43c2-8ac1-1baa3a4f3c87",
+    "name": "REN",
+    "full_name": "Renison University College",
+    "lat": 43.4689,
+    "lng": -80.5475,
+    "main_floor": 1,
+    "description": "A language school. many multiculture activities you can stop by!",
+    "other_info": null
+  },
+  {
+    "id": "872d9f8e-5cf6-4cd8-91fb-4dded551bd7c",
+    "name": "REV",
+    "full_name": "Ron Eydt Village",
+    "lat": 43.4703,
+    "lng": -80.554,
+    "main_floor": 1,
+    "description": "two-people one room. chill and good to make friend. But a bit nested and sometimes people hold party",
+    "other_info": {
+      "tag": "residence",
+      "buildingNum": 25
+    }
+  },
+  {
+    "id": "e50678a8-4147-4745-8f0e-84f10160d49f",
+    "name": "SCH",
+    "full_name": "South Campus Hall",
+    "lat": 43.4693,
+    "lng": -80.5404,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "student building"
+    }
+  },
+  {
+    "id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00",
+    "name": "SLC",
+    "full_name": "Student Life Centre",
+    "lat": 43.4719,
+    "lng": -80.5452,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "student building"
+    }
+  },
+  {
+    "id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "name": "STC",
+    "full_name": "Science Teaching Complex",
+    "lat": 43.4705,
+    "lng": -80.5434,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "science building"
+    }
+  },
+  {
+    "id": "a4e4189c-d15c-4440-a87b-8cdb6e9b1dcb",
+    "name": "STJ",
+    "full_name": "St. Jeromes University",
+    "lat": 43.4695,
+    "lng": -80.5459,
+    "main_floor": 1,
+    "description": null,
+    "other_info": null
+  },
+  {
+    "id": "14a4ac66-4c5b-4499-ac7a-7c30e04fafca",
+    "name": "TC",
+    "full_name": "William M. Tatham Centre for Co-operative Education & Career Action",
+    "lat": 43.469,
+    "lng": -80.5413,
+    "main_floor": 1,
+    "description": "A co-op building, not even enter if you don't have appointment.",
+    "other_info": {
+      "tag": "Co-op building",
+      "buildingNum": 45
+    }
+  },
+  {
+    "id": "3baf3d4c-84cb-4e1e-8389-5884ec83c0e2",
+    "name": "TJB",
+    "full_name": "Toby Jenkins Applied Health Research Building",
+    "lat": 43.4791,
+    "lng": -80.5484,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "buildingNum": 61
+    }
+  },
+  {
+    "id": "2ba0f680-5ff7-45be-91d5-0e938cebd3f1",
+    "name": "TRANSIT",
+    "full_name": "transit station",
+    "lat": 43.4742,
+    "lng": -80.5402,
+    "main_floor": 1,
+    "description": "transit station of uwaterloo. sooo important to us!",
+    "other_info": {}
+  },
+  {
+    "id": "5192c44f-face-4703-8ca5-885ec54c4f61",
+    "name": "UC",
+    "full_name": "University Club",
+    "lat": 43.4724,
+    "lng": -80.5474,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "buildingNum": 27
+    }
+  },
+  {
+    "id": "85514293-8890-4c40-bc17-f09b85dc08f0",
+    "name": "UTD",
+    "full_name": "United College",
+    "lat": 43.4678,
+    "lng": -80.5464,
+    "main_floor": 1,
+    "description": "quite good place. Sometimes we will be assigned there for exams",
+    "other_info": null
+  },
+  {
+    "id": "355d720f-5c87-499d-89a9-291df1808783",
+    "name": "UWP",
+    "full_name": "University of Waterloo Place",
+    "lat": 43.4707,
+    "lng": -80.5357,
+    "main_floor": 1,
+    "description": null,
+    "other_info": {
+      "tag": "residence"
+    }
+  },
+  {
+    "id": "2c35c309-b5f9-4808-bdc7-18bcd2e08acb",
+    "name": "V1",
+    "full_name": "Student Village 1",
+    "lat": 43.4715,
+    "lng": -80.55,
+    "main_floor": 1,
+    "description": "one-person room. hummm... It's okey.",
+    "other_info": {
+      "tag": "residence"
+    }
+  }
+]

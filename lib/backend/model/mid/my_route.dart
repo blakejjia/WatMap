@@ -1,7 +1,5 @@
-import 'package:watmap/backend/db/database.dart';
-import 'package:watmap/frontend/algorithm/algorithms.dart';
-
-import 'my_map.dart';
+import '../base/location.dart';
+import '../base/my_path.dart';
 
 class MyRoute {
   final List<MyPath> paths;
@@ -9,7 +7,7 @@ class MyRoute {
   final Location start;
   final Location end;
 
-  MyRoute(this.paths, this.locations, this.start, this.end);
+  const MyRoute(this.paths, this.locations, this.start, this.end);
 
   bool get isNotEmpty => paths.isNotEmpty;
 }

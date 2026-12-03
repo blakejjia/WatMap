@@ -1,0 +1,36 @@
+name: New Route / Shortcut Report
+description: Suggest a missing campus tunnel, bridge, indoor, or outdoor path
+title: "[New Route] "
+labels: ["route-report"]
+body:
+  - type: input
+    id: building_a
+    attributes:
+      label: Building A (code & floor)
+      placeholder: e.g. MC Floor 2
+    validations:
+      required: true
+  - type: input
+    id: building_b
+    attributes:
+      label: Building B (code & floor)
+      placeholder: e.g. DC Floor 2
+    validations:
+      required: true
+  - type: dropdown
+    id: path_type
+    attributes:
+      label: Path Type
+      options:
+        - TUNNEL
+        - BRIDGE
+        - INSIDE
+        - BRIEFLY_OUTSIDE
+        - OUTSIDE
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Details
+      description: Any helpful landmarks, door locations, or accessibility notes.

@@ -12,6 +12,7 @@ class _InputFieldState extends State<_InputField> {
 
   final TextEditingController buildingAController = TextEditingController();
   final TextEditingController buildingBController = TextEditingController();
+  final TextEditingController notesController = TextEditingController();
 
   String? floorA;
   String? floorB;
@@ -21,7 +22,41 @@ class _InputFieldState extends State<_InputField> {
   void dispose() {
     buildingAController.dispose();
     buildingBController.dispose();
+    notesController.dispose();
     super.dispose();
+  }
+
+  Future<void> _submit() async {
+    if (!(formKey.currentState?.validate() ?? false)) return;
+
+    final issueService = getIt<GitHubIssueService>();
+    final uri = issueService.buildRouteReportUri(
+      buildingA: buildingAController.text,
+      floorA: floorA ?? '',
+      buildingB: buildingBController.text,
+      floorB: floorB ?? '',
+      pathType: pathType ?? '',
+      notes: notesController.text,
+    );
+
+    final launched = await issueService.openIssue(uri);
+    if (!mounted) return;
+
+    if (launched) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Opened GitHub to submit your route report.'),
+        ),
+      );
+    } else {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text(
+            'Could not open browser. Visit github.com/blakejjia/WatMap/issues',
+          ),
+        ),
+      );
+    }
   }
 
   @override
@@ -35,20 +70,20 @@ class _InputFieldState extends State<_InputField> {
             padding: const EdgeInsets.all(8.0),
             child: Container(
               alignment: Alignment.centerLeft,
-              child: Text("BuildingA:", style: TextStyle(fontSize: 20)),
+              child: const Text("BuildingA:", style: TextStyle(fontSize: 20)),
             ),
           ),
           TextFormField(
             controller: buildingAController,
-            decoration: InputDecoration(
+            decoration: const InputDecoration(
               border: OutlineInputBorder(),
-              labelText: 'Enter buildingA',
+              labelText: 'Enter buildingA (e.g. MC, DC, QNC)',
             ),
             validator: (value) {
-              if (value == null || value.isEmpty) {
+              if (value == null || value.trim().isEmpty) {
                 return 'BuildingA is required';
               }
-              if (value.length > 3) {
+              if (value.trim().length > 6) {
                 return 'Use building code indicated on map';
               }
               return null;
@@ -60,11 +95,11 @@ class _InputFieldState extends State<_InputField> {
             padding: const EdgeInsets.all(8.0),
             child: Container(
               alignment: Alignment.centerLeft,
-              child: Text("FloorA:", style: TextStyle(fontSize: 20)),
+              child: const Text("FloorA:", style: TextStyle(fontSize: 20)),
             ),
           ),
           DropdownButtonFormField<String>(
-            decoration: InputDecoration(
+            decoration: const InputDecoration(
               border: OutlineInputBorder(),
               labelText: 'Select FloorA',
             ),
@@ -90,25 +125,25 @@ class _InputFieldState extends State<_InputField> {
           ),
 
           /// Location B ----------------------------
-          Padding(padding: const EdgeInsets.all(30.0), child: Divider()),
+          const Padding(padding: EdgeInsets.all(24.0), child: Divider()),
           Padding(
             padding: const EdgeInsets.all(8.0),
             child: Container(
               alignment: Alignment.centerLeft,
-              child: Text("BuildingB:", style: TextStyle(fontSize: 20)),
+              child: const Text("BuildingB:", style: TextStyle(fontSize: 20)),
             ),
           ),
           TextFormField(
             controller: buildingBController,
-            decoration: InputDecoration(
+            decoration: const InputDecoration(
               border: OutlineInputBorder(),
-              labelText: 'Enter buildingB',
+              labelText: 'Enter buildingB (e.g. MC, DC, QNC)',
             ),
             validator: (value) {
-              if (value == null || value.isEmpty) {
+              if (value == null || value.trim().isEmpty) {
                 return 'BuildingB is required';
               }
-              if (value.length > 3) {
+              if (value.trim().length > 6) {
                 return 'Use building code indicated on map';
               }
               return null;
@@ -120,11 +155,11 @@ class _InputFieldState extends State<_InputField> {
             padding: const EdgeInsets.all(8.0),
             child: Container(
               alignment: Alignment.centerLeft,
-              child: Text("FloorB:", style: TextStyle(fontSize: 20)),
+              child: const Text("FloorB:", style: TextStyle(fontSize: 20)),
             ),
           ),
           DropdownButtonFormField<String>(
-            decoration: InputDecoration(
+            decoration: const InputDecoration(
               border: OutlineInputBorder(),
               labelText: 'Select FloorB',
             ),
@@ -150,24 +185,28 @@ class _InputFieldState extends State<_InputField> {
           ),
 
           /// PATH TYPE ----------------------------
-          Padding(padding: const EdgeInsets.all(30.0), child: Divider()),
+          const Padding(padding: EdgeInsets.all(24.0), child: Divider()),
           Padding(
             padding: const EdgeInsets.all(8.0),
             child: Container(
               alignment: Alignment.centerLeft,
-              child: Text("Path Type:", style: TextStyle(fontSize: 20)),
+              child: const Text("Path Type:", style: TextStyle(fontSize: 20)),
             ),
           ),
           DropdownButtonFormField<String>(
-            decoration: InputDecoration(
+            decoration: const InputDecoration(
               border: OutlineInputBorder(),
               labelText: 'Select Path Type',
             ),
             value: pathType,
-            items: [
+            items: const [
               DropdownMenuItem(value: 'TUNNEL', child: Text('TUNNEL')),
               DropdownMenuItem(value: 'BRIDGE', child: Text('BRIDGE')),
               DropdownMenuItem(value: 'INSIDE', child: Text('INSIDE')),
+              DropdownMenuItem(
+                value: 'BRIEFLY_OUTSIDE',
+                child: Text('BRIEFLY_OUTSIDE'),
+              ),
               DropdownMenuItem(value: 'OUTSIDE', child: Text('OUTSIDE')),
             ],
             validator: (value) {
@@ -182,35 +221,22 @@ class _InputFieldState extends State<_InputField> {
               });
             },
           ),
+          const SizedBox(height: 16),
+          TextFormField(
+            controller: notesController,
+            maxLines: 3,
+            decoration: const InputDecoration(
+              border: OutlineInputBorder(),
+              labelText: 'Additional notes (optional)',
+            ),
+          ),
 
           /// Submit ----------------------------
-          Padding(padding: const EdgeInsets.all(30.0), child: Divider()),
-          ElevatedButton(
-            onPressed: () {
-              if (formKey.currentState?.validate() ?? false) {
-                formKey.currentState?.save();
-
-                context.read<ReportBloc>().add(
-                  ReportRouteEvent(
-                    buildingA: buildingAController.text,
-                    floorA: floorA ?? '',
-                    buildingB: buildingBController.text,
-                    floorB: floorB ?? '',
-                    pathType: pathType ?? '',
-                  ),
-                );
-
-                // Clear the fields
-                setState(() {
-                  buildingAController.clear();
-                  buildingBController.clear();
-                  floorA = null;
-                  floorB = null;
-                  pathType = null;
-                });
-              }
-            },
-            child: Text("Submit"),
+          const Padding(padding: EdgeInsets.all(24.0), child: Divider()),
+          ElevatedButton.icon(
+            onPressed: _submit,
+            icon: const Icon(Icons.open_in_new),
+            label: const Text("Open GitHub Issue"),
           ),
         ],
       ),

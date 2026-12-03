@@ -35,8 +35,8 @@
 
 ### 🛠️ Community Collaboration
 
-- Found a new route or shortcut? Report it with a few taps!
-- Stay up-to-date with the latest route updates from our server.
+- Found a new route or shortcut? Report it directly via GitHub Issues with a few taps!
+- All campus map data is bundled statically in `assets/data/` for instant offline-ready loading on both mobile and web.
 
 ---
 
@@ -56,10 +56,10 @@ WatMap is a modernized evolution of that idea — reimagined for today’s campu
 
 ## 🛠️ Tech Stack
 
-- **Frontend**: Flutter (cross-platform mobile UI)
-- **Backend**: Supabase (PostgreSQL, realtime updates)
+- **Frontend**: Flutter (cross-platform Android, iOS & Web)
+- **Data**: Bundled static JSON campus graph (`assets/data/`)
 - **Map Rendering**: Flutter Map + OpenStreetMap
-- **Hosting**: GitHub Pages + NextJs (planned)
+- **CI/CD**: GitHub Actions (unified Android APK builds) & Vercel (Web)
 
 ---
 

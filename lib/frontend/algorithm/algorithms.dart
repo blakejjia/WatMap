@@ -1,15 +1,11 @@
 import 'package:latlong2/latlong.dart';
 import 'package:uuid/uuid.dart';
-import 'package:watmap/backend/model/base/my_path.dart';
+import 'package:watmap/backend/model/models.dart';
 import 'package:watmap/frontend/blocs/settings_bloc/settings_bloc.dart';
 import 'package:watmap/frontend/pages/map_page/views/format_string.dart';
-import '../../backend/db/database.dart';
-import '../../backend/model/mid/my_map.dart';
 
 // ignore: depend_on_referenced_packages
 import 'package:collection/collection.dart';
-import 'package:watmap/backend/model/mid/my_route.dart';
-import '../../main.dart';
 import '../app_strings.dart';
 import '../blocs/map_bloc/map_bloc.dart';
 
@@ -18,15 +14,15 @@ part 'format_route_path.dart';
 
 MyPath createMyPath(Location locA, Location locB, MyMap map) {
   for (final element in map.paths) {
-    // 正向匹配
+    // Forward match
     if (element.locAId == locA.id && element.locBId == locB.id) {
       return element;
     }
 
-    // 反向匹配
+    // Reverse match
     if (element.locAId == locB.id && element.locBId == locA.id) {
-      List<dynamic> originalRoute = element.route?["route"] ?? [];
-      List<dynamic> reversedRoute = List.from(originalRoute.reversed);
+      final originalRoute = (element.route?["route"] as List<dynamic>?) ?? [];
+      final reversedRoute = List<dynamic>.from(originalRoute.reversed);
 
       return MyPath(
         id: const Uuid().v4(),
@@ -43,8 +39,8 @@ MyPath createMyPath(Location locA, Location locB, MyMap map) {
 }
 
 extension AlgorPath on MyPath {
-  double typeMultiplier() {
-    if (getIt<SettingsBloc>().state.weather == Weather.sunny) {
+  double typeMultiplier(Weather weather) {
+    if (weather == Weather.sunny) {
       return 1;
     }
     switch (pathType) {
@@ -71,30 +67,37 @@ extension AlgorPath on MyPath {
     if (pathType == PATH_STAIRS) {
       return [];
     }
-    if (route == null || route!["route"] == null || route!["route"].isEmpty) {
+    final rawPoints = route?["route"] as List<dynamic>?;
+    if (rawPoints == null || rawPoints.isEmpty) {
       final a = map.locations.firstWhere((e) => e.id == locAId);
       final b = map.locations.firstWhere((e) => e.id == locBId);
       return [LatLng(a.lat, a.lng), LatLng(b.lat, b.lng)];
     }
-    return (route!["route"] as List)
-        .map<LatLng>((p) => LatLng(p[0], p[1]))
+    return rawPoints
+        .map<LatLng>((p) {
+          final pair = p as List<dynamic>;
+          return LatLng(
+            (pair[0] as num).toDouble(),
+            (pair[1] as num).toDouble(),
+          );
+        })
         .toList();
   }
 
-  double getCost(MyMap map) {
+  double getCost(MyMap map, {Weather weather = Weather.snowy}) {
     final a = map.locations.firstWhere((e) => e.id == locAId);
     final b = map.locations.firstWhere((e) => e.id == locBId);
     if (pathType == PATH_STAIRS) {
-      return (a.floor - b.floor).abs() * 30;
+      return (a.floor - b.floor).abs() * AppStrings.stairsCost;
     }
     // Otherwise use the Euclidean distance.
-    double cost = Distance().as(
+    double cost = const Distance().as(
       LengthUnit.Meter,
       LatLng(a.lat, a.lng),
       LatLng(b.lat, b.lng),
     );
     // Penalize going outside.
-    cost *= typeMultiplier();
+    cost *= typeMultiplier(weather);
     return cost;
   }
 
@@ -104,23 +107,27 @@ extension AlgorPath on MyPath {
     }
     final a = map.locations.firstWhere((e) => e.id == locAId);
     final b = map.locations.firstWhere((e) => e.id == locBId);
-    if (route == null || route!["route"] == null || route!["route"].isEmpty) {
-      return Distance().as(
+    final rawPoints = route?["route"] as List<dynamic>?;
+    if (rawPoints == null || rawPoints.isEmpty) {
+      return const Distance().as(
         LengthUnit.Meter,
         LatLng(a.lat, a.lng),
         LatLng(b.lat, b.lng),
       );
     }
     double dist = 0;
-    List<List<double>> realRoute = [
+    final List<List<double>> realRoute = [
       [a.lat, a.lng],
-      ...(route!["route"] as List).map<List<double>>(
-        (e) => (e as List).map((v) => v.toDouble()).toList().cast<double>(),
+      ...rawPoints.map<List<double>>(
+        (e) =>
+            (e as List<dynamic>)
+                .map((v) => (v as num).toDouble())
+                .toList(),
       ),
       [b.lat, b.lng],
     ];
     for (int i = 0; i < realRoute.length - 1; i++) {
-      dist += Distance().as(
+      dist += const Distance().as(
         LengthUnit.Meter,
         LatLng(realRoute[i][0], realRoute[i][1]),
         LatLng(realRoute[i + 1][0], realRoute[i + 1][1]),
@@ -133,23 +140,26 @@ extension AlgorPath on MyPath {
     final a = map.locations.firstWhere((e) => e.id == locAId);
     final b = map.locations.firstWhere((e) => e.id == locBId);
     if (pathType == PATH_STAIRS) {
-      int floorDifference = (a.floor - b.floor).abs();
+      final int floorDifference = (a.floor - b.floor).abs();
       return 50 + (floorDifference - 1) * 30;
     }
     // Otherwise use the Euclidean distance.
-    final route = getRoute(map);
+    final routePoints = getRoute(map);
     double dist = 0;
-    for (int i = 0; i < route.length - 1; i++) {
-      dist += Distance().as(LengthUnit.Meter, route[i], route[i + 1]);
+    for (int i = 0; i < routePoints.length - 1; i++) {
+      dist += const Distance().as(
+        LengthUnit.Meter,
+        routePoints[i],
+        routePoints[i + 1],
+      );
     }
-    double time = dist / AppStrings.walkSpeed;
-    return time;
+    return dist / AppStrings.walkSpeed;
   }
 }
 
 extension AlgorRoute on MyRoute {
   List<LatLng> getRoute(MyMap map) {
-    List<LatLng> route = [];
+    final List<LatLng> route = [];
     for (final p in paths) {
       if (p.pathType == PATH_STAIRS) continue;
       route.addAll(p.getRoute(map));
@@ -166,11 +176,11 @@ extension AlgorRoute on MyRoute {
   }
 
   double getMeter(MyMap map) {
-    double time = 0;
+    double meter = 0;
     for (final path in paths) {
-      time += path.getMeter(map);
+      meter += path.getMeter(map);
     }
-    return time;
+    return meter;
   }
 
   int getStairsCount() {

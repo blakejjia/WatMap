@@ -1,0 +1,5721 @@
+[
+  {
+    "id": "007c36fb-22ec-4169-b143-92ea817eecd5",
+    "loc_a_id": "d7a42434-8523-4e0c-985d-2e9f2b07814d",
+    "loc_b_id": "1d3c0511-b635-4fbf-bef1-07d4018984a7",
+    "path_type": "STAIRS",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "route": null
+  },
+  {
+    "id": "01920367-3343-491d-a357-41069746f2e1",
+    "loc_a_id": "e006a795-cd11-45d5-a0ed-ea7707a20260",
+    "loc_b_id": "6c748e1c-982d-4c9a-810c-3cbd22539a0b",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47241,
+          -80.542405
+        ],
+        [
+          43.472264,
+          -80.542834
+        ]
+      ]
+    }
+  },
+  {
+    "id": "01f51cf6-555f-4b06-86b0-e51ac7b3fead",
+    "loc_a_id": "bbe79807-cc40-4cb9-b074-25a86b868258",
+    "loc_b_id": "999d9734-8ecb-418b-aa0e-a38ba3c28b9e",
+    "path_type": "TUNNEL",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468418,
+          -80.542185
+        ],
+        [
+          43.468605,
+          -80.541667
+        ],
+        [
+          43.468741,
+          -80.541732
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0387f8c3-d910-4569-b1d7-30644928b790",
+    "loc_a_id": "6ddd9bb1-62c8-4a72-8bf4-6f3b683d3c9d",
+    "loc_b_id": "a7288d61-c113-40d6-97f9-7d7e0093c264",
+    "path_type": "STAIRS",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "route": null
+  },
+  {
+    "id": "044f2bff-b436-4214-a0d9-3b73a56ddd7c",
+    "loc_a_id": "efbd6454-af5e-4e95-ad7a-4eb4e39cfa07",
+    "loc_b_id": "cd61d12b-a659-4eda-bb32-2fdad9d35303",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471093,
+          -80.539685
+        ],
+        [
+          43.471149,
+          -80.539473
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0479996b-0bd9-442c-8a37-f72b5c8e8edf",
+    "loc_a_id": "6238ae2d-8777-417e-8d8e-05442008c4d5",
+    "loc_b_id": "1789633e-1076-4962-9a58-d1955904584a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471612,
+          -80.547169
+        ],
+        [
+          43.471562,
+          -80.546933
+        ],
+        [
+          43.471645,
+          -80.546498
+        ],
+        [
+          43.471677,
+          -80.546487
+        ],
+        [
+          43.471649,
+          -80.546313
+        ],
+        [
+          43.471791,
+          -80.546262
+        ],
+        [
+          43.4717,
+          -80.545895
+        ],
+        [
+          43.471912,
+          -80.545589
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0524e6be-10bf-4eef-bde6-ff13dd0f7846",
+    "loc_a_id": "22422fc7-2825-47c7-8741-41ee500b339d",
+    "loc_b_id": "9a044617-29b5-47ce-9f9f-432a9f90df31",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471754,
+          -80.542995
+        ],
+        [
+          43.47183,
+          -80.54277
+        ],
+        [
+          43.471953,
+          -80.54196
+        ]
+      ]
+    }
+  },
+  {
+    "id": "05c0376a-3404-44d3-99cb-1dbe8e34304f",
+    "loc_a_id": "5ec46998-b0db-44e5-b2b1-048e577b30ff",
+    "loc_b_id": "b4ecf539-e13f-427d-80e4-20a55b322920",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473672,
+          -80.541461
+        ],
+        [
+          43.47352,
+          -80.541842
+        ],
+        [
+          43.473537,
+          -80.541941
+        ]
+      ]
+    }
+  },
+  {
+    "id": "05e60985-a24b-4ddc-849c-8f7c90c35265",
+    "loc_a_id": "220a94f0-28cc-45d9-ad98-3498b5148349",
+    "loc_b_id": "1becaf36-61a9-46be-bbb9-ba8fb9cae310",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.474902,
+          -80.539827
+        ],
+        [
+          43.475318,
+          -80.540096
+        ],
+        [
+          43.4754,
+          -80.540015
+        ],
+        [
+          43.47612,
+          -80.540326
+        ]
+      ]
+    }
+  },
+  {
+    "id": "065b82c0-7f93-443c-8330-c9a4674fff7d",
+    "loc_a_id": "2d22efec-b672-4835-a421-286bb1ca8c52",
+    "loc_b_id": "a82fd0f9-5222-4f45-a537-407ecb0d5fbb",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47067,
+          -80.553619
+        ],
+        [
+          43.470682,
+          -80.553324
+        ],
+        [
+          43.470752,
+          -80.553313
+        ],
+        [
+          43.471048,
+          -80.553394
+        ],
+        [
+          43.471083,
+          -80.553067
+        ]
+      ]
+    }
+  },
+  {
+    "id": "06e03571-fab4-4688-a930-095ddad3f2ae",
+    "loc_a_id": "282d74ba-8808-46c6-8583-7edea0262316",
+    "loc_b_id": "196f41db-ab94-47fb-9409-ea5bceedd9ce",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468702,
+          -80.54171
+        ],
+        [
+          43.468578,
+          -80.541641
+        ]
+      ]
+    }
+  },
+  {
+    "id": "08896143-db9a-444f-8cfc-62545fc4532e",
+    "loc_a_id": "a2dfd972-6b10-4b14-93c4-c75c50ffdb59",
+    "loc_b_id": "cc768ee0-2160-428a-80b5-5d31ccbdf9d8",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470956,
+          -80.543046
+        ],
+        [
+          43.47112,
+          -80.542579
+        ]
+      ]
+    }
+  },
+  {
+    "id": "08aeee62-883a-4891-a2ad-775f874e3d73",
+    "loc_a_id": "aa4da121-c6ff-4b00-999d-ce2e5dda4ffb",
+    "loc_b_id": "1d3c0511-b635-4fbf-bef1-07d4018984a7",
+    "path_type": "STAIRS",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "route": null
+  },
+  {
+    "id": "08b6af45-b5a5-4991-83fb-320031507937",
+    "loc_a_id": "81fde686-83e7-4f36-bfe6-7b94bfb3518d",
+    "loc_b_id": "196f41db-ab94-47fb-9409-ea5bceedd9ce",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.467515,
+          -80.542113
+        ],
+        [
+          43.467491,
+          -80.541573
+        ],
+        [
+          43.467598,
+          -80.541404
+        ]
+      ]
+    }
+  },
+  {
+    "id": "08e31aa0-574a-4ab5-844d-14c7c44e256b",
+    "loc_a_id": "413e106e-1fa6-4c2a-8a2f-942889721e2d",
+    "loc_b_id": "a7288d61-c113-40d6-97f9-7d7e0093c264",
+    "path_type": "STAIRS",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "route": null
+  },
+  {
+    "id": "095961cd-dc0d-4fbd-acc4-5990176e4094",
+    "loc_a_id": "6c748e1c-982d-4c9a-810c-3cbd22539a0b",
+    "loc_b_id": "a7288d61-c113-40d6-97f9-7d7e0093c264",
+    "path_type": "STAIRS",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "route": null
+  },
+  {
+    "id": "09db1f2c-c512-4016-8671-bbdf726cc2b4",
+    "loc_a_id": "28c97fc5-6b02-4cce-b8b0-a37bdda8792c",
+    "loc_b_id": "a78e355e-514c-42bf-a0e8-37ae9b0219d4",
+    "path_type": "STAIRS",
+    "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8",
+    "route": null
+  },
+  {
+    "id": "0a1edec8-1faa-4a91-8d2b-9d94a5c76b38",
+    "loc_a_id": "6ddd9bb1-62c8-4a72-8bf4-6f3b683d3c9d",
+    "loc_b_id": "413e106e-1fa6-4c2a-8a2f-942889721e2d",
+    "path_type": "STAIRS",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "route": null
+  },
+  {
+    "id": "0abd6a47-3527-44b8-aa4c-fd10015991ac",
+    "loc_a_id": "9a044617-29b5-47ce-9f9f-432a9f90df31",
+    "loc_b_id": "2f7b569e-9163-4cd1-9e05-b2a8de56fada",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471854,
+          -80.541785
+        ],
+        [
+          43.47052,
+          -80.540981
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0ad70148-cd64-46fd-b8c3-33de782535ed",
+    "loc_a_id": "e74a8fb0-d3dd-4971-9b3b-9a12e35cb0f2",
+    "loc_b_id": "a2dfd972-6b10-4b14-93c4-c75c50ffdb59",
+    "path_type": "STAIRS",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "route": null
+  },
+  {
+    "id": "0bf0f2df-4d0b-4146-bd0e-d8e190065063",
+    "loc_a_id": "85b1123e-27f5-4ab4-9654-a75b9a81a81a",
+    "loc_b_id": "24d7cb2a-99d7-460c-a53e-fa0866085a7f",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.478826,
+          -80.549322
+        ],
+        [
+          43.475968,
+          -80.547466
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0d5fe28d-07e8-4475-8607-e803d538ab0e",
+    "loc_a_id": "dd61831e-7268-4efb-aeab-09260975b901",
+    "loc_b_id": "81fde686-83e7-4f36-bfe6-7b94bfb3518d",
+    "path_type": "STAIRS",
+    "building_id": "c7554f91-533b-43d7-9dfc-63a3ecf33ef7",
+    "route": null
+  },
+  {
+    "id": "0e1bbd07-418e-4cca-849e-670900b2bda2",
+    "loc_a_id": "b7e10b26-27ef-4ad8-bea7-f2b6f043e88b",
+    "loc_b_id": "220a94f0-28cc-45d9-ad98-3498b5148349",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.474738,
+          -80.541238
+        ],
+        [
+          43.474972,
+          -80.540042
+        ],
+        [
+          43.475056,
+          -80.539916
+        ],
+        [
+          43.474915,
+          -80.539833
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0e7447a1-0d61-4648-ad9f-9f68522ea628",
+    "loc_a_id": "81098465-88cc-4d27-828e-86ae363400f0",
+    "loc_b_id": "e74a8fb0-d3dd-4971-9b3b-9a12e35cb0f2",
+    "path_type": "STAIRS",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "route": null
+  },
+  {
+    "id": "0ec30637-f97b-4df4-ab3f-5a4066340aa1",
+    "loc_a_id": "e78415c3-9b1f-4a5f-a2e0-d597f36a7bf3",
+    "loc_b_id": "32b8381a-eeab-48e4-916c-1adc5897c350",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472833,
+          -80.539862
+        ],
+        [
+          43.472856,
+          -80.539792
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0eebd2e6-d8aa-416f-ae4e-36b9410884b7",
+    "loc_a_id": "91da8255-6cff-4b4d-bce8-bf67cc9aa536",
+    "loc_b_id": "98e8fc11-75d8-44d2-976c-ed530f4a1e0c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469722,
+          -80.540836
+        ],
+        [
+          43.469777,
+          -80.540742
+        ]
+      ]
+    }
+  },
+  {
+    "id": "1090fe6a-79f6-49b9-b0b7-fbb17b2f5251",
+    "loc_a_id": "4542e4d2-b7f8-40e0-b798-2df12900d4a3",
+    "loc_b_id": "2f7b569e-9163-4cd1-9e05-b2a8de56fada",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470493,
+          -80.5416
+        ],
+        [
+          43.470259,
+          -80.54141
+        ]
+      ]
+    }
+  },
+  {
+    "id": "11ab8d7b-8ade-48fd-ad54-7f72eb70c2fc",
+    "loc_a_id": "a8699434-0768-4e1d-b382-a7274a2d77b5",
+    "loc_b_id": "196f41db-ab94-47fb-9409-ea5bceedd9ce",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468354460286925,
+          -80.54213082416832
+        ],
+        [
+          43.46801769320249,
+          -80.54185857997784
+        ]
+      ]
+    }
+  },
+  {
+    "id": "121a4457-7200-4688-84c4-1c4b372bb93a",
+    "loc_a_id": "064f0103-8ad6-4cc4-aa89-2e69d0f81901",
+    "loc_b_id": "c48a4180-9b85-4dd6-897f-1d9e566186e0",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472319,
+          -80.547579
+        ],
+        [
+          43.472471,
+          -80.547646
+        ],
+        [
+          43.472685,
+          -80.547311
+        ],
+        [
+          43.472957,
+          -80.546493
+        ],
+        [
+          43.472967,
+          -80.546219
+        ],
+        [
+          43.472862,
+          -80.545688
+        ]
+      ]
+    }
+  },
+  {
+    "id": "1461906e-0d01-406a-b6c2-73bbc8417b9b",
+    "loc_a_id": "a7288d61-c113-40d6-97f9-7d7e0093c264",
+    "loc_b_id": "6ddd9bb1-62c8-4a72-8bf4-6f3b683d3c9d",
+    "path_type": "STAIRS",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "route": null
+  },
+  {
+    "id": "182895b0-fc1f-436f-9416-27ec02d7cee6",
+    "loc_a_id": "aa4da121-c6ff-4b00-999d-ce2e5dda4ffb",
+    "loc_b_id": "e74a8fb0-d3dd-4971-9b3b-9a12e35cb0f2",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470941,
+          -80.543325
+        ],
+        [
+          43.470997,
+          -80.543151
+        ]
+      ]
+    }
+  },
+  {
+    "id": "1a41ca15-859f-424d-b586-86fdd24157d1",
+    "loc_a_id": "4af268dc-7403-44e0-b041-980166ddb703",
+    "loc_b_id": "1328c8fc-75d3-4e1a-bcb7-0b82ec65e619",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.465757,
+          -80.542333
+        ],
+        [
+          43.466127,
+          -80.542257
+        ],
+        [
+          43.466314,
+          -80.541801
+        ],
+        [
+          43.466454,
+          -80.541565
+        ],
+        [
+          43.466559,
+          -80.541265
+        ],
+        [
+          43.467174,
+          -80.540922
+        ]
+      ]
+    }
+  },
+  {
+    "id": "1c3de71d-3868-4538-b578-38945dcf97da",
+    "loc_a_id": "4c9023f7-b6f4-498c-b92b-b09f47a8961d",
+    "loc_b_id": "d7a42434-8523-4e0c-985d-2e9f2b07814d",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470754,
+          -80.543357
+        ]
+      ]
+    }
+  },
+  {
+    "id": "1cd820a1-46d4-4d87-a7c5-386cc2500147",
+    "loc_a_id": "81fde686-83e7-4f36-bfe6-7b94bfb3518d",
+    "loc_b_id": "375a7487-080f-4566-b9cd-fc15009e3ea9",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.467791,
+          -80.542711
+        ]
+      ]
+    }
+  },
+  {
+    "id": "1ceeca46-4673-48e2-8fc6-60017bcb348b",
+    "loc_a_id": "bbe79807-cc40-4cb9-b074-25a86b868258",
+    "loc_b_id": "a8699434-0768-4e1d-b382-a7274a2d77b5",
+    "path_type": "STAIRS",
+    "building_id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b",
+    "route": null
+  },
+  {
+    "id": "1dfa8cfd-98b3-4c5a-8bf0-a7018c2415f4",
+    "loc_a_id": "11e98fee-bd22-4703-8efd-823f4da4e21c",
+    "loc_b_id": "5ec46998-b0db-44e5-b2b1-048e577b30ff",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.474057,
+          -80.539801
+        ],
+        [
+          43.4741,
+          -80.540114
+        ]
+      ]
+    }
+  },
+  {
+    "id": "1e0ee495-4196-4827-a169-ae006bbe1029",
+    "loc_a_id": "9968f8ac-794c-4ac9-a5ba-807793522a8e",
+    "loc_b_id": "d7a42434-8523-4e0c-985d-2e9f2b07814d",
+    "path_type": "STAIRS",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "route": null
+  },
+  {
+    "id": "201ca670-d79e-44ce-a70c-d7a9d86e5a59",
+    "loc_a_id": "e4010128-ffb8-4d43-b4c6-cdd65e54b289",
+    "loc_b_id": "1483b997-642b-461c-84a6-fde1137a69a3",
+    "path_type": "STAIRS",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "route": null
+  },
+  {
+    "id": "201cc58b-896a-4436-9ab4-bf93431ed5de",
+    "loc_a_id": "0b3d7370-d838-4027-add0-cd429d75e70a",
+    "loc_b_id": "daf5f567-084d-4571-a7a3-0fc341f4939a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469652,
+          -80.543124
+        ],
+        [
+          43.469792,
+          -80.542858
+        ],
+        [
+          43.46988,
+          -80.542907
+        ],
+        [
+          43.470121,
+          -80.5427
+        ],
+        [
+          43.470209,
+          -80.542448
+        ]
+      ]
+    }
+  },
+  {
+    "id": "213c0bc9-7577-4366-a368-0293fca001be",
+    "loc_a_id": "81098465-88cc-4d27-828e-86ae363400f0",
+    "loc_b_id": "a2dfd972-6b10-4b14-93c4-c75c50ffdb59",
+    "path_type": "STAIRS",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "route": null
+  },
+  {
+    "id": "21fad0a5-bdee-45b9-9e57-6b6b873a3cc7",
+    "loc_a_id": "a7288d61-c113-40d6-97f9-7d7e0093c264",
+    "loc_b_id": "b4f233f6-aeab-429b-a905-7993489f8646",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472295,
+          -80.542893
+        ],
+        [
+          43.472329,
+          -80.542923
+        ],
+        [
+          43.472424,
+          -80.542654
+        ]
+      ]
+    }
+  },
+  {
+    "id": "220bb0ac-5a5e-4e38-ae57-ea05caec4e3e",
+    "loc_a_id": "81098465-88cc-4d27-828e-86ae363400f0",
+    "loc_b_id": "c214fead-bfd7-4eee-b20f-f7db8a599e2f",
+    "path_type": "STAIRS",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "route": null
+  },
+  {
+    "id": "24cab863-e29e-461a-8088-2f72d869864b",
+    "loc_a_id": "2f7b569e-9163-4cd1-9e05-b2a8de56fada",
+    "loc_b_id": "98e8fc11-75d8-44d2-976c-ed530f4a1e0c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470351,
+          -80.541104
+        ],
+        [
+          43.470119,
+          -80.54112
+        ],
+        [
+          43.469946,
+          -80.540761
+        ]
+      ]
+    }
+  },
+  {
+    "id": "252d3b2d-e946-4d7b-bb04-03317bde08ec",
+    "loc_a_id": "55522952-af2c-4b87-bf40-46a5e7f69c5b",
+    "loc_b_id": "839d9e4e-5260-4dde-aeaa-57b465b0d523",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "255dedb7-f86b-49cb-8620-127731a9815b",
+    "loc_a_id": "a82fd0f9-5222-4f45-a537-407ecb0d5fbb",
+    "loc_b_id": "6238ae2d-8777-417e-8d8e-05442008c4d5",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471198,
+          -80.551465
+        ],
+        [
+          43.470976,
+          -80.551221
+        ],
+        [
+          43.470931,
+          -80.551138
+        ],
+        [
+          43.470723,
+          -80.550773
+        ],
+        [
+          43.471096,
+          -80.549709
+        ],
+        [
+          43.471172,
+          -80.549336
+        ],
+        [
+          43.471388,
+          -80.548437
+        ],
+        [
+          43.471497,
+          -80.547759
+        ]
+      ]
+    }
+  },
+  {
+    "id": "26983396-bf82-4a12-9c85-08aeedcec5ad",
+    "loc_a_id": "7b71e797-d312-404a-b9ee-4a7dc08afe40",
+    "loc_b_id": "a845e22e-8fad-47dd-abfa-14d0aef224db",
+    "path_type": "STAIRS",
+    "building_id": "8c89408e-37cd-45fd-abd0-36025288ef99",
+    "route": null
+  },
+  {
+    "id": "2785be04-f9d6-4ce9-868f-3ed3a4c6922c",
+    "loc_a_id": "9c6c7709-9ed5-4af1-9945-4aba3d75e55b",
+    "loc_b_id": "52cb8b32-6bf5-4ef3-9b83-ddb6ef36a1bc",
+    "path_type": "STAIRS",
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2",
+    "route": null
+  },
+  {
+    "id": "28063866-579a-4e50-ae24-fa59304c4514",
+    "loc_a_id": "d1536d32-aaf1-4570-81ba-b5c5aa5459d1",
+    "loc_b_id": "de6d071d-a3c4-477f-91de-658b87be0a2e",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47273,
+          -80.540144
+        ],
+        [
+          43.472453,
+          -80.540839
+        ]
+      ]
+    }
+  },
+  {
+    "id": "299c2eae-6704-4d76-9915-ebde370e82ab",
+    "loc_a_id": "6c748e1c-982d-4c9a-810c-3cbd22539a0b",
+    "loc_b_id": "413e106e-1fa6-4c2a-8a2f-942889721e2d",
+    "path_type": "STAIRS",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "route": null
+  },
+  {
+    "id": "2a107310-b958-4059-a16e-cfd789a93cf9",
+    "loc_a_id": "0e8eb605-50a1-4a3c-9989-94e391b854f0",
+    "loc_b_id": "c48a4180-9b85-4dd6-897f-1d9e566186e0",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472704,
+          -80.54546
+        ],
+        [
+          43.472883,
+          -80.54557
+        ]
+      ]
+    }
+  },
+  {
+    "id": "2a21b30c-7235-446b-908d-230b008e8a6d",
+    "loc_a_id": "a845e22e-8fad-47dd-abfa-14d0aef224db",
+    "loc_b_id": "65c97e8e-1572-4ef7-8a80-b4d3bd85a595",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469041,
+          -80.542603
+        ],
+        [
+          43.469113,
+          -80.542408
+        ]
+      ]
+    }
+  },
+  {
+    "id": "2a36b0a0-0aaf-4803-896c-e4acd2c93726",
+    "loc_a_id": "3c3b1f41-6e18-495a-8f48-66bc6afc1f71",
+    "loc_b_id": "e4010128-ffb8-4d43-b4c6-cdd65e54b289",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471161,
+          -80.540493
+        ],
+        [
+          43.471355,
+          -80.540632
+        ]
+      ]
+    }
+  },
+  {
+    "id": "2a66924a-dc1c-4b17-9fcc-65d6dfddd5eb",
+    "loc_a_id": "19fb22b8-a675-413e-8589-6d379d4c9d73",
+    "loc_b_id": "839d9e4e-5260-4dde-aeaa-57b465b0d523",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "2c140b05-4d9c-4e1d-8b2c-b389109290b9",
+    "loc_a_id": "1483b997-642b-461c-84a6-fde1137a69a3",
+    "loc_b_id": "cf832dfd-2e24-4c93-a9a3-a69bebef3ef7",
+    "path_type": "STAIRS",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "route": null
+  },
+  {
+    "id": "2c8fa2a1-7df3-431f-8b2e-59d8d618e5c5",
+    "loc_a_id": "cc768ee0-2160-428a-80b5-5d31ccbdf9d8",
+    "loc_b_id": "8565292e-6809-4fe9-a6ec-514a18d198a4",
+    "path_type": "STAIRS",
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c",
+    "route": null
+  },
+  {
+    "id": "2ce0e52f-f2ea-4001-9620-420384a9b5fe",
+    "loc_a_id": "efbd6454-af5e-4e95-ad7a-4eb4e39cfa07",
+    "loc_b_id": "6e393079-76ec-4624-a2d6-64569bc6f576",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47074,
+          -80.5401
+        ],
+        [
+          43.470275,
+          -80.539825
+        ],
+        [
+          43.470129,
+          -80.539723
+        ]
+      ]
+    }
+  },
+  {
+    "id": "2cfb5fd3-8608-4f08-9d61-9b3993f57718",
+    "loc_a_id": "e26edf07-f497-4c77-a8ef-42f89e37a50b",
+    "loc_b_id": "e006a795-cd11-45d5-a0ed-ea7707a20260",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471912,
+          -80.541029
+        ],
+        [
+          43.471819,
+          -80.54134
+        ],
+        [
+          43.472005,
+          -80.541493
+        ],
+        [
+          43.472239,
+          -80.541649
+        ]
+      ]
+    }
+  },
+  {
+    "id": "2d372caf-7cee-4239-9dc1-2eb8e26a24b4",
+    "loc_a_id": "2246d081-e01d-47a3-8e4c-abdd6d28ff9d",
+    "loc_b_id": "473e922b-594d-4d2d-a571-58afee069e5a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470499,
+          -80.538465
+        ],
+        [
+          43.469899,
+          -80.538915
+        ],
+        [
+          43.469156,
+          -80.539725
+        ]
+      ]
+    }
+  },
+  {
+    "id": "2fb510a5-b235-4c07-ac89-9c402f8cab8b",
+    "loc_a_id": "cf832dfd-2e24-4c93-a9a3-a69bebef3ef7",
+    "loc_b_id": "1483b997-642b-461c-84a6-fde1137a69a3",
+    "path_type": "STAIRS",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "route": null
+  },
+  {
+    "id": "30b8f7cf-f606-41de-a6b3-dc5bb3df0f0b",
+    "loc_a_id": "81fde686-83e7-4f36-bfe6-7b94bfb3518d",
+    "loc_b_id": "494d39f9-7a93-4563-bf98-0f7adc7d2819",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.467326,
+          -80.54262
+        ],
+        [
+          43.467505,
+          -80.542743
+        ],
+        [
+          43.467308,
+          -80.543282
+        ]
+      ]
+    }
+  },
+  {
+    "id": "31852b78-5d23-4302-9b53-3401f1007831",
+    "loc_a_id": "19fb22b8-a675-413e-8589-6d379d4c9d73",
+    "loc_b_id": "af11f367-da6f-4862-85a9-b345776270f6",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "31cbe33b-af45-4fb4-83d5-d7a1c18be81f",
+    "loc_a_id": "1d3c0511-b635-4fbf-bef1-07d4018984a7",
+    "loc_b_id": "d7a42434-8523-4e0c-985d-2e9f2b07814d",
+    "path_type": "STAIRS",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "route": null
+  },
+  {
+    "id": "32a4e59d-8c34-4c47-8f1d-d60a6e460ccd",
+    "loc_a_id": "e4010128-ffb8-4d43-b4c6-cdd65e54b289",
+    "loc_b_id": "e26edf07-f497-4c77-a8ef-42f89e37a50b",
+    "path_type": "STAIRS",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "route": null
+  },
+  {
+    "id": "34507c82-86b4-42d3-9d57-5ac53eea27e2",
+    "loc_a_id": "ea23cf59-c8bc-44cc-b93f-5b2dd44962ab",
+    "loc_b_id": "85b1123e-27f5-4ab4-9654-a75b9a81a81a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.479507,
+          -80.549816
+        ]
+      ]
+    }
+  },
+  {
+    "id": "352acb48-dec8-42a3-9fcc-fd3f84ba9279",
+    "loc_a_id": "2246d081-e01d-47a3-8e4c-abdd6d28ff9d",
+    "loc_b_id": "d3c764df-827a-4817-98bf-87c8bfaa6739",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470331,
+          -80.539586
+        ]
+      ]
+    }
+  },
+  {
+    "id": "361bacf3-a44d-4359-ade1-b1a3ae953bae",
+    "loc_a_id": "5ec46998-b0db-44e5-b2b1-048e577b30ff",
+    "loc_b_id": "a8be9724-08aa-44ea-b303-7952bd6d3e6d",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473604,
+          -80.539691
+        ],
+        [
+          43.473421,
+          -80.540133
+        ],
+        [
+          43.47316,
+          -80.539951
+        ]
+      ]
+    }
+  },
+  {
+    "id": "36e4713d-b749-425b-8342-20e709e78f48",
+    "loc_a_id": "7b69c9b1-61e6-48e7-b02f-30b103da5797",
+    "loc_b_id": "8de34525-f478-4186-8245-074e67e8986c",
+    "path_type": "STAIRS",
+    "building_id": "14a4ac66-4c5b-4499-ac7a-7c30e04fafca",
+    "route": null
+  },
+  {
+    "id": "3862ed73-0891-491d-8ab3-772aac729e81",
+    "loc_a_id": "e4010128-ffb8-4d43-b4c6-cdd65e54b289",
+    "loc_b_id": "cf832dfd-2e24-4c93-a9a3-a69bebef3ef7",
+    "path_type": "STAIRS",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "route": null
+  },
+  {
+    "id": "3a4db300-47eb-4adf-bb29-5ba45b3718f5",
+    "loc_a_id": "d67c033b-22b3-486a-b1b9-6844e8e4dca3",
+    "loc_b_id": "304e6ab4-5687-49d1-9585-622faf5c4bf6",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.478199,
+          -80.555314
+        ],
+        [
+          43.47815,
+          -80.554947
+        ]
+      ]
+    }
+  },
+  {
+    "id": "3a6ddc49-04dd-4cbd-af71-02e471024500",
+    "loc_a_id": "aa4da121-c6ff-4b00-999d-ce2e5dda4ffb",
+    "loc_b_id": "fb7cb1f0-e8b0-47c4-b1ce-b1735ef03911",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471003,
+          -80.543443
+        ],
+        [
+          43.471089,
+          -80.543454
+        ]
+      ]
+    }
+  },
+  {
+    "id": "3b5c054d-197c-4e74-8b64-909eac126a0c",
+    "loc_a_id": "7b69c9b1-61e6-48e7-b02f-30b103da5797",
+    "loc_b_id": "97525e19-e602-4cf7-8752-fc43b89712e9",
+    "path_type": "TUNNEL",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468811,
+          -80.541091
+        ],
+        [
+          43.469047,
+          -80.540321
+        ]
+      ]
+    }
+  },
+  {
+    "id": "3da258d8-dce1-4c20-a3e3-8ce481eb2422",
+    "loc_a_id": "064f0103-8ad6-4cc4-aa89-2e69d0f81901",
+    "loc_b_id": "d5d5ef69-3cb9-40ef-bb8e-044ef886d04d",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472305,
+          -80.547574
+        ],
+        [
+          43.472383,
+          -80.54789
+        ]
+      ]
+    }
+  },
+  {
+    "id": "3dc29065-1578-4f65-ac2b-94b507f91821",
+    "loc_a_id": "81550d6f-239c-4b24-b6b2-b8ca39bfc37c",
+    "loc_b_id": "185d3447-a59d-4a44-9fbd-d18fceadb892",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470499,
+          -80.544041
+        ],
+        [
+          43.470419,
+          -80.544288
+        ]
+      ]
+    }
+  },
+  {
+    "id": "3dfc6a49-d5f6-43b0-858f-ee4d25747b84",
+    "loc_a_id": "84709db4-88cf-4bb1-b738-79e3f27d00ea",
+    "loc_b_id": "185d3447-a59d-4a44-9fbd-d18fceadb892",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47022,
+          -80.544725
+        ],
+        [
+          43.470271,
+          -80.544422
+        ]
+      ]
+    }
+  },
+  {
+    "id": "3fd5284e-e55b-458a-80a1-f84f95cbc321",
+    "loc_a_id": "0d3ecb5c-190b-45db-8362-aaf31de953cd",
+    "loc_b_id": "ab967c0b-1b96-4418-a0ef-fc9e634a07cf",
+    "path_type": "STAIRS",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "route": null
+  },
+  {
+    "id": "3fff6339-12f8-4a2d-a010-ef8379544ae8",
+    "loc_a_id": "a7288d61-c113-40d6-97f9-7d7e0093c264",
+    "loc_b_id": "9a044617-29b5-47ce-9f9f-432a9f90df31",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472087,
+          -80.542536
+        ],
+        [
+          43.471974,
+          -80.542024
+        ]
+      ]
+    }
+  },
+  {
+    "id": "40a5146a-2435-40c0-b0cd-83e44a1d8ded",
+    "loc_a_id": "2b95c8b3-0b56-41fc-9826-6fc74eabfb2c",
+    "loc_b_id": "5c537717-c7fe-4e2a-86f3-e4b7fffc8e6c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468319,
+          -80.543636
+        ],
+        [
+          43.468449,
+          -80.54325
+        ],
+        [
+          43.468443,
+          -80.543016
+        ],
+        [
+          43.468634,
+          -80.542405
+        ]
+      ]
+    }
+  },
+  {
+    "id": "427ce6d1-dbb9-4367-bb85-0f19da82f519",
+    "loc_a_id": "a78e355e-514c-42bf-a0e8-37ae9b0219d4",
+    "loc_b_id": "28c97fc5-6b02-4cce-b8b0-a37bdda8792c",
+    "path_type": "STAIRS",
+    "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8",
+    "route": null
+  },
+  {
+    "id": "42dc08b2-e75a-40ad-8788-0d236bcd4718",
+    "loc_a_id": "a78e355e-514c-42bf-a0e8-37ae9b0219d4",
+    "loc_b_id": "0b3d7370-d838-4027-add0-cd429d75e70a",
+    "path_type": "STAIRS",
+    "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8",
+    "route": null
+  },
+  {
+    "id": "435ca370-cfab-497d-8203-b224ad47db4d",
+    "loc_a_id": "a7288d61-c113-40d6-97f9-7d7e0093c264",
+    "loc_b_id": "413e106e-1fa6-4c2a-8a2f-942889721e2d",
+    "path_type": "STAIRS",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "route": null
+  },
+  {
+    "id": "443ba37f-389e-43e5-969c-3d5369eefb1f",
+    "loc_a_id": "8de34525-f478-4186-8245-074e67e8986c",
+    "loc_b_id": "7b69c9b1-61e6-48e7-b02f-30b103da5797",
+    "path_type": "STAIRS",
+    "building_id": "14a4ac66-4c5b-4499-ac7a-7c30e04fafca",
+    "route": null
+  },
+  {
+    "id": "44dffe90-2aa2-472a-86b7-b19d82745428",
+    "loc_a_id": "4815a259-81c2-4788-84a4-8f3f3241467e",
+    "loc_b_id": "d1df66f8-612e-4852-904b-040eb98c8f57",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472759,
+          -80.538768
+        ],
+        [
+          43.472624,
+          -80.538661
+        ],
+        [
+          43.472687,
+          -80.53851
+        ]
+      ]
+    }
+  },
+  {
+    "id": "45300fed-dba8-44b1-84cb-02cb11ff1af1",
+    "loc_a_id": "1ce07374-1f5b-4a1f-8d2f-f44ced3e6ab0",
+    "loc_b_id": "2b95c8b3-0b56-41fc-9826-6fc74eabfb2c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468309,
+          -80.544543
+        ],
+        [
+          43.46827,
+          -80.543987
+        ],
+        [
+          43.468249,
+          -80.543856
+        ]
+      ]
+    }
+  },
+  {
+    "id": "462cd444-222d-44e8-ac7c-e0d8cb6a4ce1",
+    "loc_a_id": "aa4da121-c6ff-4b00-999d-ce2e5dda4ffb",
+    "loc_b_id": "d7a42434-8523-4e0c-985d-2e9f2b07814d",
+    "path_type": "STAIRS",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "route": null
+  },
+  {
+    "id": "47f623a0-4bea-42ff-a4ba-e37f0705709b",
+    "loc_a_id": "b41bc82f-c46e-45f7-bdd9-8a9a7637d423",
+    "loc_b_id": "5c537717-c7fe-4e2a-86f3-e4b7fffc8e6c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468219,
+          -80.54322
+        ],
+        [
+          43.468241,
+          -80.543046
+        ],
+        [
+          43.468434,
+          -80.543167
+        ],
+        [
+          43.468646,
+          -80.542383
+        ],
+        [
+          43.468731,
+          -80.542145
+        ]
+      ]
+    }
+  },
+  {
+    "id": "48246dd6-871b-44fe-837d-47dac31f018d",
+    "loc_a_id": "97525e19-e602-4cf7-8752-fc43b89712e9",
+    "loc_b_id": "473e922b-594d-4d2d-a571-58afee069e5a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469142,
+          -80.540197
+        ],
+        [
+          43.468963,
+          -80.540053
+        ]
+      ]
+    }
+  },
+  {
+    "id": "48456864-d9a1-44ec-b847-f30d4c1e9df7",
+    "loc_a_id": "976e095a-e217-4836-98a1-c1ed382bfd24",
+    "loc_b_id": "ae450f4a-91f7-4169-ab4a-282b8bb1c9cc",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473785,
+          -80.546224
+        ],
+        [
+          43.473969,
+          -80.54619
+        ],
+        [
+          43.474505,
+          -80.546514
+        ]
+      ]
+    }
+  },
+  {
+    "id": "488e8841-25b6-496d-a2c1-9fe35d813e16",
+    "loc_a_id": "e4010128-ffb8-4d43-b4c6-cdd65e54b289",
+    "loc_b_id": "de6d071d-a3c4-477f-91de-658b87be0a2e",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471904,
+          -80.540404
+        ],
+        [
+          43.472044,
+          -80.540324
+        ]
+      ]
+    }
+  },
+  {
+    "id": "49777c29-1e02-4f3b-9c21-acd500643662",
+    "loc_a_id": "59b532d1-3217-4897-bfcf-f654a3cf9003",
+    "loc_b_id": "efbd6454-af5e-4e95-ad7a-4eb4e39cfa07",
+    "path_type": "STAIRS",
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b",
+    "route": null
+  },
+  {
+    "id": "49b7ad05-186a-4c42-95a3-11c4a664175e",
+    "loc_a_id": "0d3ecb5c-190b-45db-8362-aaf31de953cd",
+    "loc_b_id": "e006a795-cd11-45d5-a0ed-ea7707a20260",
+    "path_type": "STAIRS",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "route": null
+  },
+  {
+    "id": "49df9b7b-8652-4de1-9fac-f118b7941d61",
+    "loc_a_id": "9c6c7709-9ed5-4af1-9945-4aba3d75e55b",
+    "loc_b_id": "0d211e9a-0c81-437c-9f91-ebe082a7940c",
+    "path_type": "STAIRS",
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2",
+    "route": null
+  },
+  {
+    "id": "4a5ca885-60de-4e27-b539-e2947c566341",
+    "loc_a_id": "513eeece-5431-47c9-b336-269787655630",
+    "loc_b_id": "fb7cb1f0-e8b0-47c4-b1ce-b1735ef03911",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471402,
+          -80.543797
+        ],
+        [
+          43.471569,
+          -80.54391
+        ]
+      ]
+    }
+  },
+  {
+    "id": "4a6d78b2-95e2-4e3b-90cd-df3121760aa6",
+    "loc_a_id": "e74a8fb0-d3dd-4971-9b3b-9a12e35cb0f2",
+    "loc_b_id": "fb7cb1f0-e8b0-47c4-b1ce-b1735ef03911",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471091,
+          -80.543059
+        ],
+        [
+          43.471131,
+          -80.542952
+        ],
+        [
+          43.471322,
+          -80.543089
+        ],
+        [
+          43.471536,
+          -80.543405
+        ]
+      ]
+    }
+  },
+  {
+    "id": "4ab07fa4-aaaf-4afa-b052-cff491ecad14",
+    "loc_a_id": "a8be9724-08aa-44ea-b303-7952bd6d3e6d",
+    "loc_b_id": "32b8381a-eeab-48e4-916c-1adc5897c350",
+    "path_type": "STAIRS",
+    "building_id": "96b5714a-07f7-42c1-8d06-34ce34e29415",
+    "route": null
+  },
+  {
+    "id": "4baae31a-9d5d-4ea1-9050-73e63a5e81a5",
+    "loc_a_id": "81550d6f-239c-4b24-b6b2-b8ca39bfc37c",
+    "loc_b_id": "00f4afe4-f0fb-4418-8fc2-e62d85bb9e93",
+    "path_type": "STAIRS",
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "route": null
+  },
+  {
+    "id": "4c229718-de0a-4726-a40a-2696b7347b53",
+    "loc_a_id": "55522952-af2c-4b87-bf40-46a5e7f69c5b",
+    "loc_b_id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "4d82ccdb-e051-414c-9301-4ebdad549191",
+    "loc_a_id": "52cb8b32-6bf5-4ef3-9b83-ddb6ef36a1bc",
+    "loc_b_id": "9c6c7709-9ed5-4af1-9945-4aba3d75e55b",
+    "path_type": "STAIRS",
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2",
+    "route": null
+  },
+  {
+    "id": "4d96e30c-fd3f-40f9-b54f-ac30b49f68d7",
+    "loc_a_id": "9968f8ac-794c-4ac9-a5ba-807793522a8e",
+    "loc_b_id": "1d3c0511-b635-4fbf-bef1-07d4018984a7",
+    "path_type": "STAIRS",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "route": null
+  },
+  {
+    "id": "4e99ca0b-a7cf-4232-86b1-38632134a7ff",
+    "loc_a_id": "f82b0a96-71d6-4b95-8954-91bedc4cf227",
+    "loc_b_id": "b4f233f6-aeab-429b-a905-7993489f8646",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472656,
+          -80.542437
+        ],
+        [
+          43.472632,
+          -80.542566
+        ],
+        [
+          43.472531,
+          -80.54263
+        ]
+      ]
+    }
+  },
+  {
+    "id": "4ef45963-187e-4f5a-82a2-9698d4ba5cb4",
+    "loc_a_id": "a7288d61-c113-40d6-97f9-7d7e0093c264",
+    "loc_b_id": "fb7cb1f0-e8b0-47c4-b1ce-b1735ef03911",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472095,
+          -80.543325
+        ],
+        [
+          43.47207,
+          -80.543373
+        ],
+        [
+          43.47177,
+          -80.54329
+        ]
+      ]
+    }
+  },
+  {
+    "id": "4fbeabbd-fcbf-4071-9c32-a6d3dfb32772",
+    "loc_a_id": "fc9912e6-e954-4b49-97d3-5c7bddc50628",
+    "loc_b_id": "c52de55f-9e01-4880-b9ce-b2d061894154",
+    "path_type": "STAIRS",
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402",
+    "route": null
+  },
+  {
+    "id": "5083a3b8-1691-4249-b547-80f4d4079221",
+    "loc_a_id": "4815a259-81c2-4788-84a4-8f3f3241467e",
+    "loc_b_id": "2cd6243a-4aca-4c51-b093-523cded70f24",
+    "path_type": "STAIRS",
+    "building_id": "36fea7a6-5c24-44ba-918d-46d438a1d161",
+    "route": null
+  },
+  {
+    "id": "512c8291-430e-40a9-ad45-588428a7cd58",
+    "loc_a_id": "2d22efec-b672-4835-a421-286bb1ca8c52",
+    "loc_b_id": "6238ae2d-8777-417e-8d8e-05442008c4d5",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.4703,
+          -80.554
+        ],
+        [
+          43.470065,
+          -80.553678
+        ],
+        [
+          43.470201,
+          -80.552992
+        ],
+        [
+          43.470365,
+          -80.552128
+        ],
+        [
+          43.470612,
+          -80.55105
+        ],
+        [
+          43.470989,
+          -80.549977
+        ],
+        [
+          43.471274,
+          -80.549027
+        ],
+        [
+          43.471468,
+          -80.547954
+        ],
+        [
+          43.471554,
+          -80.547346
+        ]
+      ]
+    }
+  },
+  {
+    "id": "5292eb12-0094-48a1-bfda-1d1ed7bad765",
+    "loc_a_id": "4c9023f7-b6f4-498c-b92b-b09f47a8961d",
+    "loc_b_id": "81550d6f-239c-4b24-b6b2-b8ca39bfc37c",
+    "path_type": "STAIRS",
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "route": null
+  },
+  {
+    "id": "52ed8f08-b478-41a5-98cd-8233075170c9",
+    "loc_a_id": "839d9e4e-5260-4dde-aeaa-57b465b0d523",
+    "loc_b_id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "5447a7e2-6554-41e8-98a5-dc80aaa67bdb",
+    "loc_a_id": "282d74ba-8808-46c6-8583-7edea0262316",
+    "loc_b_id": "999d9734-8ecb-418b-aa0e-a38ba3c28b9e",
+    "path_type": "STAIRS",
+    "building_id": "76a5c9a3-8661-48b2-a3a8-05647b1bde34",
+    "route": null
+  },
+  {
+    "id": "56292ec5-9098-4a09-b6fb-f7c7e5ec6f0b",
+    "loc_a_id": "fb778fdc-db94-45a4-9208-d27cd1929cde",
+    "loc_b_id": "2b95c8b3-0b56-41fc-9826-6fc74eabfb2c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469524,
+          -80.543894
+        ],
+        [
+          43.468381,
+          -80.543668
+        ]
+      ]
+    }
+  },
+  {
+    "id": "56817741-2c83-4fa4-929c-dee5feab82b1",
+    "loc_a_id": "3c3b1f41-6e18-495a-8f48-66bc6afc1f71",
+    "loc_b_id": "68f091c6-ca56-4ab4-929c-a56ccee5489d",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471093,
+          -80.539685
+        ],
+        [
+          43.471149,
+          -80.539473
+        ]
+      ]
+    }
+  },
+  {
+    "id": "572cf090-5f95-46cf-89cb-fd4734b28c31",
+    "loc_a_id": "513eeece-5431-47c9-b336-269787655630",
+    "loc_b_id": "d0af3b09-783d-46b5-8386-3b6fb30025eb",
+    "path_type": "STAIRS",
+    "building_id": "0832f0bf-37f6-488e-b357-da6a51534583",
+    "route": null
+  },
+  {
+    "id": "58c3b43f-e18e-4fab-ad37-fe4149040933",
+    "loc_a_id": "cd61d12b-a659-4eda-bb32-2fdad9d35303",
+    "loc_b_id": "ef731aee-4d8b-4a76-b6f6-01f790b4d9ed",
+    "path_type": "STAIRS",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "route": null
+  },
+  {
+    "id": "58fc0b40-80a5-4bf8-a5c6-c11d2da8b353",
+    "loc_a_id": "cc768ee0-2160-428a-80b5-5d31ccbdf9d8",
+    "loc_b_id": "22422fc7-2825-47c7-8741-41ee500b339d",
+    "path_type": "STAIRS",
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c",
+    "route": null
+  },
+  {
+    "id": "592a1ce5-5b47-47a5-85ba-59dc2ecbd619",
+    "loc_a_id": "624c4b87-5edb-433b-9a4c-b012823a2acf",
+    "loc_b_id": "413e106e-1fa6-4c2a-8a2f-942889721e2d",
+    "path_type": "TUNNEL",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471984,
+          -80.543545
+        ],
+        [
+          43.472025,
+          -80.54318
+        ]
+      ]
+    }
+  },
+  {
+    "id": "594fcbf6-7707-476e-ae30-b5266330a8ab",
+    "loc_a_id": "ab967c0b-1b96-4418-a0ef-fc9e634a07cf",
+    "loc_b_id": "0d3ecb5c-190b-45db-8362-aaf31de953cd",
+    "path_type": "STAIRS",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "route": null
+  },
+  {
+    "id": "59dd8cc3-ae7f-4118-911c-437cf31a1ccb",
+    "loc_a_id": "af11f367-da6f-4862-85a9-b345776270f6",
+    "loc_b_id": "55522952-af2c-4b87-bf40-46a5e7f69c5b",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "5aca5875-ab5b-4786-89a8-7982193f05b4",
+    "loc_a_id": "d0af3b09-783d-46b5-8386-3b6fb30025eb",
+    "loc_b_id": "1d3c0511-b635-4fbf-bef1-07d4018984a7",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471182,
+          -80.543599
+        ],
+        [
+          43.470995,
+          -80.543472
+        ]
+      ]
+    }
+  },
+  {
+    "id": "5badf72e-e451-4430-b4df-8dff4a3efe14",
+    "loc_a_id": "a82fd0f9-5222-4f45-a537-407ecb0d5fbb",
+    "loc_b_id": "5a9798e7-20f2-4399-beff-f9e65c009d8d",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.4711,
+          -80.5524
+        ],
+        [
+          43.471184,
+          -80.551457
+        ],
+        [
+          43.470982,
+          -80.551173
+        ],
+        [
+          43.470732,
+          -80.550765
+        ],
+        [
+          43.47113,
+          -80.549548
+        ],
+        [
+          43.471165,
+          -80.549333
+        ],
+        [
+          43.471297,
+          -80.54944
+        ],
+        [
+          43.471262,
+          -80.549532
+        ],
+        [
+          43.471363,
+          -80.54958
+        ],
+        [
+          43.471316,
+          -80.549719
+        ],
+        [
+          43.471445,
+          -80.549821
+        ],
+        [
+          43.471453,
+          -80.549993
+        ]
+      ]
+    }
+  },
+  {
+    "id": "5c00a9db-c92c-4d49-a543-06d1754a6863",
+    "loc_a_id": "efbd6454-af5e-4e95-ad7a-4eb4e39cfa07",
+    "loc_b_id": "59b532d1-3217-4897-bfcf-f654a3cf9003",
+    "path_type": "STAIRS",
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b",
+    "route": null
+  },
+  {
+    "id": "5c2ad9ac-0891-4191-8a2b-ca75bc70f340",
+    "loc_a_id": "999d9734-8ecb-418b-aa0e-a38ba3c28b9e",
+    "loc_b_id": "282d74ba-8808-46c6-8583-7edea0262316",
+    "path_type": "STAIRS",
+    "building_id": "76a5c9a3-8661-48b2-a3a8-05647b1bde34",
+    "route": null
+  },
+  {
+    "id": "5c6cc1c8-a53a-44d3-a42b-b7bc27df61e6",
+    "loc_a_id": "ef731aee-4d8b-4a76-b6f6-01f790b4d9ed",
+    "loc_b_id": "d3c764df-827a-4817-98bf-87c8bfaa6739",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470783,
+          -80.539337
+        ],
+        [
+          43.470639,
+          -80.539736
+        ]
+      ]
+    }
+  },
+  {
+    "id": "5c70cd20-09fa-409c-8892-a0f6ca24c4f8",
+    "loc_a_id": "68f091c6-ca56-4ab4-929c-a56ccee5489d",
+    "loc_b_id": "ef731aee-4d8b-4a76-b6f6-01f790b4d9ed",
+    "path_type": "STAIRS",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "route": null
+  },
+  {
+    "id": "5cde6c65-284c-4bc6-bb03-cf4bb2af69e8",
+    "loc_a_id": "4815a259-81c2-4788-84a4-8f3f3241467e",
+    "loc_b_id": "c44854fa-9553-4fff-bffe-11c73e430487",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473142,
+          -80.53899
+        ],
+        [
+          43.473146,
+          -80.539135
+        ],
+        [
+          43.473337,
+          -80.539245
+        ]
+      ]
+    }
+  },
+  {
+    "id": "5d4c633e-417e-431e-848d-82d8465fa1e1",
+    "loc_a_id": "9968f8ac-794c-4ac9-a5ba-807793522a8e",
+    "loc_b_id": "aa4da121-c6ff-4b00-999d-ce2e5dda4ffb",
+    "path_type": "STAIRS",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "route": null
+  },
+  {
+    "id": "5dc5ea8b-24a2-42c1-b8f9-c30b0fffd7cc",
+    "loc_a_id": "185d3447-a59d-4a44-9fbd-d18fceadb892",
+    "loc_b_id": "fb778fdc-db94-45a4-9208-d27cd1929cde",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470213,
+          -80.544229
+        ],
+        [
+          43.469648,
+          -80.543942
+        ]
+      ]
+    }
+  },
+  {
+    "id": "5decc3bd-5a47-4f40-8700-9cbd889d7889",
+    "loc_a_id": "b7e10b26-27ef-4ad8-bea7-f2b6f043e88b",
+    "loc_b_id": "0f0a219c-25fc-4c66-91e8-148e808e7b5b",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.474754,
+          -80.541254
+        ],
+        [
+          43.475283,
+          -80.540723
+        ]
+      ]
+    }
+  },
+  {
+    "id": "5e4fc72f-ba35-4236-bba3-43e4383de918",
+    "loc_a_id": "cc768ee0-2160-428a-80b5-5d31ccbdf9d8",
+    "loc_b_id": "af11f367-da6f-4862-85a9-b345776270f6",
+    "path_type": "BRIEFLY_OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471122,
+          -80.542571
+        ],
+        [
+          43.471326,
+          -80.541938
+        ]
+      ]
+    }
+  },
+  {
+    "id": "5eb24c1a-374d-4d10-9b6d-391c6461c663",
+    "loc_a_id": "81550d6f-239c-4b24-b6b2-b8ca39bfc37c",
+    "loc_b_id": "65c97e8e-1572-4ef7-8a80-b4d3bd85a595",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470417,
+          -80.542974
+        ],
+        [
+          43.470121,
+          -80.542783
+        ],
+        [
+          43.469882,
+          -80.542893
+        ],
+        [
+          43.469265,
+          -80.542515
+        ]
+      ]
+    }
+  },
+  {
+    "id": "5f037b13-4f3c-4586-9dcd-63332d55eee3",
+    "loc_a_id": "ac6cdb04-f9c4-4871-be0d-10778d4c98a2",
+    "loc_b_id": "896f246f-e51c-4e40-82a4-bed273ed328b",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472443,
+          -80.543733
+        ],
+        [
+          43.47256,
+          -80.543808
+        ]
+      ]
+    }
+  },
+  {
+    "id": "5f04f110-a513-47c4-a440-745b79ba7d75",
+    "loc_a_id": "22422fc7-2825-47c7-8741-41ee500b339d",
+    "loc_b_id": "cc768ee0-2160-428a-80b5-5d31ccbdf9d8",
+    "path_type": "STAIRS",
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c",
+    "route": null
+  },
+  {
+    "id": "5f866be5-ab61-4dc2-b3f4-89c2a7cb32b2",
+    "loc_a_id": "0e8eb605-50a1-4a3c-9989-94e391b854f0",
+    "loc_b_id": "75cf3bf2-f7fb-4496-a0ad-254adc23844e",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472077,
+          -80.545146
+        ],
+        [
+          43.472109,
+          -80.545004
+        ]
+      ]
+    }
+  },
+  {
+    "id": "604ee47b-4a80-44e5-9013-415a714cc7a8",
+    "loc_a_id": "a3797e85-07e7-4386-aa45-9197496d05c2",
+    "loc_b_id": "b4ecf539-e13f-427d-80e4-20a55b322920",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.474252,
+          -80.542622
+        ],
+        [
+          43.474273,
+          -80.542555
+        ],
+        [
+          43.473551,
+          -80.542062
+        ]
+      ]
+    }
+  },
+  {
+    "id": "6093fc4a-33ad-44c1-98f6-208d9959517c",
+    "loc_a_id": "413e106e-1fa6-4c2a-8a2f-942889721e2d",
+    "loc_b_id": "6ddd9bb1-62c8-4a72-8bf4-6f3b683d3c9d",
+    "path_type": "STAIRS",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "route": null
+  },
+  {
+    "id": "611b41b0-9cec-4e79-b039-786184be2fc0",
+    "loc_a_id": "e3249e2c-cce0-4fce-b7be-51ebffbd5e8a",
+    "loc_b_id": "196f41db-ab94-47fb-9409-ea5bceedd9ce",
+    "path_type": "STAIRS",
+    "building_id": "54327f84-281d-4d77-ac8c-f67b97b230cc",
+    "route": null
+  },
+  {
+    "id": "61bd8fba-0dce-40a3-9b8e-8f1f10710885",
+    "loc_a_id": "97525e19-e602-4cf7-8752-fc43b89712e9",
+    "loc_b_id": "371011d4-2626-4859-a61d-5307470788f1",
+    "path_type": "STAIRS",
+    "building_id": "e50678a8-4147-4745-8f0e-84f10160d49f",
+    "route": null
+  },
+  {
+    "id": "6222af5f-610e-47b6-8246-7552287475d0",
+    "loc_a_id": "81fde686-83e7-4f36-bfe6-7b94bfb3518d",
+    "loc_b_id": "dd61831e-7268-4efb-aeab-09260975b901",
+    "path_type": "STAIRS",
+    "building_id": "c7554f91-533b-43d7-9dfc-63a3ecf33ef7",
+    "route": null
+  },
+  {
+    "id": "63935946-589d-46f4-8167-8914c20d7334",
+    "loc_a_id": "5a9798e7-20f2-4399-beff-f9e65c009d8d",
+    "loc_b_id": "d5d5ef69-3cb9-40ef-bb8e-044ef886d04d",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471838,
+          -80.549663
+        ],
+        [
+          43.47221,
+          -80.548614
+        ]
+      ]
+    }
+  },
+  {
+    "id": "63effe6b-8662-4d88-88da-c918b8f4abd8",
+    "loc_a_id": "976e095a-e217-4836-98a1-c1ed382bfd24",
+    "loc_b_id": "c48a4180-9b85-4dd6-897f-1d9e566186e0",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473325,
+          -80.5459
+        ],
+        [
+          43.473055,
+          -80.545704
+        ]
+      ]
+    }
+  },
+  {
+    "id": "63f41350-612e-4181-af7f-f3ff137364e4",
+    "loc_a_id": "370717da-e297-4fc5-959b-a378bdd17ed1",
+    "loc_b_id": "84709db4-88cf-4bb1-b738-79e3f27d00ea",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470304,
+          -80.546072
+        ],
+        [
+          43.470357,
+          -80.545696
+        ],
+        [
+          43.470236,
+          -80.545202
+        ],
+        [
+          43.470234,
+          -80.544889
+        ]
+      ]
+    }
+  },
+  {
+    "id": "659f92b9-06cc-4244-89ab-4cc9fd16cba9",
+    "loc_a_id": "a204ce3f-81b6-42a6-a711-a0a2641e6215",
+    "loc_b_id": "185d3447-a59d-4a44-9fbd-d18fceadb892",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47103,
+          -80.544854
+        ],
+        [
+          43.470711,
+          -80.544451
+        ]
+      ]
+    }
+  },
+  {
+    "id": "666f8c36-1cd0-41be-b614-95e3cd4acd7b",
+    "loc_a_id": "1483b997-642b-461c-84a6-fde1137a69a3",
+    "loc_b_id": "e26edf07-f497-4c77-a8ef-42f89e37a50b",
+    "path_type": "STAIRS",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "route": null
+  },
+  {
+    "id": "671f3ebd-fcb3-41b3-b302-c275b77f8df5",
+    "loc_a_id": "d7a42434-8523-4e0c-985d-2e9f2b07814d",
+    "loc_b_id": "aa4da121-c6ff-4b00-999d-ce2e5dda4ffb",
+    "path_type": "STAIRS",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "route": null
+  },
+  {
+    "id": "67418431-a6eb-46b1-8206-9efcd332a3f5",
+    "loc_a_id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
+    "loc_b_id": "61419d6e-88eb-434b-aa87-169ba53589d9",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471334,
+          -80.541936
+        ],
+        [
+          43.470941,
+          -80.541683
+        ]
+      ]
+    }
+  },
+  {
+    "id": "67b72fbb-80d8-47b2-a15c-44c4f01d54a6",
+    "loc_a_id": "68f091c6-ca56-4ab4-929c-a56ccee5489d",
+    "loc_b_id": "f31aafea-44e0-407d-9f5f-74adbf462ef4",
+    "path_type": "STAIRS",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "route": null
+  },
+  {
+    "id": "683049de-46f6-4d3d-863e-da0f03e829b3",
+    "loc_a_id": "5c537717-c7fe-4e2a-86f3-e4b7fffc8e6c",
+    "loc_b_id": "65c97e8e-1572-4ef7-8a80-b4d3bd85a595",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468883,
+          -80.542212
+        ],
+        [
+          43.469095,
+          -80.542164
+        ]
+      ]
+    }
+  },
+  {
+    "id": "68a91f1b-1830-4d40-96b1-93fdcf2c925c",
+    "loc_a_id": "55522952-af2c-4b87-bf40-46a5e7f69c5b",
+    "loc_b_id": "af11f367-da6f-4862-85a9-b345776270f6",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "68c89f89-8e10-495d-bd6d-437b34cffe7d",
+    "loc_a_id": "e26edf07-f497-4c77-a8ef-42f89e37a50b",
+    "loc_b_id": "1483b997-642b-461c-84a6-fde1137a69a3",
+    "path_type": "STAIRS",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "route": null
+  },
+  {
+    "id": "6a49f747-9395-41d2-bd9a-729de3ee3262",
+    "loc_a_id": "6e393079-76ec-4624-a2d6-64569bc6f576",
+    "loc_b_id": "fc9912e6-e954-4b49-97d3-5c7bddc50628",
+    "path_type": "STAIRS",
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402",
+    "route": null
+  },
+  {
+    "id": "6aa1c9d0-477e-4446-b4f6-b7b172c3ff5d",
+    "loc_a_id": "896f246f-e51c-4e40-82a4-bed273ed328b",
+    "loc_b_id": "b4ecf539-e13f-427d-80e4-20a55b322920",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472986,
+          -80.543537
+        ]
+      ]
+    }
+  },
+  {
+    "id": "6c421ba5-3261-4c9f-a866-a06c430c9832",
+    "loc_a_id": "413e106e-1fa6-4c2a-8a2f-942889721e2d",
+    "loc_b_id": "6c748e1c-982d-4c9a-810c-3cbd22539a0b",
+    "path_type": "STAIRS",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "route": null
+  },
+  {
+    "id": "6c800e83-3a02-4f70-85a1-cf9b69578037",
+    "loc_a_id": "0336f165-52d8-4dc9-ab0a-15d39b397fab",
+    "loc_b_id": "513eeece-5431-47c9-b336-269787655630",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471141,
+          -80.545369
+        ],
+        [
+          43.471083,
+          -80.545023
+        ],
+        [
+          43.471332,
+          -80.544924
+        ],
+        [
+          43.471451,
+          -80.54462
+        ],
+        [
+          43.471182,
+          -80.544433
+        ],
+        [
+          43.4712,
+          -80.5441
+        ]
+      ]
+    }
+  },
+  {
+    "id": "6da2580b-d134-49fb-9cd0-f22a6df62f76",
+    "loc_a_id": "59b532d1-3217-4897-bfcf-f654a3cf9003",
+    "loc_b_id": "3c3b1f41-6e18-495a-8f48-66bc6afc1f71",
+    "path_type": "STAIRS",
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b",
+    "route": null
+  },
+  {
+    "id": "6e1e65bd-0ca2-4e3f-a68e-16f93a4d453e",
+    "loc_a_id": "00ae981f-beb2-4fb8-aadc-895a597c2f54",
+    "loc_b_id": "1ce07374-1f5b-4a1f-8d2f-f44ced3e6ab0",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469152,
+          -80.545645
+        ],
+        [
+          43.468706,
+          -80.545205
+        ],
+        [
+          43.468348,
+          -80.54469
+        ]
+      ]
+    }
+  },
+  {
+    "id": "6e5d9670-d076-4ae6-b64d-7f3e9afe9741",
+    "loc_a_id": "fde2f3cc-ba08-4cc0-95f6-a74b7541fc3f",
+    "loc_b_id": "bcaa31a3-7711-4857-9774-e6e4c37df939",
+    "path_type": "STAIRS",
+    "building_id": "490229fd-a514-4b12-ab1e-f33f32080983",
+    "route": null
+  },
+  {
+    "id": "70506a72-138d-42aa-9985-c4cfccb7159c",
+    "loc_a_id": "e26edf07-f497-4c77-a8ef-42f89e37a50b",
+    "loc_b_id": "e4010128-ffb8-4d43-b4c6-cdd65e54b289",
+    "path_type": "STAIRS",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "route": null
+  },
+  {
+    "id": "705ef890-566e-4a1f-b747-767ad34ed020",
+    "loc_a_id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
+    "loc_b_id": "af11f367-da6f-4862-85a9-b345776270f6",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "716959cc-67e9-4ff3-beab-4c052930c365",
+    "loc_a_id": "bcaa31a3-7711-4857-9774-e6e4c37df939",
+    "loc_b_id": "bbe79807-cc40-4cb9-b074-25a86b868258",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468075,
+          -80.542861
+        ]
+      ]
+    }
+  },
+  {
+    "id": "71872c27-d7d8-4185-919b-e467ee5b06e4",
+    "loc_a_id": "55522952-af2c-4b87-bf40-46a5e7f69c5b",
+    "loc_b_id": "19fb22b8-a675-413e-8589-6d379d4c9d73",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "71d0f690-9acb-4cf5-b751-a8ab5e5ac086",
+    "loc_a_id": "0b3d7370-d838-4027-add0-cd429d75e70a",
+    "loc_b_id": "65c97e8e-1572-4ef7-8a80-b4d3bd85a595",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469563,
+          -80.543531
+        ],
+        [
+          43.469654,
+          -80.543132
+        ],
+        [
+          43.469411,
+          -80.542941
+        ],
+        [
+          43.469438,
+          -80.54285
+        ],
+        [
+          43.469358,
+          -80.542579
+        ],
+        [
+          43.469274,
+          -80.542493
+        ]
+      ]
+    }
+  },
+  {
+    "id": "7258e196-df4d-47f7-9818-80c5c5c4e0ff",
+    "loc_a_id": "4542e4d2-b7f8-40e0-b798-2df12900d4a3",
+    "loc_b_id": "61419d6e-88eb-434b-aa87-169ba53589d9",
+    "path_type": "STAIRS",
+    "building_id": "e3642b17-3ca3-411f-a131-c92478e04ab0",
+    "route": null
+  },
+  {
+    "id": "725a7d7b-998a-4213-8390-9a1cc268eb41",
+    "loc_a_id": "e4010128-ffb8-4d43-b4c6-cdd65e54b289",
+    "loc_b_id": "9a044617-29b5-47ce-9f9f-432a9f90df31",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472005,
+          -80.541496
+        ],
+        [
+          43.471982,
+          -80.541729
+        ]
+      ]
+    }
+  },
+  {
+    "id": "7532d299-ffb6-4f56-8137-17567a604415",
+    "loc_a_id": "ac6cdb04-f9c4-4871-be0d-10778d4c98a2",
+    "loc_b_id": "624c4b87-5edb-433b-9a4c-b012823a2acf",
+    "path_type": "STAIRS",
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "route": null
+  },
+  {
+    "id": "774f788b-636e-42e1-b81f-ee7d58277082",
+    "loc_a_id": "d3c764df-827a-4817-98bf-87c8bfaa6739",
+    "loc_b_id": "2f7b569e-9163-4cd1-9e05-b2a8de56fada",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470164,
+          -80.53998
+        ],
+        [
+          43.470616,
+          -80.540313
+        ],
+        [
+          43.470612,
+          -80.540495
+        ],
+        [
+          43.470483,
+          -80.540801
+        ]
+      ]
+    }
+  },
+  {
+    "id": "77526e6e-d1b5-4880-af3e-69a9157a4217",
+    "loc_a_id": "19fb22b8-a675-413e-8589-6d379d4c9d73",
+    "loc_b_id": "9a044617-29b5-47ce-9f9f-432a9f90df31",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471803,
+          -80.542185
+        ],
+        [
+          43.471951,
+          -80.541946
+        ]
+      ]
+    }
+  },
+  {
+    "id": "779e1420-2195-4088-affe-b89fffefd167",
+    "loc_a_id": "ef731aee-4d8b-4a76-b6f6-01f790b4d9ed",
+    "loc_b_id": "68f091c6-ca56-4ab4-929c-a56ccee5489d",
+    "path_type": "STAIRS",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "route": null
+  },
+  {
+    "id": "7807559e-dc58-4b18-b8ee-4fd80b990cc3",
+    "loc_a_id": "a845e22e-8fad-47dd-abfa-14d0aef224db",
+    "loc_b_id": "5c537717-c7fe-4e2a-86f3-e4b7fffc8e6c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469041,
+          -80.542611
+        ],
+        [
+          43.469115,
+          -80.542397
+        ],
+        [
+          43.468747,
+          -80.542126
+        ]
+      ]
+    }
+  },
+  {
+    "id": "78afea46-9120-4ace-809d-825d827747fd",
+    "loc_a_id": "a8699434-0768-4e1d-b382-a7274a2d77b5",
+    "loc_b_id": "a845e22e-8fad-47dd-abfa-14d0aef224db",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468539,
+          -80.542303
+        ],
+        [
+          43.468782,
+          -80.542469
+        ]
+      ]
+    }
+  },
+  {
+    "id": "79be7f76-a0f1-4537-8c42-d481a90a26f0",
+    "loc_a_id": "a2dfd972-6b10-4b14-93c4-c75c50ffdb59",
+    "loc_b_id": "e74a8fb0-d3dd-4971-9b3b-9a12e35cb0f2",
+    "path_type": "STAIRS",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "route": null
+  },
+  {
+    "id": "7a07535b-ffeb-4279-baf0-9f72cd148151",
+    "loc_a_id": "27ca6b10-6a2e-4a81-ad7d-e6fae86fb030",
+    "loc_b_id": "0e8eb605-50a1-4a3c-9989-94e391b854f0",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472441,
+          -80.545616
+        ],
+        [
+          43.472484,
+          -80.545449
+        ]
+      ]
+    }
+  },
+  {
+    "id": "7a23328b-f0c7-4c59-b2c7-1f86507686a9",
+    "loc_a_id": "c52de55f-9e01-4880-b9ce-b2d061894154",
+    "loc_b_id": "fc9912e6-e954-4b49-97d3-5c7bddc50628",
+    "path_type": "STAIRS",
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402",
+    "route": null
+  },
+  {
+    "id": "7ad54561-cea9-49f3-aff7-e76bfd1651e2",
+    "loc_a_id": "282d74ba-8808-46c6-8583-7edea0262316",
+    "loc_b_id": "65c97e8e-1572-4ef7-8a80-b4d3bd85a595",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469023,
+          -80.541925
+        ],
+        [
+          43.469091,
+          -80.541957
+        ],
+        [
+          43.469288,
+          -80.54196
+        ],
+        [
+          43.469372,
+          -80.542021
+        ]
+      ]
+    }
+  },
+  {
+    "id": "7b439391-f7ae-4085-9372-1cdaf5c8d90f",
+    "loc_a_id": "e4edff0a-a31d-4c8d-b41b-a23f78076b02",
+    "loc_b_id": "b4ecf539-e13f-427d-80e4-20a55b322920",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473493,
+          -80.542552
+        ],
+        [
+          43.473409,
+          -80.542421
+        ]
+      ]
+    }
+  },
+  {
+    "id": "7bb94e9e-78f1-493c-96e6-32b61035998d",
+    "loc_a_id": "f82b0a96-71d6-4b95-8954-91bedc4cf227",
+    "loc_b_id": "b4ecf539-e13f-427d-80e4-20a55b322920",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473201,
+          -80.542279
+        ],
+        [
+          43.473294,
+          -80.542349
+        ]
+      ]
+    }
+  },
+  {
+    "id": "7cfccf9e-bb22-4c09-a48b-1633032f0327",
+    "loc_a_id": "d0af3b09-783d-46b5-8386-3b6fb30025eb",
+    "loc_b_id": "513eeece-5431-47c9-b336-269787655630",
+    "path_type": "STAIRS",
+    "building_id": "0832f0bf-37f6-488e-b357-da6a51534583",
+    "route": null
+  },
+  {
+    "id": "7dd7e734-5a6a-447b-9713-86aab0c32974",
+    "loc_a_id": "d108cf4e-5624-4560-8634-6c0700b87da1",
+    "loc_b_id": "0e8eb605-50a1-4a3c-9989-94e391b854f0",
+    "path_type": "STAIRS",
+    "building_id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00",
+    "route": null
+  },
+  {
+    "id": "7e33ced2-cd56-4b3b-a014-e33c0aae2385",
+    "loc_a_id": "e4010128-ffb8-4d43-b4c6-cdd65e54b289",
+    "loc_b_id": "e6488ad1-024a-4769-8a42-c57c07f34402",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472122,
+          -80.541163
+        ],
+        [
+          43.472177,
+          -80.541206
+        ],
+        [
+          43.472654,
+          -80.541547
+        ],
+        [
+          43.472907,
+          -80.541737
+        ]
+      ]
+    }
+  },
+  {
+    "id": "7e34230f-7453-4773-9192-60382d15502f",
+    "loc_a_id": "61419d6e-88eb-434b-aa87-169ba53589d9",
+    "loc_b_id": "4542e4d2-b7f8-40e0-b798-2df12900d4a3",
+    "path_type": "STAIRS",
+    "building_id": "e3642b17-3ca3-411f-a131-c92478e04ab0",
+    "route": null
+  },
+  {
+    "id": "7e484abb-12ec-49f0-8ac9-4c46803df58d",
+    "loc_a_id": "4af268dc-7403-44e0-b041-980166ddb703",
+    "loc_b_id": "81fde686-83e7-4f36-bfe6-7b94bfb3518d",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.465749,
+          -80.542333
+        ],
+        [
+          43.46599,
+          -80.542343
+        ],
+        [
+          43.466395,
+          -80.542713
+        ],
+        [
+          43.466625,
+          -80.542703
+        ],
+        [
+          43.466742,
+          -80.542617
+        ],
+        [
+          43.466835,
+          -80.542434
+        ]
+      ]
+    }
+  },
+  {
+    "id": "7f10c3f9-965b-4f23-8ab3-5419c95950e8",
+    "loc_a_id": "0e8eb605-50a1-4a3c-9989-94e391b854f0",
+    "loc_b_id": "d108cf4e-5624-4560-8634-6c0700b87da1",
+    "path_type": "STAIRS",
+    "building_id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00",
+    "route": null
+  },
+  {
+    "id": "7f46317f-1c45-4c4d-9d6a-b4e49e77024c",
+    "loc_a_id": "d10a27fa-7dae-492c-a3e5-9d3a25e43075",
+    "loc_b_id": "2246d081-e01d-47a3-8e4c-abdd6d28ff9d",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471079,
+          -80.538851
+        ],
+        [
+          43.470697,
+          -80.538771
+        ]
+      ]
+    }
+  },
+  {
+    "id": "7fda236a-b3e6-421c-878c-0f01c56999d5",
+    "loc_a_id": "ef731aee-4d8b-4a76-b6f6-01f790b4d9ed",
+    "loc_b_id": "2246d081-e01d-47a3-8e4c-abdd6d28ff9d",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470662,
+          -80.539007
+        ]
+      ]
+    }
+  },
+  {
+    "id": "80a13553-0a0c-4383-997d-53318b03c514",
+    "loc_a_id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
+    "loc_b_id": "839d9e4e-5260-4dde-aeaa-57b465b0d523",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "81186680-4c79-4d54-acef-5a9257a9f35a",
+    "loc_a_id": "d1df66f8-612e-4852-904b-040eb98c8f57",
+    "loc_b_id": "d10a27fa-7dae-492c-a3e5-9d3a25e43075",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472122,
+          -80.53883
+        ],
+        [
+          43.471965,
+          -80.539259
+        ],
+        [
+          43.471729,
+          -80.5395
+        ]
+      ]
+    }
+  },
+  {
+    "id": "81e15f6c-7c3b-4136-9da2-e89f52bcb726",
+    "loc_a_id": "c214fead-bfd7-4eee-b20f-f7db8a599e2f",
+    "loc_b_id": "e74a8fb0-d3dd-4971-9b3b-9a12e35cb0f2",
+    "path_type": "STAIRS",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "route": null
+  },
+  {
+    "id": "82804422-7876-4ccc-9671-f624946c7408",
+    "loc_a_id": "00ae981f-beb2-4fb8-aadc-895a597c2f54",
+    "loc_b_id": "84709db4-88cf-4bb1-b738-79e3f27d00ea",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469551,
+          -80.545575
+        ],
+        [
+          43.469681,
+          -80.545452
+        ],
+        [
+          43.469907,
+          -80.545398
+        ],
+        [
+          43.470203,
+          -80.544846
+        ]
+      ]
+    }
+  },
+  {
+    "id": "82838253-ef3c-44f4-8362-77f44dc9415e",
+    "loc_a_id": "5a9798e7-20f2-4399-beff-f9e65c009d8d",
+    "loc_b_id": "6238ae2d-8777-417e-8d8e-05442008c4d5",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471437,
+          -80.549832
+        ],
+        [
+          43.471313,
+          -80.549722
+        ],
+        [
+          43.471355,
+          -80.549574
+        ],
+        [
+          43.471272,
+          -80.549518
+        ],
+        [
+          43.471293,
+          -80.549438
+        ],
+        [
+          43.471176,
+          -80.549349
+        ],
+        [
+          43.4714,
+          -80.548365
+        ]
+      ]
+    }
+  },
+  {
+    "id": "836b5f4a-bc54-47b1-9dff-38c623b41874",
+    "loc_a_id": "0a04ed33-1e4d-400d-a8f3-5c9ab01834bd",
+    "loc_b_id": "1ce07374-1f5b-4a1f-8d2f-f44ced3e6ab0",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.467869,
+          -80.546249
+        ],
+        [
+          43.468027,
+          -80.545656
+        ],
+        [
+          43.468227,
+          -80.545025
+        ],
+        [
+          43.468305,
+          -80.544945
+        ],
+        [
+          43.468321,
+          -80.544698
+        ]
+      ]
+    }
+  },
+  {
+    "id": "83eea23d-28e8-425f-9269-7f28a4d544a2",
+    "loc_a_id": "15bfcb6b-2464-4919-86f0-7c0fa3951eff",
+    "loc_b_id": "d5d5ef69-3cb9-40ef-bb8e-044ef886d04d",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473234,
+          -80.548182
+        ],
+        [
+          43.473144,
+          -80.547992
+        ],
+        [
+          43.472451,
+          -80.548161
+        ]
+      ]
+    }
+  },
+  {
+    "id": "84c20b94-8f6a-45f9-a3bc-bcf805030abb",
+    "loc_a_id": "ab967c0b-1b96-4418-a0ef-fc9e634a07cf",
+    "loc_b_id": "e006a795-cd11-45d5-a0ed-ea7707a20260",
+    "path_type": "STAIRS",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "route": null
+  },
+  {
+    "id": "8527a990-2dde-42b7-924c-289e44e00472",
+    "loc_a_id": "8565292e-6809-4fe9-a6ec-514a18d198a4",
+    "loc_b_id": "22422fc7-2825-47c7-8741-41ee500b339d",
+    "path_type": "STAIRS",
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c",
+    "route": null
+  },
+  {
+    "id": "856b8c50-1d29-4a96-b437-50cbcc2dd9bc",
+    "loc_a_id": "c59c607f-4ece-4b0c-8777-36e94eb81528",
+    "loc_b_id": "b41bc82f-c46e-45f7-bdd9-8a9a7637d423",
+    "path_type": "STAIRS",
+    "building_id": "7720dfaf-9b0c-409d-83b6-3dc24007556d",
+    "route": null
+  },
+  {
+    "id": "85e9888b-9938-4e3b-a1f9-a0c669949397",
+    "loc_a_id": "6238ae2d-8777-417e-8d8e-05442008c4d5",
+    "loc_b_id": "0336f165-52d8-4dc9-ab0a-15d39b397fab",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47161,
+          -80.547161
+        ],
+        [
+          43.471346,
+          -80.546061
+        ]
+      ]
+    }
+  },
+  {
+    "id": "862a81d7-9188-48d3-9dc0-4362afda0d46",
+    "loc_a_id": "28c97fc5-6b02-4cce-b8b0-a37bdda8792c",
+    "loc_b_id": "0b3d7370-d838-4027-add0-cd429d75e70a",
+    "path_type": "STAIRS",
+    "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8",
+    "route": null
+  },
+  {
+    "id": "87375b91-0d7f-4469-a302-6ee2d7d9f837",
+    "loc_a_id": "0a04ed33-1e4d-400d-a8f3-5c9ab01834bd",
+    "loc_b_id": "2ccfe73e-8e4a-4254-bc99-dd610a5778b5",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468013,
+          -80.546713
+        ],
+        [
+          43.468525,
+          -80.546908
+        ]
+      ]
+    }
+  },
+  {
+    "id": "8749ecc9-aebb-467c-b529-2e9e175b322c",
+    "loc_a_id": "cd61d12b-a659-4eda-bb32-2fdad9d35303",
+    "loc_b_id": "68f091c6-ca56-4ab4-929c-a56ccee5489d",
+    "path_type": "STAIRS",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "route": null
+  },
+  {
+    "id": "874f0978-ef02-43dc-9d52-4f03c61bbc22",
+    "loc_a_id": "af11f367-da6f-4862-85a9-b345776270f6",
+    "loc_b_id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "884fc2ea-9371-4f88-9532-76e379ddf902",
+    "loc_a_id": "19fb22b8-a675-413e-8589-6d379d4c9d73",
+    "loc_b_id": "55522952-af2c-4b87-bf40-46a5e7f69c5b",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "889afe4c-34c8-4be6-b33e-aeb77f878455",
+    "loc_a_id": "59b532d1-3217-4897-bfcf-f654a3cf9003",
+    "loc_b_id": "ef731aee-4d8b-4a76-b6f6-01f790b4d9ed",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471093,
+          -80.539685
+        ],
+        [
+          43.471149,
+          -80.539473
+        ]
+      ]
+    }
+  },
+  {
+    "id": "8a9d7143-2986-4519-b4e0-e7614908aaa3",
+    "loc_a_id": "19fb22b8-a675-413e-8589-6d379d4c9d73",
+    "loc_b_id": "daf5f567-084d-4571-a7a3-0fc341f4939a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471102,
+          -80.542113
+        ],
+        [
+          43.470851,
+          -80.542121
+        ],
+        [
+          43.470596,
+          -80.542424
+        ],
+        [
+          43.470316,
+          -80.542244
+        ]
+      ]
+    }
+  },
+  {
+    "id": "8d2dfb47-056e-44db-887a-affd9f75e5ab",
+    "loc_a_id": "7b69c9b1-61e6-48e7-b02f-30b103da5797",
+    "loc_b_id": "bbe79807-cc40-4cb9-b074-25a86b868258",
+    "path_type": "TUNNEL",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468772,
+          -80.541139
+        ],
+        [
+          43.468445,
+          -80.542153
+        ]
+      ]
+    }
+  },
+  {
+    "id": "8e2deaf4-c099-4d17-b326-15531b6d814d",
+    "loc_a_id": "a2dfd972-6b10-4b14-93c4-c75c50ffdb59",
+    "loc_b_id": "c214fead-bfd7-4eee-b20f-f7db8a599e2f",
+    "path_type": "STAIRS",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "route": null
+  },
+  {
+    "id": "8fa75786-7a4a-4fd5-9cb2-90dc53ac07e1",
+    "loc_a_id": "68f091c6-ca56-4ab4-929c-a56ccee5489d",
+    "loc_b_id": "cd61d12b-a659-4eda-bb32-2fdad9d35303",
+    "path_type": "STAIRS",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "route": null
+  },
+  {
+    "id": "911b069e-9788-4a82-99bb-8161382e70be",
+    "loc_a_id": "81098465-88cc-4d27-828e-86ae363400f0",
+    "loc_b_id": "8565292e-6809-4fe9-a6ec-514a18d198a4",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470933,
+          -80.543073
+        ],
+        [
+          43.47112,
+          -80.542579
+        ]
+      ]
+    }
+  },
+  {
+    "id": "91d3ffe8-fd1c-43b3-9be6-28170b755874",
+    "loc_a_id": "f31aafea-44e0-407d-9f5f-74adbf462ef4",
+    "loc_b_id": "ef731aee-4d8b-4a76-b6f6-01f790b4d9ed",
+    "path_type": "STAIRS",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "route": null
+  },
+  {
+    "id": "9260cd0a-33a8-4124-b433-dd71197fa358",
+    "loc_a_id": "6c748e1c-982d-4c9a-810c-3cbd22539a0b",
+    "loc_b_id": "6ddd9bb1-62c8-4a72-8bf4-6f3b683d3c9d",
+    "path_type": "STAIRS",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "route": null
+  },
+  {
+    "id": "9277e98b-c231-4676-b885-254e6e9eafd1",
+    "loc_a_id": "00f4afe4-f0fb-4418-8fc2-e62d85bb9e93",
+    "loc_b_id": "81550d6f-239c-4b24-b6b2-b8ca39bfc37c",
+    "path_type": "STAIRS",
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "route": null
+  },
+  {
+    "id": "93931443-8d0f-4f96-802d-9d4e6df7beb8",
+    "loc_a_id": "ab967c0b-1b96-4418-a0ef-fc9e634a07cf",
+    "loc_b_id": "f82b0a96-71d6-4b95-8954-91bedc4cf227",
+    "path_type": "STAIRS",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "route": null
+  },
+  {
+    "id": "9403e106-9518-4343-a7fd-48eca843fc8a",
+    "loc_a_id": "ef731aee-4d8b-4a76-b6f6-01f790b4d9ed",
+    "loc_b_id": "d10a27fa-7dae-492c-a3e5-9d3a25e43075",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471449,
+          -80.539653
+        ],
+        [
+          43.471523,
+          -80.539597
+        ]
+      ]
+    }
+  },
+  {
+    "id": "94e9d783-a9f8-4975-b601-80be5077f3ff",
+    "loc_a_id": "d1536d32-aaf1-4570-81ba-b5c5aa5459d1",
+    "loc_b_id": "e78415c3-9b1f-4a5f-a2e0-d597f36a7bf3",
+    "path_type": "STAIRS",
+    "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294",
+    "route": null
+  },
+  {
+    "id": "954dc93a-4d40-4e8f-a1c4-9284c5b41486",
+    "loc_a_id": "cd61d12b-a659-4eda-bb32-2fdad9d35303",
+    "loc_b_id": "f31aafea-44e0-407d-9f5f-74adbf462ef4",
+    "path_type": "STAIRS",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "route": null
+  },
+  {
+    "id": "95c32b93-48d8-40e8-a14d-b2265bc0425f",
+    "loc_a_id": "59b532d1-3217-4897-bfcf-f654a3cf9003",
+    "loc_b_id": "d3c764df-827a-4817-98bf-87c8bfaa6739",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470769,
+          -80.540096
+        ]
+      ]
+    }
+  },
+  {
+    "id": "95ccd33f-d06c-4195-bf95-16d20f7bbd40",
+    "loc_a_id": "14e58d4e-24e6-44a5-81ed-d1933a985c18",
+    "loc_b_id": "ac6cdb04-f9c4-4871-be0d-10778d4c98a2",
+    "path_type": "STAIRS",
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "route": null
+  },
+  {
+    "id": "96887b2e-cdcd-4ab4-8ac6-1fa5b336d453",
+    "loc_a_id": "c214fead-bfd7-4eee-b20f-f7db8a599e2f",
+    "loc_b_id": "81098465-88cc-4d27-828e-86ae363400f0",
+    "path_type": "STAIRS",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "route": null
+  },
+  {
+    "id": "96e48e10-69c5-4248-af38-5cda34440325",
+    "loc_a_id": "32b8381a-eeab-48e4-916c-1adc5897c350",
+    "loc_b_id": "a8be9724-08aa-44ea-b303-7952bd6d3e6d",
+    "path_type": "STAIRS",
+    "building_id": "96b5714a-07f7-42c1-8d06-34ce34e29415",
+    "route": null
+  },
+  {
+    "id": "974d0429-1c85-4b45-95d8-214482e19958",
+    "loc_a_id": "c8852037-ecd0-4362-9f27-16146e083769",
+    "loc_b_id": "ae450f4a-91f7-4169-ab4a-282b8bb1c9cc",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.475379,
+          -80.546058
+        ],
+        [
+          43.474935,
+          -80.546262
+        ]
+      ]
+    }
+  },
+  {
+    "id": "97ade8ba-14c1-4833-b011-8fd46e7cb660",
+    "loc_a_id": "bcaa31a3-7711-4857-9774-e6e4c37df939",
+    "loc_b_id": "81fde686-83e7-4f36-bfe6-7b94bfb3518d",
+    "path_type": "BRIEFLY_OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468011,
+          -80.542885
+        ],
+        [
+          43.467778,
+          -80.5427
+        ]
+      ]
+    }
+  },
+  {
+    "id": "9a05f59c-d187-4332-9034-f224cdaa3a2c",
+    "loc_a_id": "0b3d7370-d838-4027-add0-cd429d75e70a",
+    "loc_b_id": "a78e355e-514c-42bf-a0e8-37ae9b0219d4",
+    "path_type": "STAIRS",
+    "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8",
+    "route": null
+  },
+  {
+    "id": "9bc718cd-2b10-4644-8d99-05eb073c894c",
+    "loc_a_id": "fc9912e6-e954-4b49-97d3-5c7bddc50628",
+    "loc_b_id": "6e393079-76ec-4624-a2d6-64569bc6f576",
+    "path_type": "STAIRS",
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402",
+    "route": null
+  },
+  {
+    "id": "9be16063-a941-4e3f-a151-554d4e7da637",
+    "loc_a_id": "f82b0a96-71d6-4b95-8954-91bedc4cf227",
+    "loc_b_id": "0d3ecb5c-190b-45db-8362-aaf31de953cd",
+    "path_type": "STAIRS",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "route": null
+  },
+  {
+    "id": "9ea35608-61e5-4895-a91c-d4da8f424d0f",
+    "loc_a_id": "e74a8fb0-d3dd-4971-9b3b-9a12e35cb0f2",
+    "loc_b_id": "daf5f567-084d-4571-a7a3-0fc341f4939a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470544,
+          -80.542775
+        ],
+        [
+          43.470657,
+          -80.542499
+        ],
+        [
+          43.470448,
+          -80.542349
+        ],
+        [
+          43.470238,
+          -80.542121
+        ]
+      ]
+    }
+  },
+  {
+    "id": "9f9de53e-5670-42cf-a866-c33ced394cc9",
+    "loc_a_id": "14e58d4e-24e6-44a5-81ed-d1933a985c18",
+    "loc_b_id": "d0af3b09-783d-46b5-8386-3b6fb30025eb",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471745,
+          -80.544052
+        ],
+        [
+          43.471552,
+          -80.543904
+        ],
+        [
+          43.471408,
+          -80.543802
+        ]
+      ]
+    }
+  },
+  {
+    "id": "9fee4a3d-9d04-40c1-8d79-e2141dbf0d19",
+    "loc_a_id": "0b3d7370-d838-4027-add0-cd429d75e70a",
+    "loc_b_id": "28c97fc5-6b02-4cce-b8b0-a37bdda8792c",
+    "path_type": "STAIRS",
+    "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8",
+    "route": null
+  },
+  {
+    "id": "a3d514b9-0974-4aed-b473-9d9055b4da5f",
+    "loc_a_id": "f2b5bbef-c043-4c69-9922-699d8d61cd09",
+    "loc_b_id": "b4ecf539-e13f-427d-80e4-20a55b322920",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472957,
+          -80.544036
+        ],
+        [
+          43.47285,
+          -80.543953
+        ],
+        [
+          43.473216,
+          -80.542893
+        ]
+      ]
+    }
+  },
+  {
+    "id": "a3ee20bf-0736-4fcb-914e-59117cbe2044",
+    "loc_a_id": "19fb22b8-a675-413e-8589-6d379d4c9d73",
+    "loc_b_id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "a4a0ff36-c6ca-4f29-a699-303a87e32cb7",
+    "loc_a_id": "2d22efec-b672-4835-a421-286bb1ca8c52",
+    "loc_b_id": "5a9798e7-20f2-4399-beff-f9e65c009d8d",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470069,
+          -80.553702
+        ],
+        [
+          43.47022,
+          -80.553002
+        ],
+        [
+          43.470516,
+          -80.551318
+        ],
+        [
+          43.471161,
+          -80.549344
+        ],
+        [
+          43.471316,
+          -80.549703
+        ]
+      ]
+    }
+  },
+  {
+    "id": "a4e01c6a-22f6-457f-ae90-8b63e7c34e24",
+    "loc_a_id": "1789633e-1076-4962-9a58-d1955904584a",
+    "loc_b_id": "27ca6b10-6a2e-4a81-ad7d-e6fae86fb030",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472299,
+          -80.545299
+        ],
+        [
+          43.472519,
+          -80.545508
+        ],
+        [
+          43.472414,
+          -80.545634
+        ]
+      ]
+    }
+  },
+  {
+    "id": "a54c3af5-58e5-4137-90d1-7edf35b37d4c",
+    "loc_a_id": "8313a914-061f-4844-834e-2b98272fc253",
+    "loc_b_id": "1becaf36-61a9-46be-bbb9-ba8fb9cae310",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.475793,
+          -80.542064
+        ],
+        [
+          43.475945,
+          -80.540916
+        ],
+        [
+          43.475976,
+          -80.540375
+        ],
+        [
+          43.476128,
+          -80.540326
+        ]
+      ]
+    }
+  },
+  {
+    "id": "a5c644ce-6a95-426d-93f7-332799f6c861",
+    "loc_a_id": "f82b0a96-71d6-4b95-8954-91bedc4cf227",
+    "loc_b_id": "e006a795-cd11-45d5-a0ed-ea7707a20260",
+    "path_type": "STAIRS",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "route": null
+  },
+  {
+    "id": "a6c19e65-9d65-42fd-b596-0e3fbc4c7f66",
+    "loc_a_id": "976e095a-e217-4836-98a1-c1ed382bfd24",
+    "loc_b_id": "2d561ec6-bd33-45ca-9e2f-daeb5b1b08be",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473401,
+          -80.545835
+        ]
+      ]
+    }
+  },
+  {
+    "id": "a706a1e7-5f24-4717-b57e-10d191a5f6b7",
+    "loc_a_id": "a8699434-0768-4e1d-b382-a7274a2d77b5",
+    "loc_b_id": "375a7487-080f-4566-b9cd-fc15009e3ea9",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.46819,
+          -80.542383
+        ]
+      ]
+    }
+  },
+  {
+    "id": "a8224a31-4ae6-41d5-9ba1-d759d8127dfe",
+    "loc_a_id": "a8699434-0768-4e1d-b382-a7274a2d77b5",
+    "loc_b_id": "bbe79807-cc40-4cb9-b074-25a86b868258",
+    "path_type": "STAIRS",
+    "building_id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b",
+    "route": null
+  },
+  {
+    "id": "a848c7e0-efe1-496b-aff8-e3d121099010",
+    "loc_a_id": "e26edf07-f497-4c77-a8ef-42f89e37a50b",
+    "loc_b_id": "cf832dfd-2e24-4c93-a9a3-a69bebef3ef7",
+    "path_type": "STAIRS",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "route": null
+  },
+  {
+    "id": "a98f3b6d-0d0d-496a-9ac3-1ba0d9e1457b",
+    "loc_a_id": "daf5f567-084d-4571-a7a3-0fc341f4939a",
+    "loc_b_id": "65c97e8e-1572-4ef7-8a80-b4d3bd85a595",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469915,
+          -80.541748
+        ],
+        [
+          43.469545,
+          -80.541689
+        ]
+      ]
+    }
+  },
+  {
+    "id": "a9f7b256-8237-4774-b9c0-dca8c81d8b91",
+    "loc_a_id": "c48a4180-9b85-4dd6-897f-1d9e566186e0",
+    "loc_b_id": "896f246f-e51c-4e40-82a4-bed273ed328b",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472936,
+          -80.545589
+        ],
+        [
+          43.472749,
+          -80.544738
+        ],
+        [
+          43.472759,
+          -80.544398
+        ],
+        [
+          43.472702,
+          -80.544293
+        ]
+      ]
+    }
+  },
+  {
+    "id": "aa836eed-c516-4ae5-b117-6e02cbd409d9",
+    "loc_a_id": "a845e22e-8fad-47dd-abfa-14d0aef224db",
+    "loc_b_id": "7b71e797-d312-404a-b9ee-4a7dc08afe40",
+    "path_type": "STAIRS",
+    "building_id": "8c89408e-37cd-45fd-abd0-36025288ef99",
+    "route": null
+  },
+  {
+    "id": "aabbc9c5-b1fa-4f0c-a21c-de72639bce5e",
+    "loc_a_id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
+    "loc_b_id": "e26edf07-f497-4c77-a8ef-42f89e37a50b",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471587,
+          -80.541713
+        ],
+        [
+          43.471684,
+          -80.541764
+        ],
+        [
+          43.47183,
+          -80.541329
+        ],
+        [
+          43.471815,
+          -80.541316
+        ],
+        [
+          43.471908,
+          -80.541032
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ab6e22db-447b-48cd-9b61-7f38293904d8",
+    "loc_a_id": "8565292e-6809-4fe9-a6ec-514a18d198a4",
+    "loc_b_id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471122,
+          -80.542571
+        ],
+        [
+          43.471326,
+          -80.541938
+        ]
+      ]
+    }
+  },
+  {
+    "id": "acc2adf1-8b94-452e-91de-faee93730d49",
+    "loc_a_id": "e74a8fb0-d3dd-4971-9b3b-9a12e35cb0f2",
+    "loc_b_id": "c214fead-bfd7-4eee-b20f-f7db8a599e2f",
+    "path_type": "STAIRS",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "route": null
+  },
+  {
+    "id": "ad7b5d37-245c-4e39-ac90-0f594a8333a3",
+    "loc_a_id": "0b3d7370-d838-4027-add0-cd429d75e70a",
+    "loc_b_id": "fb778fdc-db94-45a4-9208-d27cd1929cde",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469654,
+          -80.543789
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ad8d100a-7b14-488f-bcfe-8e74909bf59d",
+    "loc_a_id": "2605bda6-ebe8-45e8-bd95-0ea36ef88ea8",
+    "loc_b_id": "65c97e8e-1572-4ef7-8a80-b4d3bd85a595",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469508,
+          -80.542139
+        ]
+      ]
+    }
+  },
+  {
+    "id": "aef26670-20d3-4862-9cf6-c8d9ceba4153",
+    "loc_a_id": "3c3b1f41-6e18-495a-8f48-66bc6afc1f71",
+    "loc_b_id": "efbd6454-af5e-4e95-ad7a-4eb4e39cfa07",
+    "path_type": "STAIRS",
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b",
+    "route": null
+  },
+  {
+    "id": "af050272-1f16-4548-a220-584f731183a1",
+    "loc_a_id": "f2b5bbef-c043-4c69-9922-699d8d61cd09",
+    "loc_b_id": "d4839eb3-54f0-434e-8996-a7d4f389ddfd",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473292,
+          -80.544392
+        ],
+        [
+          43.473423,
+          -80.544473
+        ]
+      ]
+    }
+  },
+  {
+    "id": "b05f89b8-0144-45e5-ae95-6062dd2db2ae",
+    "loc_a_id": "65c97e8e-1572-4ef7-8a80-b4d3bd85a595",
+    "loc_b_id": "98e8fc11-75d8-44d2-976c-ed530f4a1e0c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469422,
+          -80.540916
+        ],
+        [
+          43.469564,
+          -80.540493
+        ]
+      ]
+    }
+  },
+  {
+    "id": "b06765f2-8b99-4ebd-9484-07b9b636210f",
+    "loc_a_id": "97525e19-e602-4cf7-8752-fc43b89712e9",
+    "loc_b_id": "98e8fc11-75d8-44d2-976c-ed530f4a1e0c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469372,
+          -80.540358
+        ],
+        [
+          43.469557,
+          -80.540498
+        ]
+      ]
+    }
+  },
+  {
+    "id": "b0983266-aef4-43ce-b920-d478ac4df0a6",
+    "loc_a_id": "81550d6f-239c-4b24-b6b2-b8ca39bfc37c",
+    "loc_b_id": "daf5f567-084d-4571-a7a3-0fc341f4939a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470415,
+          -80.542984
+        ],
+        [
+          43.470125,
+          -80.542778
+        ],
+        [
+          43.470201,
+          -80.542459
+        ]
+      ]
+    }
+  },
+  {
+    "id": "b0e7178d-2853-4e98-b84a-b3d03c0714a2",
+    "loc_a_id": "e74a8fb0-d3dd-4971-9b3b-9a12e35cb0f2",
+    "loc_b_id": "81098465-88cc-4d27-828e-86ae363400f0",
+    "path_type": "STAIRS",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "route": null
+  },
+  {
+    "id": "b28de313-d852-48d3-9462-1e457dd2a148",
+    "loc_a_id": "0e8eb605-50a1-4a3c-9989-94e391b854f0",
+    "loc_b_id": "0336f165-52d8-4dc9-ab0a-15d39b397fab",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471803,
+          -80.545135
+        ],
+        [
+          43.471334,
+          -80.545291
+        ]
+      ]
+    }
+  },
+  {
+    "id": "b30534df-3c44-49bd-a944-68d44bf1070e",
+    "loc_a_id": "2ccfe73e-8e4a-4254-bc99-dd610a5778b5",
+    "loc_b_id": "84709db4-88cf-4bb1-b738-79e3f27d00ea",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469054,
+          -80.547195
+        ],
+        [
+          43.469401,
+          -80.547107
+        ],
+        [
+          43.4698,
+          -80.547364
+        ],
+        [
+          43.47022,
+          -80.545385
+        ],
+        [
+          43.470222,
+          -80.544902
+        ]
+      ]
+    }
+  },
+  {
+    "id": "b44548e5-0756-46e0-ac64-b7c4a5621df0",
+    "loc_a_id": "8565292e-6809-4fe9-a6ec-514a18d198a4",
+    "loc_b_id": "cc768ee0-2160-428a-80b5-5d31ccbdf9d8",
+    "path_type": "STAIRS",
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c",
+    "route": null
+  },
+  {
+    "id": "b4ef9199-1360-4bcf-9e42-b6e8ad69d32c",
+    "loc_a_id": "af11f367-da6f-4862-85a9-b345776270f6",
+    "loc_b_id": "19fb22b8-a675-413e-8589-6d379d4c9d73",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "b60d3a3d-e6f9-4f1b-9083-91ea32675993",
+    "loc_a_id": "f2b5bbef-c043-4c69-9922-699d8d61cd09",
+    "loc_b_id": "896f246f-e51c-4e40-82a4-bed273ed328b",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472963,
+          -80.544046
+        ],
+        [
+          43.472841,
+          -80.543947
+        ]
+      ]
+    }
+  },
+  {
+    "id": "b642476e-f404-48d8-a3cc-bf3fb107dd4f",
+    "loc_a_id": "494d39f9-7a93-4563-bf98-0f7adc7d2819",
+    "loc_b_id": "2b95c8b3-0b56-41fc-9826-6fc74eabfb2c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.467774,
+          -80.543564
+        ],
+        [
+          43.468175,
+          -80.543658
+        ]
+      ]
+    }
+  },
+  {
+    "id": "b6cfa705-c181-4ea6-9635-a4cdb91f71d3",
+    "loc_a_id": "61419d6e-88eb-434b-aa87-169ba53589d9",
+    "loc_b_id": "efbd6454-af5e-4e95-ad7a-4eb4e39cfa07",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470544,
+          -80.541391
+        ],
+        [
+          43.470653,
+          -80.540919
+        ]
+      ]
+    }
+  },
+  {
+    "id": "b8749426-e82c-4751-bec4-d78dc6ad40d5",
+    "loc_a_id": "a8be9724-08aa-44ea-b303-7952bd6d3e6d",
+    "loc_b_id": "d1df66f8-612e-4852-904b-040eb98c8f57",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472656,
+          -80.539514
+        ],
+        [
+          43.472362,
+          -80.539294
+        ],
+        [
+          43.472356,
+          -80.53917
+        ],
+        [
+          43.472085,
+          -80.538961
+        ]
+      ]
+    }
+  },
+  {
+    "id": "b880b177-a3db-4a17-8c61-e8c1f29cb80b",
+    "loc_a_id": "371011d4-2626-4859-a61d-5307470788f1",
+    "loc_b_id": "97525e19-e602-4cf7-8752-fc43b89712e9",
+    "path_type": "STAIRS",
+    "building_id": "e50678a8-4147-4745-8f0e-84f10160d49f",
+    "route": null
+  },
+  {
+    "id": "b8961150-e6f8-4edc-b98b-99577a1bce4d",
+    "loc_a_id": "624c4b87-5edb-433b-9a4c-b012823a2acf",
+    "loc_b_id": "14e58d4e-24e6-44a5-81ed-d1933a985c18",
+    "path_type": "STAIRS",
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "route": null
+  },
+  {
+    "id": "b91a1519-b843-4a86-8df3-626006a57974",
+    "loc_a_id": "14e58d4e-24e6-44a5-81ed-d1933a985c18",
+    "loc_b_id": "624c4b87-5edb-433b-9a4c-b012823a2acf",
+    "path_type": "STAIRS",
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "route": null
+  },
+  {
+    "id": "b95430b8-5b5f-47eb-96c5-d78e511aa246",
+    "loc_a_id": "81550d6f-239c-4b24-b6b2-b8ca39bfc37c",
+    "loc_b_id": "4c9023f7-b6f4-498c-b92b-b09f47a8961d",
+    "path_type": "STAIRS",
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "route": null
+  },
+  {
+    "id": "b9546b91-dfeb-4fb1-aa26-d73421b6b91c",
+    "loc_a_id": "bcaa31a3-7711-4857-9774-e6e4c37df939",
+    "loc_b_id": "375a7487-080f-4566-b9cd-fc15009e3ea9",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.467996,
+          -80.542869
+        ]
+      ]
+    }
+  },
+  {
+    "id": "baaca67a-44b5-44cd-9e77-9a4f931c5ba7",
+    "loc_a_id": "81550d6f-239c-4b24-b6b2-b8ca39bfc37c",
+    "loc_b_id": "aa4da121-c6ff-4b00-999d-ce2e5dda4ffb",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470754,
+          -80.543357
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bae817e3-aeef-4900-ae9e-1c716f782a8f",
+    "loc_a_id": "a2dfd972-6b10-4b14-93c4-c75c50ffdb59",
+    "loc_b_id": "81098465-88cc-4d27-828e-86ae363400f0",
+    "path_type": "STAIRS",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "route": null
+  },
+  {
+    "id": "bb7adfdb-f341-48fa-8d96-61db12748c00",
+    "loc_a_id": "196f41db-ab94-47fb-9409-ea5bceedd9ce",
+    "loc_b_id": "375a7487-080f-4566-b9cd-fc15009e3ea9",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468132,
+          -80.542005
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bc9b8caf-bfbc-497c-bb78-a20a0a6cb850",
+    "loc_a_id": "d7a42434-8523-4e0c-985d-2e9f2b07814d",
+    "loc_b_id": "9968f8ac-794c-4ac9-a5ba-807793522a8e",
+    "path_type": "STAIRS",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "route": null
+  },
+  {
+    "id": "bd53375f-2ac9-4990-8934-5ba1fdee17cc",
+    "loc_a_id": "75cf3bf2-f7fb-4496-a0ad-254adc23844e",
+    "loc_b_id": "ac6cdb04-f9c4-4871-be0d-10778d4c98a2",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472276,
+          -80.544427
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bdf8f718-2ff4-428d-8f3a-6b92a2775ebe",
+    "loc_a_id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
+    "loc_b_id": "e006a795-cd11-45d5-a0ed-ea7707a20260",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471834,
+          -80.541362
+        ],
+        [
+          43.472262,
+          -80.541662
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bf05f356-a9e9-4fa5-b7bf-174667e2e3f7",
+    "loc_a_id": "bcaa31a3-7711-4857-9774-e6e4c37df939",
+    "loc_b_id": "5c537717-c7fe-4e2a-86f3-e4b7fffc8e6c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468105,
+          -80.542944
+        ],
+        [
+          43.468434,
+          -80.543132
+        ],
+        [
+          43.468562,
+          -80.542628
+        ],
+        [
+          43.468733,
+          -80.542156
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bf4c5fe3-f32b-4110-b0f0-1f858d9a146d",
+    "loc_a_id": "9a6e0837-ec22-4921-a1be-415fa3488cbd",
+    "loc_b_id": "304e6ab4-5687-49d1-9585-622faf5c4bf6",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.478629,
+          -80.55463
+        ]
+      ]
+    }
+  },
+  {
+    "id": "c0b7db1b-88a8-4706-8e03-00419c7661c4",
+    "loc_a_id": "ef731aee-4d8b-4a76-b6f6-01f790b4d9ed",
+    "loc_b_id": "cd61d12b-a659-4eda-bb32-2fdad9d35303",
+    "path_type": "STAIRS",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "route": null
+  },
+  {
+    "id": "c1aef171-4e76-45a8-9dc4-6bd3243a8104",
+    "loc_a_id": "304e6ab4-5687-49d1-9585-622faf5c4bf6",
+    "loc_b_id": "ea23cf59-c8bc-44cc-b93f-5b2dd44962ab",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.478327,
+          -80.554293
+        ],
+        [
+          43.479686,
+          -80.550722
+        ],
+        [
+          43.479686,
+          -80.550186
+        ]
+      ]
+    }
+  },
+  {
+    "id": "c1ceca88-ee0e-44f9-9c67-3d53b1e18120",
+    "loc_a_id": "5ec46998-b0db-44e5-b2b1-048e577b30ff",
+    "loc_b_id": "c44854fa-9553-4fff-bffe-11c73e430487",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473755,
+          -80.539774
+        ],
+        [
+          43.473454,
+          -80.539342
+        ]
+      ]
+    }
+  },
+  {
+    "id": "c1e65d24-5694-4764-9dc0-b727044ae722",
+    "loc_a_id": "52cb8b32-6bf5-4ef3-9b83-ddb6ef36a1bc",
+    "loc_b_id": "2f7b569e-9163-4cd1-9e05-b2a8de56fada",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470384,
+          -80.540962
+        ],
+        [
+          43.470425,
+          -80.540994
+        ]
+      ]
+    }
+  },
+  {
+    "id": "c26e7c51-af0e-4b61-bb7e-1fbbca25f051",
+    "loc_a_id": "a204ce3f-81b6-42a6-a711-a0a2641e6215",
+    "loc_b_id": "81550d6f-239c-4b24-b6b2-b8ca39bfc37c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470861,
+          -80.54458
+        ],
+        [
+          43.470678,
+          -80.544419
+        ],
+        [
+          43.470567,
+          -80.544087
+        ]
+      ]
+    }
+  },
+  {
+    "id": "c2c0a91a-55ca-46c1-bfe3-28f2ac6dd181",
+    "loc_a_id": "59b532d1-3217-4897-bfcf-f654a3cf9003",
+    "loc_b_id": "2f7b569e-9163-4cd1-9e05-b2a8de56fada",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470657,
+          -80.540916
+        ],
+        [
+          43.470575,
+          -80.540876
+        ],
+        [
+          43.470479,
+          -80.540873
+        ]
+      ]
+    }
+  },
+  {
+    "id": "c2c53de1-f597-451a-9d26-c44f009e42b9",
+    "loc_a_id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
+    "loc_b_id": "55522952-af2c-4b87-bf40-46a5e7f69c5b",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "c3b3d30d-1729-4b2e-803e-6e7265ccdfe4",
+    "loc_a_id": "aa4da121-c6ff-4b00-999d-ce2e5dda4ffb",
+    "loc_b_id": "a204ce3f-81b6-42a6-a711-a0a2641e6215",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470651,
+          -80.544143
+        ],
+        [
+          43.470614,
+          -80.54428
+        ],
+        [
+          43.470692,
+          -80.544443
+        ],
+        [
+          43.470929,
+          -80.544674
+        ],
+        [
+          43.471009,
+          -80.544814
+        ]
+      ]
+    }
+  },
+  {
+    "id": "c40157b7-3124-4684-aac9-6120840445d3",
+    "loc_a_id": "513eeece-5431-47c9-b336-269787655630",
+    "loc_b_id": "75cf3bf2-f7fb-4496-a0ad-254adc23844e",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471184,
+          -80.544441
+        ],
+        [
+          43.471439,
+          -80.544626
+        ],
+        [
+          43.47176,
+          -80.54476
+        ],
+        [
+          43.472093,
+          -80.545004
+        ]
+      ]
+    }
+  },
+  {
+    "id": "c516ab2d-2c85-4bb4-a51c-af3955d3e0e2",
+    "loc_a_id": "0d211e9a-0c81-437c-9f91-ebe082a7940c",
+    "loc_b_id": "9c6c7709-9ed5-4af1-9945-4aba3d75e55b",
+    "path_type": "STAIRS",
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2",
+    "route": null
+  },
+  {
+    "id": "c6012f21-bdc2-4234-82bb-023a6fa29325",
+    "loc_a_id": "999d9734-8ecb-418b-aa0e-a38ba3c28b9e",
+    "loc_b_id": "97525e19-e602-4cf7-8752-fc43b89712e9",
+    "path_type": "TUNNEL",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468706,
+          -80.54171
+        ],
+        [
+          43.468617,
+          -80.541643
+        ],
+        [
+          43.469035,
+          -80.540353
+        ]
+      ]
+    }
+  },
+  {
+    "id": "c6eb4aae-3ecb-4c7d-b9ad-923743ce1972",
+    "loc_a_id": "e78415c3-9b1f-4a5f-a2e0-d597f36a7bf3",
+    "loc_b_id": "d1536d32-aaf1-4570-81ba-b5c5aa5459d1",
+    "path_type": "STAIRS",
+    "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294",
+    "route": null
+  },
+  {
+    "id": "c7c0dfaf-d53f-44dd-a250-4aa17ce9063c",
+    "loc_a_id": "c52de55f-9e01-4880-b9ce-b2d061894154",
+    "loc_b_id": "6e393079-76ec-4624-a2d6-64569bc6f576",
+    "path_type": "STAIRS",
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402",
+    "route": null
+  },
+  {
+    "id": "c7c84f11-d22c-465d-8286-12d0d458d687",
+    "loc_a_id": "52cb8b32-6bf5-4ef3-9b83-ddb6ef36a1bc",
+    "loc_b_id": "0d211e9a-0c81-437c-9f91-ebe082a7940c",
+    "path_type": "STAIRS",
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2",
+    "route": null
+  },
+  {
+    "id": "c7fb6a33-af09-41e8-a0ed-1f095fe4bbff",
+    "loc_a_id": "bcaa31a3-7711-4857-9774-e6e4c37df939",
+    "loc_b_id": "fde2f3cc-ba08-4cc0-95f6-a74b7541fc3f",
+    "path_type": "STAIRS",
+    "building_id": "490229fd-a514-4b12-ab1e-f33f32080983",
+    "route": null
+  },
+  {
+    "id": "c87f70cb-3844-4f7c-829f-c74c3a62ec15",
+    "loc_a_id": "af11f367-da6f-4862-85a9-b345776270f6",
+    "loc_b_id": "839d9e4e-5260-4dde-aeaa-57b465b0d523",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "c9019947-3138-437b-96b8-ae76eb51e49c",
+    "loc_a_id": "b4f233f6-aeab-429b-a905-7993489f8646",
+    "loc_b_id": "9a044617-29b5-47ce-9f9f-432a9f90df31",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472282,
+          -80.542502
+        ],
+        [
+          43.471861,
+          -80.54222
+        ]
+      ]
+    }
+  },
+  {
+    "id": "c90bc820-ae48-40d7-982d-f86aff474467",
+    "loc_a_id": "cf832dfd-2e24-4c93-a9a3-a69bebef3ef7",
+    "loc_b_id": "e26edf07-f497-4c77-a8ef-42f89e37a50b",
+    "path_type": "STAIRS",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "route": null
+  },
+  {
+    "id": "ca1abaa3-95b3-4176-b25d-2b447130d209",
+    "loc_a_id": "d108cf4e-5624-4560-8634-6c0700b87da1",
+    "loc_b_id": "14e58d4e-24e6-44a5-81ed-d1933a985c18",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472105,
+          -80.54502
+        ],
+        [
+          43.472319,
+          -80.544379
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cac8297c-2e66-4300-879c-93fa25a0110a",
+    "loc_a_id": "4542e4d2-b7f8-40e0-b798-2df12900d4a3",
+    "loc_b_id": "daf5f567-084d-4571-a7a3-0fc341f4939a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470503,
+          -80.541611
+        ],
+        [
+          43.470209,
+          -80.541721
+        ],
+        [
+          43.47022,
+          -80.542046
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cc6958d7-ac6c-42a5-bf04-ad8bb26ae24d",
+    "loc_a_id": "e006a795-cd11-45d5-a0ed-ea7707a20260",
+    "loc_b_id": "f82b0a96-71d6-4b95-8954-91bedc4cf227",
+    "path_type": "STAIRS",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "route": null
+  },
+  {
+    "id": "cc7dbd15-c0a7-4c78-a258-babd9701e520",
+    "loc_a_id": "3215e6d9-546d-4a3c-a71d-e73aab3c5858",
+    "loc_b_id": "85b1123e-27f5-4ab4-9654-a75b9a81a81a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.478944,
+          -80.548767
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cd3e42af-fe40-46f9-bc03-bbd4a7e3a66f",
+    "loc_a_id": "de6d071d-a3c4-477f-91de-658b87be0a2e",
+    "loc_b_id": "e6488ad1-024a-4769-8a42-c57c07f34402",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472626,
+          -80.541163
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cd520adb-e0c5-4991-b5c3-11a365f47489",
+    "loc_a_id": "220a94f0-28cc-45d9-ad98-3498b5148349",
+    "loc_b_id": "0f0a219c-25fc-4c66-91e8-148e808e7b5b",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47491,
+          -80.539833
+        ],
+        [
+          43.474995,
+          -80.539892
+        ],
+        [
+          43.475264,
+          -80.540702
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ce9d37c4-1d9b-4f83-94d5-c922aca81ffb",
+    "loc_a_id": "7b71e797-d312-404a-b9ee-4a7dc08afe40",
+    "loc_b_id": "999d9734-8ecb-418b-aa0e-a38ba3c28b9e",
+    "path_type": "TUNNEL",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468788,
+          -80.542472
+        ],
+        [
+          43.468663,
+          -80.542392
+        ],
+        [
+          43.468801,
+          -80.541995
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cec16e6e-b63c-4131-9fcf-1f060514e115",
+    "loc_a_id": "f31aafea-44e0-407d-9f5f-74adbf462ef4",
+    "loc_b_id": "cd61d12b-a659-4eda-bb32-2fdad9d35303",
+    "path_type": "STAIRS",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "route": null
+  },
+  {
+    "id": "cf1a9e11-853f-48f4-ab97-2d2ed40fa52a",
+    "loc_a_id": "8313a914-061f-4844-834e-2b98272fc253",
+    "loc_b_id": "0f0a219c-25fc-4c66-91e8-148e808e7b5b",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.4754,
+          -80.541944
+        ],
+        [
+          43.475283,
+          -80.540718
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cf3d271d-5822-496d-af1e-011aa16fae1d",
+    "loc_a_id": "ef731aee-4d8b-4a76-b6f6-01f790b4d9ed",
+    "loc_b_id": "f31aafea-44e0-407d-9f5f-74adbf462ef4",
+    "path_type": "STAIRS",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "route": null
+  },
+  {
+    "id": "d15de739-45a9-4d5a-a8ff-07ec62ec1a90",
+    "loc_a_id": "999d9734-8ecb-418b-aa0e-a38ba3c28b9e",
+    "loc_b_id": "7b69c9b1-61e6-48e7-b02f-30b103da5797",
+    "path_type": "TUNNEL",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468704,
+          -80.541708
+        ],
+        [
+          43.468618,
+          -80.541646
+        ],
+        [
+          43.468764,
+          -80.541163
+        ]
+      ]
+    }
+  },
+  {
+    "id": "d29305e3-05b2-4fb3-ad0c-64c50d3665fc",
+    "loc_a_id": "c214fead-bfd7-4eee-b20f-f7db8a599e2f",
+    "loc_b_id": "a2dfd972-6b10-4b14-93c4-c75c50ffdb59",
+    "path_type": "STAIRS",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "route": null
+  },
+  {
+    "id": "d2c45193-25c1-43a6-af6a-020279759702",
+    "loc_a_id": "6ddd9bb1-62c8-4a72-8bf4-6f3b683d3c9d",
+    "loc_b_id": "6c748e1c-982d-4c9a-810c-3cbd22539a0b",
+    "path_type": "STAIRS",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "route": null
+  },
+  {
+    "id": "d2d1572e-bff2-41e8-8a7e-7df453d40b91",
+    "loc_a_id": "98e8fc11-75d8-44d2-976c-ed530f4a1e0c",
+    "loc_b_id": "daf5f567-084d-4571-a7a3-0fc341f4939a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469997,
+          -80.54082
+        ],
+        [
+          43.470222,
+          -80.541375
+        ]
+      ]
+    }
+  },
+  {
+    "id": "d35c53f9-4efb-440c-a532-8e770a0dccec",
+    "loc_a_id": "1d3c0511-b635-4fbf-bef1-07d4018984a7",
+    "loc_b_id": "a2dfd972-6b10-4b14-93c4-c75c50ffdb59",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470913,
+          -80.543314
+        ],
+        [
+          43.470991,
+          -80.543145
+        ]
+      ]
+    }
+  },
+  {
+    "id": "d36a21a3-c46f-47b2-bae3-523ed0244b2e",
+    "loc_a_id": "efbd6454-af5e-4e95-ad7a-4eb4e39cfa07",
+    "loc_b_id": "3c3b1f41-6e18-495a-8f48-66bc6afc1f71",
+    "path_type": "STAIRS",
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b",
+    "route": null
+  },
+  {
+    "id": "d3d38a8c-39ed-4cb7-8ea4-c883d7a3c28c",
+    "loc_a_id": "196f41db-ab94-47fb-9409-ea5bceedd9ce",
+    "loc_b_id": "5c537717-c7fe-4e2a-86f3-e4b7fffc8e6c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468206,
+          -80.541775
+        ],
+        [
+          43.468511,
+          -80.541965
+        ],
+        [
+          43.468726,
+          -80.542113
+        ]
+      ]
+    }
+  },
+  {
+    "id": "d55f0f1c-3344-4d38-90ee-289d1e57ab7b",
+    "loc_a_id": "0d3ecb5c-190b-45db-8362-aaf31de953cd",
+    "loc_b_id": "f82b0a96-71d6-4b95-8954-91bedc4cf227",
+    "path_type": "STAIRS",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "route": null
+  },
+  {
+    "id": "d5836b40-7aac-4cc1-8404-ec486fdbfc8b",
+    "loc_a_id": "d1df66f8-612e-4852-904b-040eb98c8f57",
+    "loc_b_id": "f3982607-e61a-4915-a336-bc9102bc6d8e",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47146,
+          -80.537606
+        ],
+        [
+          43.471371,
+          -80.537413
+        ],
+        [
+          43.470452,
+          -80.53648
+        ]
+      ]
+    }
+  },
+  {
+    "id": "d598979b-b247-4919-9412-f8e18a42094f",
+    "loc_a_id": "2cd6243a-4aca-4c51-b093-523cded70f24",
+    "loc_b_id": "4815a259-81c2-4788-84a4-8f3f3241467e",
+    "path_type": "STAIRS",
+    "building_id": "36fea7a6-5c24-44ba-918d-46d438a1d161",
+    "route": null
+  },
+  {
+    "id": "d6fe588d-c29e-4010-a723-2ef77e2ef69f",
+    "loc_a_id": "2ccfe73e-8e4a-4254-bc99-dd610a5778b5",
+    "loc_b_id": "1ce07374-1f5b-4a1f-8d2f-f44ced3e6ab0",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468685,
+          -80.547498
+        ],
+        [
+          43.468564,
+          -80.546608
+        ],
+        [
+          43.468511,
+          -80.546313
+        ],
+        [
+          43.468437,
+          -80.546289
+        ],
+        [
+          43.468486,
+          -80.545817
+        ],
+        [
+          43.468295,
+          -80.544953
+        ],
+        [
+          43.468321,
+          -80.54472
+        ]
+      ]
+    }
+  },
+  {
+    "id": "d7772acc-97a7-47fe-9b8b-d39ea8125255",
+    "loc_a_id": "b7e10b26-27ef-4ad8-bea7-f2b6f043e88b",
+    "loc_b_id": "8313a914-061f-4844-834e-2b98272fc253",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.474742,
+          -80.541249
+        ],
+        [
+          43.47542,
+          -80.541936
+        ]
+      ]
+    }
+  },
+  {
+    "id": "d823e61c-0fdc-44bf-9be6-05f9b4fb9111",
+    "loc_a_id": "0e8eb605-50a1-4a3c-9989-94e391b854f0",
+    "loc_b_id": "1789633e-1076-4962-9a58-d1955904584a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472262,
+          -80.545275
+        ]
+      ]
+    }
+  },
+  {
+    "id": "d8e9ce0c-c9bd-43d7-bc05-b73bced6cd06",
+    "loc_a_id": "0f0a219c-25fc-4c66-91e8-148e808e7b5b",
+    "loc_b_id": "1becaf36-61a9-46be-bbb9-ba8fb9cae310",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47556,
+          -80.540584
+        ],
+        [
+          43.476124,
+          -80.540321
+        ]
+      ]
+    }
+  },
+  {
+    "id": "d8f615d4-57c2-43fd-8a61-0a7036eb94b0",
+    "loc_a_id": "839d9e4e-5260-4dde-aeaa-57b465b0d523",
+    "loc_b_id": "19fb22b8-a675-413e-8589-6d379d4c9d73",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "d97baa03-0024-447e-b57e-8210a6b370a8",
+    "loc_a_id": "196f41db-ab94-47fb-9409-ea5bceedd9ce",
+    "loc_b_id": "e3249e2c-cce0-4fce-b7be-51ebffbd5e8a",
+    "path_type": "STAIRS",
+    "building_id": "54327f84-281d-4d77-ac8c-f67b97b230cc",
+    "route": null
+  },
+  {
+    "id": "da0421ae-3ba3-401e-9926-40e48b4762ac",
+    "loc_a_id": "f82b0a96-71d6-4b95-8954-91bedc4cf227",
+    "loc_b_id": "e6488ad1-024a-4769-8a42-c57c07f34402",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472831,
+          -80.541987
+        ]
+      ]
+    }
+  },
+  {
+    "id": "da12df86-654e-4104-9297-5720c8550a35",
+    "loc_a_id": "3c3b1f41-6e18-495a-8f48-66bc6afc1f71",
+    "loc_b_id": "59b532d1-3217-4897-bfcf-f654a3cf9003",
+    "path_type": "STAIRS",
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b",
+    "route": null
+  },
+  {
+    "id": "db27a436-03ad-42e3-99f6-b214345c792b",
+    "loc_a_id": "24d7cb2a-99d7-460c-a53e-fa0866085a7f",
+    "loc_b_id": "ae450f4a-91f7-4169-ab4a-282b8bb1c9cc",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.475291,
+          -80.546911
+        ],
+        [
+          43.474773,
+          -80.546578
+        ]
+      ]
+    }
+  },
+  {
+    "id": "dc25a4bf-dd74-44d5-a67e-7a1121265b6f",
+    "loc_a_id": "b41bc82f-c46e-45f7-bdd9-8a9a7637d423",
+    "loc_b_id": "c59c607f-4ece-4b0c-8777-36e94eb81528",
+    "path_type": "STAIRS",
+    "building_id": "7720dfaf-9b0c-409d-83b6-3dc24007556d",
+    "route": null
+  },
+  {
+    "id": "dd8ae320-064b-4ca8-ad25-5064d16b1573",
+    "loc_a_id": "cc768ee0-2160-428a-80b5-5d31ccbdf9d8",
+    "loc_b_id": "6ddd9bb1-62c8-4a72-8bf4-6f3b683d3c9d",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471727,
+          -80.542992
+        ],
+        [
+          43.471881,
+          -80.543078
+        ]
+      ]
+    }
+  },
+  {
+    "id": "df45ad99-6a50-48cd-b60b-42af692624ef",
+    "loc_a_id": "22422fc7-2825-47c7-8741-41ee500b339d",
+    "loc_b_id": "8565292e-6809-4fe9-a6ec-514a18d198a4",
+    "path_type": "STAIRS",
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c",
+    "route": null
+  },
+  {
+    "id": "e0c0b5f3-4b2d-4bdb-b523-ecf89c08d8f5",
+    "loc_a_id": "bbe79807-cc40-4cb9-b074-25a86b868258",
+    "loc_b_id": "7b71e797-d312-404a-b9ee-4a7dc08afe40",
+    "path_type": "TUNNEL",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468506,
+          -80.542284
+        ],
+        [
+          43.468817,
+          -80.542499
+        ]
+      ]
+    }
+  },
+  {
+    "id": "e1ec7c11-31c4-498e-944c-f119f787243d",
+    "loc_a_id": "5ec46998-b0db-44e5-b2b1-048e577b30ff",
+    "loc_b_id": "b7e10b26-27ef-4ad8-bea7-f2b6f043e88b",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47424,
+          -80.54024
+        ],
+        [
+          43.47484,
+          -80.540659
+        ],
+        [
+          43.474734,
+          -80.541254
+        ]
+      ]
+    }
+  },
+  {
+    "id": "e2cd6fcb-cfa0-452a-9be2-8a72febcb542",
+    "loc_a_id": "0336f165-52d8-4dc9-ab0a-15d39b397fab",
+    "loc_b_id": "a204ce3f-81b6-42a6-a711-a0a2641e6215",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {}
+  },
+  {
+    "id": "e398dea0-86a0-4ae4-ab16-c5dc2a0ae324",
+    "loc_a_id": "a204ce3f-81b6-42a6-a711-a0a2641e6215",
+    "loc_b_id": "513eeece-5431-47c9-b336-269787655630",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471159,
+          -80.544484
+        ],
+        [
+          43.471248,
+          -80.544223
+        ]
+      ]
+    }
+  },
+  {
+    "id": "e4249da4-b78a-4769-8bd1-00aa375f52ac",
+    "loc_a_id": "a8699434-0768-4e1d-b382-a7274a2d77b5",
+    "loc_b_id": "5c537717-c7fe-4e2a-86f3-e4b7fffc8e6c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468527,
+          -80.542303
+        ],
+        [
+          43.468655,
+          -80.542389
+        ],
+        [
+          43.468731,
+          -80.542156
+        ]
+      ]
+    }
+  },
+  {
+    "id": "e4d38194-1924-4912-b98a-dcc7ae5f8d40",
+    "loc_a_id": "52cb8b32-6bf5-4ef3-9b83-ddb6ef36a1bc",
+    "loc_b_id": "98e8fc11-75d8-44d2-976c-ed530f4a1e0c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470076,
+          -80.540707
+        ],
+        [
+          43.470018,
+          -80.540804
+        ]
+      ]
+    }
+  },
+  {
+    "id": "e5facb51-d4ea-4a10-be59-4c4741d8e0f7",
+    "loc_a_id": "196f41db-ab94-47fb-9409-ea5bceedd9ce",
+    "loc_b_id": "1328c8fc-75d3-4e1a-bcb7-0b82ec65e619",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.467598,
+          -80.541396
+        ],
+        [
+          43.467324,
+          -80.541316
+        ],
+        [
+          43.467225,
+          -80.540908
+        ]
+      ]
+    }
+  },
+  {
+    "id": "e6fadc7d-0ece-462b-bfc7-9e11d3b9b5c6",
+    "loc_a_id": "839d9e4e-5260-4dde-aeaa-57b465b0d523",
+    "loc_b_id": "55522952-af2c-4b87-bf40-46a5e7f69c5b",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "e7f6fb12-b96c-424f-8d79-eda653c005e6",
+    "loc_a_id": "e006a795-cd11-45d5-a0ed-ea7707a20260",
+    "loc_b_id": "ab967c0b-1b96-4418-a0ef-fc9e634a07cf",
+    "path_type": "STAIRS",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "route": null
+  },
+  {
+    "id": "e905276e-eb99-44e1-be02-7f749d1356e6",
+    "loc_a_id": "ac6cdb04-f9c4-4871-be0d-10778d4c98a2",
+    "loc_b_id": "b4f233f6-aeab-429b-a905-7993489f8646",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471949,
+          -80.543422
+        ],
+        [
+          43.47199,
+          -80.543352
+        ],
+        [
+          43.472124,
+          -80.543384
+        ],
+        [
+          43.472321,
+          -80.542909
+        ]
+      ]
+    }
+  },
+  {
+    "id": "e92f2159-5654-4c60-b6f6-857d74f030b8",
+    "loc_a_id": "1d3c0511-b635-4fbf-bef1-07d4018984a7",
+    "loc_b_id": "9968f8ac-794c-4ac9-a5ba-807793522a8e",
+    "path_type": "STAIRS",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "route": null
+  },
+  {
+    "id": "ea34db99-ebc5-4268-9eaf-57c84f5eba2d",
+    "loc_a_id": "b41bc82f-c46e-45f7-bdd9-8a9a7637d423",
+    "loc_b_id": "2b95c8b3-0b56-41fc-9826-6fc74eabfb2c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468122,
+          -80.543574
+        ],
+        [
+          43.468233,
+          -80.543679
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ea9ef5f0-ec4f-49cf-acc1-dc34bcec37b0",
+    "loc_a_id": "6e393079-76ec-4624-a2d6-64569bc6f576",
+    "loc_b_id": "c52de55f-9e01-4880-b9ce-b2d061894154",
+    "path_type": "STAIRS",
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402",
+    "route": null
+  },
+  {
+    "id": "eac61770-9ffd-46c0-a3f7-6ef5d9a5b3de",
+    "loc_a_id": "839d9e4e-5260-4dde-aeaa-57b465b0d523",
+    "loc_b_id": "af11f367-da6f-4862-85a9-b345776270f6",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "ecc7f2e6-4dd7-45ea-b6f4-5d98a4c018e2",
+    "loc_a_id": "624c4b87-5edb-433b-9a4c-b012823a2acf",
+    "loc_b_id": "ac6cdb04-f9c4-4871-be0d-10778d4c98a2",
+    "path_type": "STAIRS",
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "route": null
+  },
+  {
+    "id": "ed3cc994-e497-42a0-b3af-7871289287bb",
+    "loc_a_id": "22422fc7-2825-47c7-8741-41ee500b339d",
+    "loc_b_id": "daf5f567-084d-4571-a7a3-0fc341f4939a",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471494,
+          -80.542995
+        ],
+        [
+          43.471468,
+          -80.543135
+        ],
+        [
+          43.471017,
+          -80.542864
+        ],
+        [
+          43.470715,
+          -80.542552
+        ],
+        [
+          43.470448,
+          -80.542359
+        ],
+        [
+          43.470246,
+          -80.542126
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ed865bf1-9869-4555-9698-00ffdd32452f",
+    "loc_a_id": "de6d071d-a3c4-477f-91de-658b87be0a2e",
+    "loc_b_id": "d10a27fa-7dae-492c-a3e5-9d3a25e43075",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471737,
+          -80.539935
+        ]
+      ]
+    }
+  },
+  {
+    "id": "eed03872-5f77-4e5c-b29d-47b6339ecb11",
+    "loc_a_id": "d3c764df-827a-4817-98bf-87c8bfaa6739",
+    "loc_b_id": "98e8fc11-75d8-44d2-976c-ed530f4a1e0c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47016,
+          -80.539948
+        ],
+        [
+          43.470102,
+          -80.54045
+        ],
+        [
+          43.469995,
+          -80.54083
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ef4bcf99-aec4-4848-9140-6ec272cb49f7",
+    "loc_a_id": "0d211e9a-0c81-437c-9f91-ebe082a7940c",
+    "loc_b_id": "52cb8b32-6bf5-4ef3-9b83-ddb6ef36a1bc",
+    "path_type": "STAIRS",
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2",
+    "route": null
+  },
+  {
+    "id": "f00b5a1f-3d4f-429f-8a14-ccbbc16387a4",
+    "loc_a_id": "8de34525-f478-4186-8245-074e67e8986c",
+    "loc_b_id": "65c97e8e-1572-4ef7-8a80-b4d3bd85a595",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468914,
+          -80.541077
+        ],
+        [
+          43.46921,
+          -80.54097
+        ],
+        [
+          43.469415,
+          -80.541214
+        ],
+        [
+          43.469432,
+          -80.541753
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f0b0c0eb-987f-411b-8122-4bd6af3c7768",
+    "loc_a_id": "c8852037-ecd0-4362-9f27-16146e083769",
+    "loc_b_id": "24d7cb2a-99d7-460c-a53e-fa0866085a7f",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.475383,
+          -80.546058
+        ],
+        [
+          43.475542,
+          -80.546696
+        ],
+        [
+          43.475984,
+          -80.547005
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f0b710b4-825a-44b2-8069-149a88f47835",
+    "loc_a_id": "fc9912e6-e954-4b49-97d3-5c7bddc50628",
+    "loc_b_id": "98e8fc11-75d8-44d2-976c-ed530f4a1e0c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.469784,
+          -80.540514
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f135b947-6651-4665-8c8a-9d751d1b4282",
+    "loc_a_id": "4c9023f7-b6f4-498c-b92b-b09f47a8961d",
+    "loc_b_id": "28c97fc5-6b02-4cce-b8b0-a37bdda8792c",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470481,
+          -80.543692
+        ],
+        [
+          43.470184,
+          -80.54373
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f1f6f6d9-ca30-4419-8606-4f32e80b43fc",
+    "loc_a_id": "5ec46998-b0db-44e5-b2b1-048e577b30ff",
+    "loc_b_id": "220a94f0-28cc-45d9-ad98-3498b5148349",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.474263,
+          -80.540203
+        ],
+        [
+          43.474551,
+          -80.54013
+        ],
+        [
+          43.474618,
+          -80.539951
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f29a3e5a-217a-4b6c-9e6c-382bf47c1ae8",
+    "loc_a_id": "5ec46998-b0db-44e5-b2b1-048e577b30ff",
+    "loc_b_id": "e6488ad1-024a-4769-8a42-c57c07f34402",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473786,
+          -80.54116
+        ],
+        [
+          43.473526,
+          -80.541871
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f2f87278-45b8-4204-9eb9-4ad1bae9bfcc",
+    "loc_a_id": "cf832dfd-2e24-4c93-a9a3-a69bebef3ef7",
+    "loc_b_id": "e4010128-ffb8-4d43-b4c6-cdd65e54b289",
+    "path_type": "STAIRS",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "route": null
+  },
+  {
+    "id": "f3866ac5-e642-4cc4-9041-0f216a49fdff",
+    "loc_a_id": "2f1c9c8c-7d92-48c8-bbb5-cc1ecc920dee",
+    "loc_b_id": "c48a4180-9b85-4dd6-897f-1d9e566186e0",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47309,
+          -80.545747
+        ],
+        [
+          43.473002,
+          -80.545658
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f59279b2-1e00-4e5a-8fe6-a3bd5219aa60",
+    "loc_a_id": "282d74ba-8808-46c6-8583-7edea0262316",
+    "loc_b_id": "5c537717-c7fe-4e2a-86f3-e4b7fffc8e6c",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.468786,
+          -80.542054
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f5e37083-f70d-4bad-95a8-0bab1ce62b0a",
+    "loc_a_id": "cf832dfd-2e24-4c93-a9a3-a69bebef3ef7",
+    "loc_b_id": "e78415c3-9b1f-4a5f-a2e0-d597f36a7bf3",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47197,
+          -80.540436
+        ],
+        [
+          43.472329,
+          -80.539854
+        ],
+        [
+          43.472364,
+          -80.539835
+        ],
+        [
+          43.472537,
+          -80.539902
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f6bc662f-d9c9-40b0-962a-d30bfc93abe3",
+    "loc_a_id": "d4700e8c-acfb-4cf2-8a86-32cff7635b3e",
+    "loc_b_id": "24d7cb2a-99d7-460c-a53e-fa0866085a7f",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.475494,
+          -80.548249
+        ],
+        [
+          43.475879,
+          -80.547348
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f6f66669-6840-474e-b29a-94b9050d80e0",
+    "loc_a_id": "22422fc7-2825-47c7-8741-41ee500b339d",
+    "loc_b_id": "fb7cb1f0-e8b0-47c4-b1ce-b1735ef03911",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471492,
+          -80.542998
+        ],
+        [
+          43.471455,
+          -80.543124
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f6fb4031-e74a-4db6-8e07-e61473f2a97e",
+    "loc_a_id": "a7288d61-c113-40d6-97f9-7d7e0093c264",
+    "loc_b_id": "6c748e1c-982d-4c9a-810c-3cbd22539a0b",
+    "path_type": "STAIRS",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "route": null
+  },
+  {
+    "id": "f720c0c1-de2a-4261-b795-47de08370970",
+    "loc_a_id": "e006a795-cd11-45d5-a0ed-ea7707a20260",
+    "loc_b_id": "0d3ecb5c-190b-45db-8362-aaf31de953cd",
+    "path_type": "STAIRS",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "route": null
+  },
+  {
+    "id": "f7facf0a-d76b-441c-b778-0a65cea6e752",
+    "loc_a_id": "a8be9724-08aa-44ea-b303-7952bd6d3e6d",
+    "loc_b_id": "c44854fa-9553-4fff-bffe-11c73e430487",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473051,
+          -80.539347
+        ],
+        [
+          43.473341,
+          -80.539248
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f8feff7f-ac86-4745-8be5-f29dfb57976c",
+    "loc_a_id": "d5d5ef69-3cb9-40ef-bb8e-044ef886d04d",
+    "loc_b_id": "c48a4180-9b85-4dd6-897f-1d9e566186e0",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.472467,
+          -80.547673
+        ],
+        [
+          43.472671,
+          -80.547313
+        ],
+        [
+          43.472961,
+          -80.546517
+        ],
+        [
+          43.472967,
+          -80.546273
+        ],
+        [
+          43.472883,
+          -80.545707
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f930f8f3-4241-4d18-9a81-69dd4af24280",
+    "loc_a_id": "8565292e-6809-4fe9-a6ec-514a18d198a4",
+    "loc_b_id": "6c748e1c-982d-4c9a-810c-3cbd22539a0b",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.47171,
+          -80.542982
+        ],
+        [
+          43.471893,
+          -80.543089
+        ]
+      ]
+    }
+  },
+  {
+    "id": "f99f992b-3f73-4fe1-9c13-8b3c491c397d",
+    "loc_a_id": "1483b997-642b-461c-84a6-fde1137a69a3",
+    "loc_b_id": "e4010128-ffb8-4d43-b4c6-cdd65e54b289",
+    "path_type": "STAIRS",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "route": null
+  },
+  {
+    "id": "f9dd2e8c-3918-4d34-b2fa-419079d9c294",
+    "loc_a_id": "32b8381a-eeab-48e4-916c-1adc5897c350",
+    "loc_b_id": "2cd6243a-4aca-4c51-b093-523cded70f24",
+    "path_type": "BRIDGE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.473014,
+          -80.539337
+        ],
+        [
+          43.473134,
+          -80.538937
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fa16baca-2d59-4cdf-be90-3c7d1e99910d",
+    "loc_a_id": "c52de55f-9e01-4880-b9ce-b2d061894154",
+    "loc_b_id": "d3c764df-827a-4817-98bf-87c8bfaa6739",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470182,
+          -80.53953
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fa36c653-63b3-4273-83fc-6a1d9032e688",
+    "loc_a_id": "d7a42434-8523-4e0c-985d-2e9f2b07814d",
+    "loc_b_id": "81098465-88cc-4d27-828e-86ae363400f0",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470943,
+          -80.543322
+        ],
+        [
+          43.470984,
+          -80.54314
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fa5556c8-a984-4e11-bc70-7d9624d0e5fd",
+    "loc_a_id": "4c9023f7-b6f4-498c-b92b-b09f47a8961d",
+    "loc_b_id": "00f4afe4-f0fb-4418-8fc2-e62d85bb9e93",
+    "path_type": "STAIRS",
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "route": null
+  },
+  {
+    "id": "fa7b48aa-0231-42ba-ab32-c86eff808495",
+    "loc_a_id": "1d3c0511-b635-4fbf-bef1-07d4018984a7",
+    "loc_b_id": "aa4da121-c6ff-4b00-999d-ce2e5dda4ffb",
+    "path_type": "STAIRS",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "route": null
+  },
+  {
+    "id": "fa8d6743-05d0-4796-9b94-5cb29829683f",
+    "loc_a_id": "f31aafea-44e0-407d-9f5f-74adbf462ef4",
+    "loc_b_id": "68f091c6-ca56-4ab4-929c-a56ccee5489d",
+    "path_type": "STAIRS",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "route": null
+  },
+  {
+    "id": "fbc56a76-0877-44e8-9f96-8e9c862e6805",
+    "loc_a_id": "aa4da121-c6ff-4b00-999d-ce2e5dda4ffb",
+    "loc_b_id": "9968f8ac-794c-4ac9-a5ba-807793522a8e",
+    "path_type": "STAIRS",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "route": null
+  },
+  {
+    "id": "fc8ab192-5d0c-4c9b-8d5d-7ddb775fc9a7",
+    "loc_a_id": "ac6cdb04-f9c4-4871-be0d-10778d4c98a2",
+    "loc_b_id": "fb7cb1f0-e8b0-47c4-b1ce-b1735ef03911",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.471706,
+          -80.543588
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fc9be58d-e555-4d10-962c-5453a0935c2b",
+    "loc_a_id": "faeb6ec6-0711-422e-9f6d-e7b0e50fa22b",
+    "loc_b_id": "19fb22b8-a675-413e-8589-6d379d4c9d73",
+    "path_type": "STAIRS",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "route": null
+  },
+  {
+    "id": "fcce80fd-e7d7-4b6e-a216-8cf8fb1925ff",
+    "loc_a_id": "00f4afe4-f0fb-4418-8fc2-e62d85bb9e93",
+    "loc_b_id": "4c9023f7-b6f4-498c-b92b-b09f47a8961d",
+    "path_type": "STAIRS",
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "route": null
+  },
+  {
+    "id": "fd938e1f-0097-4c97-9a1b-b900f0597e8d",
+    "loc_a_id": "f82b0a96-71d6-4b95-8954-91bedc4cf227",
+    "loc_b_id": "ab967c0b-1b96-4418-a0ef-fc9e634a07cf",
+    "path_type": "STAIRS",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "route": null
+  },
+  {
+    "id": "fdf72fb9-4740-4995-85c2-c8508e05e55f",
+    "loc_a_id": "ac6cdb04-f9c4-4871-be0d-10778d4c98a2",
+    "loc_b_id": "14e58d4e-24e6-44a5-81ed-d1933a985c18",
+    "path_type": "STAIRS",
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "route": null
+  },
+  {
+    "id": "fe0fce7f-7678-43b4-af13-48ed36a00c97",
+    "loc_a_id": "b41bc82f-c46e-45f7-bdd9-8a9a7637d423",
+    "loc_b_id": "bcaa31a3-7711-4857-9774-e6e4c37df939",
+    "path_type": "INSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.46791,
+          -80.542976
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ff2538f4-3b0c-4edc-ace7-aa3f28fbcb56",
+    "loc_a_id": "daf5f567-084d-4571-a7a3-0fc341f4939a",
+    "loc_b_id": "2f7b569e-9163-4cd1-9e05-b2a8de56fada",
+    "path_type": "OUTSIDE",
+    "building_id": null,
+    "route": {
+      "route": [
+        [
+          43.470213,
+          -80.541571
+        ]
+      ]
+    }
+  }
+]

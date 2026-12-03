@@ -11,11 +11,18 @@ final class MapSelectBuilding extends MapEvent {
   MapSelectBuilding(this.building);
 }
 
+final class MapRecalculateRoute extends MapEvent {
+  final Weather weather;
+
+  MapRecalculateRoute(this.weather);
+}
+
 final class _MapFindRoute extends MapEvent {
   final Building start;
   final Building end;
+  final Weather weather;
 
-  _MapFindRoute(this.start, this.end);
+  _MapFindRoute(this.start, this.end, this.weather);
 }
 
 final class UpdateMapCameraState extends MapEvent {

@@ -1,40 +1,65 @@
-import 'dart:convert';
+import 'package:flutter/foundation.dart' show immutable;
 
-import 'package:drift/drift.dart';
-import 'package:watmap/backend/model/models.dart';
+@immutable
+class Building {
+  final String id;
+  final String name;
+  final String fullName;
+  final double lat;
+  final double lng;
+  final int mainFloor;
+  final String? description;
+  final Map<String, dynamic>? otherInfo;
 
-@DataClassName('Building')
-class Buildings extends Table {
-  /// Unique id of the Building
-  TextColumn get id => text()();
+  const Building({
+    required this.id,
+    required this.name,
+    required this.fullName,
+    required this.lat,
+    required this.lng,
+    required this.mainFloor,
+    this.description,
+    this.otherInfo,
+  });
 
-  /// Name of the building
-  TextColumn get name => text()();
-  TextColumn get fullName => text()();
+  factory Building.fromJson(Map<String, dynamic> json) {
+    final otherInfo = json['other_info'];
+    return Building(
+      id: json['id'] as String,
+      name: json['name'] as String,
+      fullName: json['full_name'] as String,
+      lat: (json['lat'] as num).toDouble(),
+      lng: (json['lng'] as num).toDouble(),
+      mainFloor: (json['main_floor'] as num).toInt(),
+      description: json['description'] as String?,
+      otherInfo:
+          otherInfo is Map<String, dynamic>
+              ? Map<String, dynamic>.unmodifiable(otherInfo)
+              : null,
+    );
+  }
 
-  /// Position of the building
-  RealColumn get lat => real()();
-  RealColumn get lng => real()();
+  Map<String, dynamic> toJson() {
+    return {
+      'id': id,
+      'name': name,
+      'full_name': fullName,
+      'lat': lat,
+      'lng': lng,
+      'main_floor': mainFloor,
+      'description': description,
+      'other_info': otherInfo,
+    };
+  }
 
-  /// Floor info
-  IntColumn get mainFloor => integer()();
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is Building && runtimeType == other.runtimeType && id == other.id;
 
-  /// other Info
-  TextColumn get description => text().nullable()();
-  TextColumn get otherInfo => text().map(const JsonConverter()).nullable()();
+  @override
+  int get hashCode => id.hashCode;
+
+  @override
+  String toString() => 'Building($name, id: $id)';
 }
-
-Building buildingFromJsonWithSnakeCase(Map<String, dynamic> json) {
-  return Building(
-    id: json['id'] as String,
-    name: json['name'] as String,
-    fullName: json['full_name'] as String,
-    lat: json['lat'] as double,
-    lng: json['lng'] as double,
-    mainFloor: json['main_floor'] as int,
-    description: json['description'] as String?,
-    otherInfo: json['other_info'] as Map<String, dynamic>?
-  );
-}
-
-
