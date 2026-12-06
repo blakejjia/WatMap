@@ -235,6 +235,13 @@ _pathSpec(String pathType, ColorScheme colorScheme) {
       containerColor: colorScheme.secondaryContainer,
       onContainerColor: colorScheme.onSecondaryContainer,
     ),
+    PATH_ELEVATOR => (
+      icon: Icons.elevator_outlined,
+      badgeLabel: 'Elevator',
+      instruction: 'Take the elevator to change floors',
+      containerColor: colorScheme.secondaryContainer,
+      onContainerColor: colorScheme.onSecondaryContainer,
+    ),
     PATH_TUNNEL => (
       icon: Icons.subway_outlined,
       badgeLabel: 'Tunnel',

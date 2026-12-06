@@ -17,14 +17,18 @@ from typing import Any
 PATH_OUTSIDE = "OUTSIDE"
 PATH_INSIDE = "INSIDE"
 PATH_STAIRS = "STAIRS"
+PATH_ELEVATOR = "ELEVATOR"
 PATH_TUNNEL = "TUNNEL"
 PATH_BRIDGE = "BRIDGE"
 PATH_BRIEFLY_OUTSIDE = "BRIEFLY_OUTSIDE"
+
+VERTICAL_PATH_TYPES = (PATH_STAIRS, PATH_ELEVATOR)
 
 PATH_TYPES = (
     PATH_OUTSIDE,
     PATH_INSIDE,
     PATH_STAIRS,
+    PATH_ELEVATOR,
     PATH_TUNNEL,
     PATH_BRIDGE,
     PATH_BRIEFLY_OUTSIDE,
@@ -32,10 +36,44 @@ PATH_TYPES = (
 
 # Exact constants from lib/frontend/app_strings.dart
 STAIRS_COST = 30.0
+ELEVATOR_COST = 25.0
 OUTSIDE_COST_MULTIPLIER = 4.0
 WALK_SPEED = 1.5  # meters per second
 EARTH_RADIUS_M = 6371000.0
 HUB_PROXIMITY_METERS = 5.0
+
+
+def compute_floor_plan_bounds(
+    top_left: list[float],
+    bottom_left: list[float],
+    bottom_right: list[float],
+) -> dict[str, float]:
+    """Compute bounding box across all 4 affine corners matching RotatedOverlayImage."""
+    tr_lat = float(top_left[0]) - float(bottom_left[0]) + float(bottom_right[0])
+    tr_lng = float(top_left[1]) - float(bottom_left[1]) + float(bottom_right[1])
+    lats = [float(top_left[0]), float(bottom_left[0]), float(bottom_right[0]), tr_lat]
+    lngs = [float(top_left[1]), float(bottom_left[1]), float(bottom_right[1]), tr_lng]
+    return {
+        "north": round(max(lats), 7),
+        "south": round(min(lats), 7),
+        "east": round(max(lngs), 7),
+        "west": round(min(lngs), 7),
+    }
+
+
+def pixel_to_latlng(plan: dict[str, Any], x: float, y: float) -> list[float]:
+    """Convert pixel coordinates (x, y) in a calibrated FloorPlan to [lat, lng]."""
+    corners = plan["corners"]
+    tl = corners["top_left"]
+    bl = corners["bottom_left"]
+    br = corners["bottom_right"]
+    w = float(plan["image_width"])
+    h = float(plan["image_height"])
+    s = float(x) / w if w > 0 else 0.0
+    t = float(y) / h if h > 0 else 0.0
+    lat = float(tl[0]) + s * (float(br[0]) - float(bl[0])) + t * (float(bl[0]) - float(tl[0]))
+    lng = float(tl[1]) + s * (float(br[1]) - float(bl[1])) + t * (float(bl[1]) - float(tl[1]))
+    return [round(lat, 7), round(lng, 7)]
 
 
 def _default_data_dir() -> Path:
@@ -229,9 +267,15 @@ class MapStudioStore:
         self.buildings: list[dict[str, Any]] = []
         self.locations: list[dict[str, Any]] = []
         self.paths: list[dict[str, Any]] = []
-        self._undo_stack: deque[tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]] = deque(
-            maxlen=30
-        )
+        self.floor_plans: list[dict[str, Any]] = []
+        self._undo_stack: deque[
+            tuple[
+                list[dict[str, Any]],
+                list[dict[str, Any]],
+                list[dict[str, Any]],
+                list[dict[str, Any]],
+            ]
+        ] = deque(maxlen=30)
         self._file_sigs: dict[str, tuple[int, int]] = {}
         self.revision = 0
         self.load()
@@ -248,11 +292,20 @@ class MapStudioStore:
     def paths_file(self) -> Path:
         return self.data_dir / "paths.json"
 
+    @property
+    def floor_plans_file(self) -> Path:
+        return self.data_dir / "floor_plans.json"
+
     def _current_sigs(self) -> dict[str, tuple[int, int]]:
         sigs: dict[str, tuple[int, int]] = {}
         for p in (self.buildings_file, self.locations_file, self.paths_file):
             st = p.stat()
             sigs[p.name] = (st.st_mtime_ns, st.st_size)
+        if self.floor_plans_file.exists():
+            st = self.floor_plans_file.stat()
+            sigs[self.floor_plans_file.name] = (st.st_mtime_ns, st.st_size)
+        else:
+            sigs[self.floor_plans_file.name] = (0, 0)
         return sigs
 
     def load(self) -> None:
@@ -260,6 +313,11 @@ class MapStudioStore:
             self.buildings = json.loads(self.buildings_file.read_text(encoding="utf-8"))
             self.locations = json.loads(self.locations_file.read_text(encoding="utf-8"))
             self.paths = json.loads(self.paths_file.read_text(encoding="utf-8"))
+            self.floor_plans = (
+                json.loads(self.floor_plans_file.read_text(encoding="utf-8"))
+                if self.floor_plans_file.exists()
+                else []
+            )
             self._file_sigs = self._current_sigs()
             self.revision += 1
 
@@ -271,6 +329,11 @@ class MapStudioStore:
                     self.buildings = json.loads(self.buildings_file.read_text(encoding="utf-8"))
                     self.locations = json.loads(self.locations_file.read_text(encoding="utf-8"))
                     self.paths = json.loads(self.paths_file.read_text(encoding="utf-8"))
+                    self.floor_plans = (
+                        json.loads(self.floor_plans_file.read_text(encoding="utf-8"))
+                        if self.floor_plans_file.exists()
+                        else []
+                    )
                     self._file_sigs = sigs
                     self.revision += 1
                     return True
@@ -284,6 +347,7 @@ class MapStudioStore:
                 copy.deepcopy(self.buildings),
                 copy.deepcopy(self.locations),
                 copy.deepcopy(self.paths),
+                copy.deepcopy(self.floor_plans),
             )
         )
 
@@ -291,12 +355,17 @@ class MapStudioStore:
         self.buildings.sort(key=lambda item: item["name"])
         self.locations.sort(key=lambda item: item["name"])
         self.paths.sort(key=lambda item: item["id"])
+        self.floor_plans.sort(key=lambda item: (item["building_name"], int(item["floor"])))
 
-        for target, payload in (
+        targets: list[tuple[Path, Any]] = [
             (self.buildings_file, self.buildings),
             (self.locations_file, self.locations),
             (self.paths_file, self.paths),
-        ):
+        ]
+        if self.floor_plans or self.floor_plans_file.exists():
+            targets.append((self.floor_plans_file, self.floor_plans))
+
+        for target, payload in targets:
             text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
             if target.exists():
                 try:
@@ -322,10 +391,11 @@ class MapStudioStore:
         with self._lock:
             if not self._undo_stack:
                 raise ValueError("Nothing to undo.")
-            b, l, p = self._undo_stack.pop()
+            b, l, p, fp = self._undo_stack.pop()
             self.buildings = b
             self.locations = l
             self.paths = p
+            self.floor_plans = fp
             self._save()
             return {
                 "undone": True,
@@ -395,7 +465,7 @@ class MapStudioStore:
     def _path_points(
         self, path: dict[str, Any], loc_a: dict[str, Any], loc_b: dict[str, Any], reverse: bool = False
     ) -> list[list[float]]:
-        if path["path_type"] == PATH_STAIRS:
+        if path["path_type"] in VERTICAL_PATH_TYPES:
             return []
         wps = self._path_waypoints(path, reverse=reverse)
         return [[loc_a["lat"], loc_a["lng"]], *wps, [loc_b["lat"], loc_b["lng"]]]
@@ -405,13 +475,15 @@ class MapStudioStore:
     ) -> float:
         if path["path_type"] == PATH_STAIRS:
             return abs(int(loc_a.get("floor", 0)) - int(loc_b.get("floor", 0))) * STAIRS_COST
+        if path["path_type"] == PATH_ELEVATOR:
+            return abs(int(loc_a.get("floor", 0)) - int(loc_b.get("floor", 0))) * ELEVATOR_COST
         dist = self._path_meters(path, loc_a, loc_b)
         return dist * _type_multiplier(path["path_type"], weather)
 
     def _path_meters(
         self, path: dict[str, Any], loc_a: dict[str, Any], loc_b: dict[str, Any]
     ) -> float:
-        if path["path_type"] == PATH_STAIRS:
+        if path["path_type"] in VERTICAL_PATH_TYPES:
             return 0.0
         pts = self._path_points(path, loc_a, loc_b)
         total = 0.0
@@ -424,7 +496,10 @@ class MapStudioStore:
     ) -> float:
         if path["path_type"] == PATH_STAIRS:
             diff = abs(int(loc_a.get("floor", 0)) - int(loc_b.get("floor", 0)))
-            return 50.0 + (diff - 1) * 30.0
+            return 50.0 + max(0, diff - 1) * 30.0
+        if path["path_type"] == PATH_ELEVATOR:
+            diff = abs(int(loc_a.get("floor", 0)) - int(loc_b.get("floor", 0)))
+            return 40.0 + max(0, diff - 1) * 15.0
         return self._path_meters(path, loc_a, loc_b) / WALK_SPEED
 
     @staticmethod
@@ -457,8 +532,12 @@ class MapStudioStore:
     def _format_step_text(path_type: str, loc_b: dict[str, Any]) -> tuple[str, str, bool]:
         """Format a single destination step, handling null-building outdoor nodes gracefully."""
         name_short = loc_b["name"].split("-")[0] if loc_b.get("building_id") else loc_b["name"]
+        if loc_b.get("room_code"):
+            name_short = f"{name_short} {loc_b['room_code']}"
         if path_type == PATH_STAIRS:
             return ("climb to", f"{name_short} (floor {loc_b.get('floor', 0)})", False)
+        if path_type == PATH_ELEVATOR:
+            return ("Take elevator to", f"{name_short} (floor {loc_b.get('floor', 0)})", False)
         if path_type == PATH_BRIDGE:
             return ("Take bridge to", name_short, False)
         if path_type == PATH_TUNNEL:
@@ -475,6 +554,8 @@ class MapStudioStore:
         bid = loc.get("building_id")
         if not bid or bid not in b_by_id:
             return False
+        if loc.get("kind") == "hub":
+            return True
         b = b_by_id[bid]
         return haversine_meters(loc["lat"], loc["lng"], b["lat"], b["lng"]) <= HUB_PROXIMITY_METERS
 
@@ -489,6 +570,7 @@ class MapStudioStore:
                 "buildings_count": len(self.buildings),
                 "locations_count": len(self.locations),
                 "paths_count": len(self.paths),
+                "floor_plans_count": len(self.floor_plans),
                 "null_building_locations_count": null_loc_count,
                 "path_type_counts": dict(sorted(type_counts.items())),
             }
@@ -500,6 +582,7 @@ class MapStudioStore:
                 "buildings": self.buildings,
                 "locations": self.locations,
                 "paths": self.paths,
+                "floor_plans": self.floor_plans,
                 "diagnostics": self.run_diagnostics(),
             }
 
@@ -766,9 +849,13 @@ class MapStudioStore:
                 {
                     "prefix": "Start at",
                     "highlight": (
-                        f"{first_loc['name'].split('-')[0]}(floor {first_loc.get('floor', 0)})"
-                        if first_loc.get("building_id")
-                        else first_loc["name"]
+                        f"{first_loc['name'].split('-')[0]} {first_loc['room_code']} (floor {first_loc.get('floor', 0)})"
+                        if first_loc.get("building_id") and first_loc.get("room_code")
+                        else (
+                            f"{first_loc['name'].split('-')[0]}(floor {first_loc.get('floor', 0)})"
+                            if first_loc.get("building_id")
+                            else first_loc["name"]
+                        )
                     ),
                     "path_type": None,
                     "is_start": True,
@@ -806,7 +893,7 @@ class MapStudioStore:
             seconds = self._path_seconds(path_obj, la, lb)
             total_meters += meters
             total_seconds += seconds
-            if ptype == PATH_STAIRS:
+            if ptype in VERTICAL_PATH_TYPES:
                 stairs_count += 1
             if ptype in (PATH_BRIDGE, PATH_TUNNEL):
                 bridge_tunnel_count += 1
@@ -948,11 +1035,11 @@ class MapStudioStore:
                         break
                 has_adj_stairs = (
                     ci > 0
-                    and chain[ci - 1][2]["path_type"] == PATH_STAIRS
+                    and chain[ci - 1][2]["path_type"] in VERTICAL_PATH_TYPES
                     and l_by_id[chain[ci - 1][1]].get("building_id") == same_bid
                 ) or (
                     cj + 1 < len(chain)
-                    and chain[cj + 1][2]["path_type"] == PATH_STAIRS
+                    and chain[cj + 1][2]["path_type"] in VERTICAL_PATH_TYPES
                     and l_by_id[chain[cj + 1][0]].get("building_id") == same_bid
                 )
                 if same_bid not in (start_bid, end_bid) and not has_adj_stairs:
@@ -1008,9 +1095,13 @@ class MapStudioStore:
                 {
                     "prefix": "Arrive at",
                     "highlight": (
-                        f"{last_loc['name'].split('-')[0]}(floor {last_loc.get('floor', 0)})"
-                        if last_loc.get("building_id")
-                        else last_loc["name"]
+                        f"{last_loc['name'].split('-')[0]} {last_loc['room_code']} (floor {last_loc.get('floor', 0)})"
+                        if last_loc.get("building_id") and last_loc.get("room_code")
+                        else (
+                            f"{last_loc['name'].split('-')[0]}(floor {last_loc.get('floor', 0)})"
+                            if last_loc.get("building_id")
+                            else last_loc["name"]
+                        )
                     ),
                     "path_type": None,
                     "is_start": False,
@@ -1085,10 +1176,10 @@ class MapStudioStore:
                     ],
                 }
 
-            # Strip any accidental leading/trailing STAIRS
-            while chain and chain[0][2]["path_type"] == PATH_STAIRS:
+            # Strip any accidental leading/trailing STAIRS/ELEVATOR when routing building-to-building
+            while chain and chain[0][2]["path_type"] in VERTICAL_PATH_TYPES:
                 chain.pop(0)
-            while chain and chain[-1][2]["path_type"] == PATH_STAIRS:
+            while chain and chain[-1][2]["path_type"] in VERTICAL_PATH_TYPES:
                 chain.pop()
 
             return self._build_route_result(
@@ -1098,6 +1189,74 @@ class MapStudioStore:
                 end_building=b_end,
                 start_location=l_by_id[sid],
                 end_location=l_by_id[gid],
+            )
+
+    def find_route_locations(
+        self, start_location_id: str, end_location_id: str, weather: str = "snowy"
+    ) -> dict[str, Any]:
+        """Exact A* route between two specific Location nodes (preserving start/end floor stairs/elevators)."""
+        with self._lock:
+            if weather not in ("snowy", "sunny"):
+                raise ValueError("weather must be 'snowy' or 'sunny'")
+            b_by_id, l_by_id, _ = self._indexes()
+            if start_location_id not in l_by_id:
+                raise ValueError(f"Unknown start_location_id: {start_location_id}")
+            if end_location_id not in l_by_id:
+                raise ValueError(f"Unknown end_location_id: {end_location_id}")
+
+            loc_s = l_by_id[start_location_id]
+            loc_e = l_by_id[end_location_id]
+            b_start = b_by_id.get(loc_s.get("building_id") or "") or {
+                "id": "__loc_start__",
+                "name": loc_s["name"],
+                "full_name": loc_s["name"],
+            }
+            b_end = b_by_id.get(loc_e.get("building_id") or "") or {
+                "id": "__loc_end__",
+                "name": loc_e["name"],
+                "full_name": loc_e["name"],
+            }
+
+            if start_location_id == end_location_id:
+                return self._build_route_result(
+                    [],
+                    weather,
+                    start_building=b_start,
+                    end_building=b_end,
+                    start_location=loc_s,
+                    end_location=loc_e,
+                )
+
+            sid, gid, chain = self._a_star_multi(
+                {start_location_id: 0.0}, {end_location_id: 0.0}, weather
+            )
+            if sid is None or gid is None:
+                return {
+                    "found": False,
+                    "start_building": b_start,
+                    "end_building": b_end,
+                    "start_location": loc_s,
+                    "end_location": loc_e,
+                    "weather": weather,
+                    "segments": [],
+                    "steps": [],
+                    "route_issues": [
+                        {
+                            "code": "NO_ROUTE",
+                            "severity": "error",
+                            "title": f"No route found from {loc_s['name']} to {loc_e['name']}",
+                            "detail": "Graph has no connected path between these locations.",
+                        }
+                    ],
+                }
+
+            return self._build_route_result(
+                chain,
+                weather,
+                start_building=b_start,
+                end_building=b_end,
+                start_location=loc_s,
+                end_location=loc_e,
             )
 
     def _snap_point_to_graph(
@@ -1119,7 +1278,7 @@ class MapStudioStore:
         pool = outdoor_edges or [
             p
             for p in self.paths
-            if p.get("path_type") != PATH_STAIRS
+            if p.get("path_type") not in VERTICAL_PATH_TYPES
             and p["loc_a_id"] in l_by_id
             and p["loc_b_id"] in l_by_id
         ]
@@ -1496,9 +1655,20 @@ class MapStudioStore:
                 meters = self._path_meters(p, la, lb)
                 straight = haversine_meters(la["lat"], la["lng"], lb["lat"], lb["lng"])
 
-                if ptype not in (PATH_STAIRS, PATH_OUTSIDE):
+                if ptype not in (*VERTICAL_PATH_TYPES, PATH_OUTSIDE):
                     indoor_adj[la["id"]].add(lb["id"])
                     indoor_adj[lb["id"]].add(la["id"])
+
+                if ptype in VERTICAL_PATH_TYPES and int(la.get("floor", 0)) == int(lb.get("floor", 0)):
+                    add_issue(
+                        "warning",
+                        "VERTICAL_SAME_FLOOR",
+                        f"{ptype} connects same floor F{la.get('floor', 0)} ({la['name']} ↔ {lb['name']})",
+                        "Vertical connectors should connect different floors.",
+                        "path",
+                        pid,
+                        [la["lat"], la["lng"]],
+                    )
 
                 if ptype in (PATH_BRIDGE, PATH_TUNNEL):
                     a_hub = self._is_building_hub(la, b_by_id)
@@ -1524,7 +1694,7 @@ class MapStudioStore:
                             mid,
                         )
 
-                if ptype != PATH_STAIRS and (la.get("building_id") is None or lb.get("building_id") is None):
+                if ptype not in VERTICAL_PATH_TYPES and (la.get("building_id") is None or lb.get("building_id") is None):
                     is_jct = la["name"].startswith(("TUNNEL_JCT_", "BRIDGE_JCT_")) or lb["name"].startswith(
                         ("TUNNEL_JCT_", "BRIDGE_JCT_")
                     )
@@ -1540,7 +1710,7 @@ class MapStudioStore:
                         )
 
                 wps = self._path_waypoints(p)
-                if ptype != PATH_STAIRS and meters > 80.0 and len(wps) == 0:
+                if ptype not in VERTICAL_PATH_TYPES and meters > 80.0 and len(wps) == 0:
                     add_issue(
                         "info",
                         "MISSING_WAYPOINTS",
@@ -1565,6 +1735,45 @@ class MapStudioStore:
                         first["id"],
                         [la["lat"], la["lng"]],
                     )
+
+            # 3. Indoor node connectivity & floorplan bounds check
+            fp_by_bldg_floor = {
+                (fp["building_id"], int(fp["floor"])): fp for fp in self.floor_plans
+            }
+            if self.buildings:
+                for loc in self.locations:
+                    kind = loc.get("kind")
+                    if kind in ("corridor", "room", "stairs", "elevator", "entrance", "portal", "washroom"):
+                        if root_loc and loc["id"] not in reachable:
+                            add_issue(
+                                "error",
+                                "INDOOR_DISCONNECTED_NODE",
+                                f"Disconnected indoor {kind}: {loc['name']} (F{loc.get('floor', 0)})",
+                                "Indoor node cannot reach main campus graph.",
+                                "location",
+                                loc["id"],
+                                [loc["lat"], loc["lng"]],
+                            )
+                    if kind is not None and loc.get("building_id"):
+                        fp = fp_by_bldg_floor.get((loc["building_id"], int(loc.get("floor", 0))))
+                        if fp is not None:
+                            bnds = fp["bounds"]
+                            pad_deg = 0.00022
+                            if (
+                                loc["lat"] < bnds["south"] - pad_deg
+                                or loc["lat"] > bnds["north"] + pad_deg
+                                or loc["lng"] < bnds["west"] - pad_deg
+                                or loc["lng"] > bnds["east"] + pad_deg
+                            ):
+                                add_issue(
+                                    "warning",
+                                    "INDOOR_NODE_OUTSIDE_FLOORPLAN",
+                                    f"{loc['name']} is outside {fp['building_name']} {fp['floor_label']} bounds",
+                                    "Node coordinates lie >20m outside calibrated floor plan bounds.",
+                                    "location",
+                                    loc["id"],
+                                    [loc["lat"], loc["lng"]],
+                                )
 
             sev_rank = {"error": 0, "warning": 1, "info": 2}
             issues.sort(key=lambda item: (sev_rank.get(item["severity"], 9), item["code"], item["title"]))
@@ -1596,6 +1805,8 @@ class MapStudioStore:
         floor: int = 1,
         building: str | None = None,
         location_id: str | None = None,
+        kind: str | None = None,
+        room_code: str | None = None,
     ) -> dict[str, Any]:
         with self._lock:
             clean_name = name.strip()
@@ -1618,6 +1829,10 @@ class MapStudioStore:
                 "floor": int(floor),
                 "building_id": b_obj["id"] if b_obj else None,
             }
+            if kind is not None and str(kind).strip():
+                record["kind"] = str(kind).strip()
+            if room_code is not None and str(room_code).strip():
+                record["room_code"] = str(room_code).strip()
             self.locations.append(record)
             self._save()
             return copy.deepcopy(record)
@@ -1631,6 +1846,8 @@ class MapStudioStore:
         lng: float | None = None,
         floor: int | None = None,
         building: str | None = ...,  # type: ignore[assignment]
+        kind: str | None = ...,  # type: ignore[assignment]
+        room_code: str | None = ...,  # type: ignore[assignment]
     ) -> dict[str, Any]:
         with self._lock:
             idx = next((i for i, l in enumerate(self.locations) if l["id"] == location_id), None)
@@ -1651,6 +1868,16 @@ class MapStudioStore:
             if building is not ...:
                 b_obj = self._resolve_building(building)
                 cur["building_id"] = b_obj["id"] if b_obj else None
+            if kind is not ...:
+                if kind is None or str(kind).strip() == "":
+                    cur.pop("kind", None)
+                else:
+                    cur["kind"] = str(kind).strip()
+            if room_code is not ...:
+                if room_code is None or str(room_code).strip() == "":
+                    cur.pop("room_code", None)
+                else:
+                    cur["room_code"] = str(room_code).strip()
 
             self._push_undo()
             self.locations[idx] = cur
@@ -1704,7 +1931,7 @@ class MapStudioStore:
                 raise ValueError(f"Duplicate path id: {pid}")
 
             route_val: dict[str, Any] | None = None
-            if path_type != PATH_STAIRS and waypoints:
+            if path_type not in VERTICAL_PATH_TYPES and waypoints:
                 clean_wps = [[round(float(pt[0]), 7), round(float(pt[1]), 7)] for pt in waypoints]
                 if clean_wps:
                     route_val = {"route": clean_wps}
@@ -1757,7 +1984,7 @@ class MapStudioStore:
                 b_obj = self._resolve_building(building)
                 cur["building_id"] = b_obj["id"] if b_obj else None
             if waypoints is not ...:
-                if cur["path_type"] == PATH_STAIRS or not waypoints:
+                if cur["path_type"] in VERTICAL_PATH_TYPES or not waypoints:
                     cur["route"] = None
                 else:
                     clean_wps = [
@@ -1795,8 +2022,8 @@ class MapStudioStore:
             if idx is None:
                 raise ValueError(f"Unknown path_id: {path_id}")
             orig = self.paths[idx]
-            if orig["path_type"] == PATH_STAIRS:
-                raise ValueError("Cannot split a STAIRS path.")
+            if orig["path_type"] in VERTICAL_PATH_TYPES:
+                raise ValueError("Cannot split a STAIRS/ELEVATOR path.")
             if not split_points or len(split_points) > 2:
                 raise ValueError("split_points must contain 1 or 2 [lat, lng] coordinates.")
             if len(segment_types) != len(split_points) + 1:
@@ -1804,7 +2031,7 @@ class MapStudioStore:
                     f"segment_types must have length {len(split_points) + 1} (got {len(segment_types)})."
                 )
             for st in segment_types:
-                if st not in PATH_TYPES or st == PATH_STAIRS:
+                if st not in PATH_TYPES or st in VERTICAL_PATH_TYPES:
                     raise ValueError(f"Invalid split segment_type: {st!r}")
 
             b_by_id, l_by_id, _ = self._indexes()
@@ -1968,3 +2195,472 @@ class MapStudioStore:
                 "deleted_location_ids": sorted(loc_ids),
                 "deleted_path_ids": sorted(p["id"] for p in attached_paths),
             }
+
+    # --- Floor Plans & Indoor Graph Tools ---
+
+    def list_floor_plans(self, building: str | None = None) -> list[dict[str, Any]]:
+        with self._lock:
+            if building is not None and building.strip() != "":
+                b_obj = self._resolve_building(building)
+                bid = b_obj["id"] if b_obj else None
+                return [copy.deepcopy(fp) for fp in self.floor_plans if fp["building_id"] == bid]
+            return copy.deepcopy(self.floor_plans)
+
+    def upsert_floor_plan(
+        self,
+        building: str,
+        floor: int,
+        floor_label: str,
+        image_asset: str,
+        image_width: int,
+        image_height: int,
+        top_left: list[float],
+        bottom_left: list[float],
+        bottom_right: list[float],
+        plan_id: str | None = None,
+    ) -> dict[str, Any]:
+        with self._lock:
+            b_obj = self._resolve_building(building)
+            if not b_obj:
+                raise ValueError("Building is required.")
+            floor_i = int(floor)
+            tl = [round(float(top_left[0]), 7), round(float(top_left[1]), 7)]
+            bl = [round(float(bottom_left[0]), 7), round(float(bottom_left[1]), 7)]
+            br = [round(float(bottom_right[0]), 7), round(float(bottom_right[1]), 7)]
+            pid = (plan_id or f"{b_obj['name']}-F{floor_i}").strip()
+            record = {
+                "id": pid,
+                "building_id": b_obj["id"],
+                "building_name": b_obj["name"],
+                "floor": floor_i,
+                "floor_label": floor_label.strip() or f"{floor_i}F",
+                "image_asset": image_asset.strip(),
+                "image_width": int(image_width),
+                "image_height": int(image_height),
+                "corners": {
+                    "top_left": tl,
+                    "bottom_left": bl,
+                    "bottom_right": br,
+                },
+                "bounds": compute_floor_plan_bounds(tl, bl, br),
+            }
+            self._push_undo()
+            idx = next(
+                (
+                    i
+                    for i, fp in enumerate(self.floor_plans)
+                    if fp["id"] == pid
+                    or (fp["building_id"] == b_obj["id"] and int(fp["floor"]) == floor_i)
+                ),
+                None,
+            )
+            if idx is not None:
+                self.floor_plans[idx] = record
+            else:
+                self.floor_plans.append(record)
+            self._save()
+            return copy.deepcopy(record)
+
+    def delete_floor_plan(self, plan_id: str) -> dict[str, Any]:
+        with self._lock:
+            idx = next((i for i, fp in enumerate(self.floor_plans) if fp["id"] == plan_id), None)
+            if idx is None:
+                raise ValueError(f"Unknown floor plan id: {plan_id}")
+            self._push_undo()
+            removed = self.floor_plans.pop(idx)
+            self._save()
+            return {"deleted_floor_plan": removed}
+
+    def convert_pixel_to_latlng(
+        self, building: str, floor: int, points: list[list[float]]
+    ) -> list[list[float]]:
+        with self._lock:
+            b_obj = self._resolve_building(building)
+            if not b_obj:
+                raise ValueError("Building is required.")
+            fp = next(
+                (
+                    f
+                    for f in self.floor_plans
+                    if f["building_id"] == b_obj["id"] and int(f["floor"]) == int(floor)
+                ),
+                None,
+            )
+            if fp is None:
+                raise ValueError(f"No calibrated floor plan for {b_obj['name']} floor {floor}.")
+            return [pixel_to_latlng(fp, float(pt[0]), float(pt[1])) for pt in points]
+
+    def inspect_building_connections(self, building: str) -> dict[str, Any]:
+        with self._lock:
+            b_obj = self._resolve_building(building)
+            if not b_obj:
+                raise ValueError("Building is required.")
+            b_by_id, l_by_id, _ = self._indexes()
+            bid = b_obj["id"]
+            b_locs = [l for l in self.locations if l.get("building_id") == bid]
+            b_loc_ids = {l["id"] for l in b_locs}
+            fps = [fp for fp in self.floor_plans if fp["building_id"] == bid]
+
+            external_paths: list[dict[str, Any]] = []
+            internal_paths: list[dict[str, Any]] = []
+            for p in self.paths:
+                in_a = p["loc_a_id"] in b_loc_ids
+                in_b = p["loc_b_id"] in b_loc_ids
+                if not in_a and not in_b and p.get("building_id") != bid:
+                    continue
+                la = l_by_id.get(p["loc_a_id"])
+                lb = l_by_id.get(p["loc_b_id"])
+                info = {
+                    "id": p["id"],
+                    "path_type": p["path_type"],
+                    "building_id": p.get("building_id"),
+                    "loc_a_id": p["loc_a_id"],
+                    "loc_b_id": p["loc_b_id"],
+                    "loc_a_name": la["name"] if la else None,
+                    "loc_b_name": lb["name"] if lb else None,
+                    "loc_a_floor": la.get("floor") if la else None,
+                    "loc_b_floor": lb.get("floor") if lb else None,
+                    "loc_a_building": b_by_id[la["building_id"]]["name"]
+                    if la and la.get("building_id") in b_by_id
+                    else None,
+                    "loc_b_building": b_by_id[lb["building_id"]]["name"]
+                    if lb and lb.get("building_id") in b_by_id
+                    else None,
+                    "waypoints": self._path_waypoints(p),
+                    "meters": round(self._path_meters(p, la, lb), 2) if (la and lb) else 0.0,
+                }
+                if in_a and in_b:
+                    internal_paths.append(info)
+                else:
+                    external_paths.append(info)
+
+            return {
+                "building": copy.deepcopy(b_obj),
+                "floor_plans": copy.deepcopy(fps),
+                "locations": copy.deepcopy(b_locs),
+                "external_paths": external_paths,
+                "internal_paths": internal_paths,
+            }
+
+    def bulk_upsert_indoor_graph(
+        self,
+        building: str,
+        locations: list[dict[str, Any]] | None = None,
+        paths: list[dict[str, Any]] | None = None,
+        remove_location_ids: list[str] | None = None,
+        remove_path_ids: list[str] | None = None,
+        auto_snap_rooms: bool = True,
+    ) -> dict[str, Any]:
+        """Atomically create/update indoor locations (by lat/lng or pixel px/py) and paths for a building."""
+        with self._lock:
+            b_obj = self._resolve_building(building)
+            if not b_obj:
+                raise ValueError("Building is required.")
+            bid = b_obj["id"]
+            fp_by_floor = {
+                int(fp["floor"]): fp for fp in self.floor_plans if fp["building_id"] == bid
+            }
+
+            self._push_undo()
+            try:
+                loc_by_id = {l["id"]: l for l in self.locations}
+                loc_by_b_name = {
+                    l["name"]: l for l in self.locations if l.get("building_id") == bid
+                }
+                loc_by_any_name = {l["name"]: l for l in self.locations}
+                alias_map: dict[str, str] = {}
+
+                # 1. Removals first (so replacement edges/nodes are clean)
+                removed_path_set = set(remove_path_ids or ())
+                removed_loc_set = set(remove_location_ids or ())
+                if removed_loc_set:
+                    self.locations = [l for l in self.locations if l["id"] not in removed_loc_set]
+                    self.paths = [
+                        p
+                        for p in self.paths
+                        if p["loc_a_id"] not in removed_loc_set
+                        and p["loc_b_id"] not in removed_loc_set
+                    ]
+                if removed_path_set:
+                    self.paths = [p for p in self.paths if p["id"] not in removed_path_set]
+
+                loc_by_id = {l["id"]: l for l in self.locations}
+                loc_by_b_name = {
+                    l["name"]: l for l in self.locations if l.get("building_id") == bid
+                }
+                loc_by_any_name = {l["name"]: l for l in self.locations}
+
+                created_locs: list[dict[str, Any]] = []
+                updated_locs: list[dict[str, Any]] = []
+                touched_room_ids: list[str] = []
+
+                # 2. Upsert locations
+                for item in locations or ():
+                    floor_i = int(item.get("floor", 1))
+                    if "px" in item and "py" in item:
+                        fp = fp_by_floor.get(floor_i)
+                        if fp is None:
+                            raise ValueError(
+                                f"Cannot convert px/py on {b_obj['name']} floor {floor_i}: no FloorPlan calibrated."
+                            )
+                        lat_v, lng_v = pixel_to_latlng(fp, float(item["px"]), float(item["py"]))
+                    elif "lat" in item and "lng" in item:
+                        lat_v = round(float(item["lat"]), 7)
+                        lng_v = round(float(item["lng"]), 7)
+                    else:
+                        lat_v = lng_v = None
+
+                    req_id = item.get("id")
+                    req_name = str(item.get("name", "")).strip()
+                    existing = (
+                        loc_by_id.get(req_id)
+                        if req_id
+                        else (loc_by_b_name.get(req_name) if req_name else None)
+                    )
+
+                    if existing is not None:
+                        if req_name:
+                            existing["name"] = req_name
+                        if lat_v is not None and lng_v is not None:
+                            existing["lat"] = lat_v
+                            existing["lng"] = lng_v
+                        if "floor" in item:
+                            existing["floor"] = floor_i
+                        if "kind" in item and item["kind"]:
+                            existing["kind"] = str(item["kind"]).strip()
+                        if "room_code" in item and item["room_code"]:
+                            existing["room_code"] = str(item["room_code"]).strip()
+                        rec = existing
+                        updated_locs.append(copy.deepcopy(rec))
+                    else:
+                        if not req_name:
+                            raise ValueError("New location requires a non-empty 'name'.")
+                        if lat_v is None or lng_v is None:
+                            raise ValueError(
+                                f"New location '{req_name}' requires either (lat, lng) or (px, py)."
+                            )
+                        lid = req_id or str(uuid.uuid4())
+                        rec = {
+                            "id": lid,
+                            "name": req_name,
+                            "lat": lat_v,
+                            "lng": lng_v,
+                            "floor": floor_i,
+                            "building_id": bid,
+                        }
+                        if item.get("kind"):
+                            rec["kind"] = str(item["kind"]).strip()
+                        if item.get("room_code"):
+                            rec["room_code"] = str(item["room_code"]).strip()
+                        self.locations.append(rec)
+                        loc_by_id[lid] = rec
+                        loc_by_b_name[req_name] = rec
+                        loc_by_any_name[req_name] = rec
+                        created_locs.append(copy.deepcopy(rec))
+
+                    if item.get("temp_id"):
+                        alias_map[str(item["temp_id"])] = rec["id"]
+                    alias_map[rec["name"]] = rec["id"]
+                    if rec.get("kind") in ("room", "washroom"):
+                        touched_room_ids.append(rec["id"])
+
+                def resolve_loc_ref(ref: str) -> dict[str, Any]:
+                    key = str(ref).strip()
+                    target_id = alias_map.get(key, key)
+                    if target_id in loc_by_id:
+                        return loc_by_id[target_id]
+                    if key in loc_by_b_name:
+                        return loc_by_b_name[key]
+                    if key in loc_by_any_name:
+                        return loc_by_any_name[key]
+                    raise ValueError(f"Unknown location reference in bulk paths: {ref!r}")
+
+                existing_edge_keys = {
+                    (tuple(sorted([p["loc_a_id"], p["loc_b_id"]])), p["path_type"])
+                    for p in self.paths
+                }
+                created_paths: list[dict[str, Any]] = []
+
+                def add_edge_if_new(
+                    la: dict[str, Any],
+                    lb: dict[str, Any],
+                    ptype: str,
+                    wps: list[list[float]] | None = None,
+                    path_bldg_id: str | None = None,
+                ) -> dict[str, Any] | None:
+                    if la["id"] == lb["id"]:
+                        return None
+                    key = (tuple(sorted([la["id"], lb["id"]])), ptype)
+                    if key in existing_edge_keys:
+                        return None
+                    existing_edge_keys.add(key)
+                    rec = {
+                        "id": str(uuid.uuid4()),
+                        "loc_a_id": la["id"],
+                        "loc_b_id": lb["id"],
+                        "path_type": ptype,
+                        "building_id": path_bldg_id,
+                        "route": {"route": wps} if (wps and ptype not in VERTICAL_PATH_TYPES) else None,
+                    }
+                    self.paths.append(rec)
+                    created_paths.append(copy.deepcopy(rec))
+                    return rec
+
+                # 3. Create requested paths
+                for p_item in paths or ():
+                    ref_a = p_item.get("loc_a") or p_item.get("loc_a_id")
+                    ref_b = p_item.get("loc_b") or p_item.get("loc_b_id")
+                    if not ref_a or not ref_b:
+                        raise ValueError("Each path requires loc_a and loc_b.")
+                    la = resolve_loc_ref(ref_a)
+                    lb = resolve_loc_ref(ref_b)
+                    ptype = p_item.get("path_type", PATH_INSIDE)
+                    if ptype not in PATH_TYPES:
+                        raise ValueError(f"Invalid path_type: {ptype!r}")
+
+                    wps: list[list[float]] | None = None
+                    if ptype not in VERTICAL_PATH_TYPES:
+                        if p_item.get("waypoints_px"):
+                            fl = int(p_item.get("floor", la.get("floor", 1)))
+                            fp = fp_by_floor.get(fl)
+                            if fp is None:
+                                raise ValueError(
+                                    f"No calibrated FloorPlan on {b_obj['name']} floor {fl} for waypoints_px."
+                                )
+                            wps = [
+                                pixel_to_latlng(fp, float(pt[0]), float(pt[1]))
+                                for pt in p_item["waypoints_px"]
+                            ]
+                        elif p_item.get("waypoints"):
+                            wps = [
+                                [round(float(pt[0]), 7), round(float(pt[1]), 7)]
+                                for pt in p_item["waypoints"]
+                            ]
+
+                    p_bid = bid if ptype in VERTICAL_PATH_TYPES else None
+                    add_edge_if_new(la, lb, ptype, wps=wps, path_bldg_id=p_bid)
+
+                # 4. Auto-snap unconnected rooms/washrooms to nearest same-floor corridor edge/node
+                snapped_rooms: list[str] = []
+                if auto_snap_rooms and touched_room_ids:
+                    connected_ids = set()
+                    for p in self.paths:
+                        connected_ids.add(p["loc_a_id"])
+                        connected_ids.add(p["loc_b_id"])
+
+                    tap_counter = 1
+                    for rid in touched_room_ids:
+                        if rid in connected_ids:
+                            continue
+                        room_loc = loc_by_id.get(rid)
+                        if not room_loc:
+                            continue
+                        fl = int(room_loc.get("floor", 1))
+                        # Prefer splitting a same-floor INSIDE corridor path in this building
+                        candidate_edges = [
+                            p
+                            for p in list(self.paths)
+                            if p["path_type"] == PATH_INSIDE
+                            and p["loc_a_id"] in loc_by_id
+                            and p["loc_b_id"] in loc_by_id
+                            and loc_by_id[p["loc_a_id"]].get("building_id") == bid
+                            and loc_by_id[p["loc_b_id"]].get("building_id") == bid
+                            and int(loc_by_id[p["loc_a_id"]].get("floor", 0)) == fl
+                            and int(loc_by_id[p["loc_b_id"]].get("floor", 0)) == fl
+                            and loc_by_id[p["loc_a_id"]].get("kind") not in ("room", "washroom")
+                            and loc_by_id[p["loc_b_id"]].get("kind") not in ("room", "washroom")
+                        ]
+                        best_proj: dict[str, Any] | None = None
+                        for edge in candidate_edges:
+                            ea = loc_by_id[edge["loc_a_id"]]
+                            eb = loc_by_id[edge["loc_b_id"]]
+                            pts = self._path_points(edge, ea, eb)
+                            if len(pts) < 2:
+                                continue
+                            proj_info = _split_polyline_at_projection(
+                                room_loc["lat"], room_loc["lng"], pts
+                            )
+                            if best_proj is None or proj_info["perp_m"] < best_proj["proj"]["perp_m"]:
+                                best_proj = {"edge": edge, "ea": ea, "eb": eb, "proj": proj_info}
+
+                        if best_proj is not None:
+                            proj_pt = best_proj["proj"]["proj"]
+                            ea = best_proj["ea"]
+                            eb = best_proj["eb"]
+                            d_a = haversine_meters(proj_pt[0], proj_pt[1], ea["lat"], ea["lng"])
+                            d_b = haversine_meters(proj_pt[0], proj_pt[1], eb["lat"], eb["lng"])
+                            if d_a <= 2.0:
+                                add_edge_if_new(room_loc, ea, PATH_INSIDE)
+                            elif d_b <= 2.0:
+                                add_edge_if_new(room_loc, eb, PATH_INSIDE)
+                            else:
+                                # Insert clean corridor tap node and split the corridor edge
+                                tap_name = f"{b_obj['name']}-F{fl}-TAP{tap_counter}"
+                                while tap_name in loc_by_b_name:
+                                    tap_counter += 1
+                                    tap_name = f"{b_obj['name']}-F{fl}-TAP{tap_counter}"
+                                tap_counter += 1
+                                tap_loc = {
+                                    "id": str(uuid.uuid4()),
+                                    "name": tap_name,
+                                    "lat": round(proj_pt[0], 7),
+                                    "lng": round(proj_pt[1], 7),
+                                    "floor": fl,
+                                    "building_id": bid,
+                                    "kind": "corridor",
+                                }
+                                self.locations.append(tap_loc)
+                                loc_by_id[tap_loc["id"]] = tap_loc
+                                loc_by_b_name[tap_name] = tap_loc
+                                created_locs.append(copy.deepcopy(tap_loc))
+
+                                orig_edge = best_proj["edge"]
+                                self.paths = [p for p in self.paths if p["id"] != orig_edge["id"]]
+                                existing_edge_keys.discard(
+                                    (tuple(sorted([ea["id"], eb["id"]])), PATH_INSIDE)
+                                )
+                                wps_a = best_proj["proj"]["to_a"][1:-1]
+                                wps_b = best_proj["proj"]["to_b"][1:-1]
+                                add_edge_if_new(ea, tap_loc, PATH_INSIDE, wps=list(reversed(wps_a)) or None)
+                                add_edge_if_new(tap_loc, eb, PATH_INSIDE, wps=wps_b or None)
+                                add_edge_if_new(room_loc, tap_loc, PATH_INSIDE)
+                            snapped_rooms.append(room_loc["name"])
+                            connected_ids.add(rid)
+                            continue
+
+                        # Fallback: nearest same-floor non-room node in this building
+                        same_floor_nodes = [
+                            l
+                            for l in self.locations
+                            if l.get("building_id") == bid
+                            and int(l.get("floor", 0)) == fl
+                            and l["id"] != rid
+                            and l.get("kind") not in ("room", "washroom")
+                        ]
+                        if same_floor_nodes:
+                            nearest = min(
+                                same_floor_nodes,
+                                key=lambda n: haversine_meters(
+                                    room_loc["lat"], room_loc["lng"], n["lat"], n["lng"]
+                                ),
+                            )
+                            add_edge_if_new(room_loc, nearest, PATH_INSIDE)
+                            snapped_rooms.append(room_loc["name"])
+                            connected_ids.add(rid)
+
+                self._save()
+                return {
+                    "building": b_obj["name"],
+                    "created_locations_count": len(created_locs),
+                    "updated_locations_count": len(updated_locs),
+                    "created_paths_count": len(created_paths),
+                    "snapped_rooms_count": len(snapped_rooms),
+                    "removed_locations_count": len(removed_loc_set),
+                    "removed_paths_count": len(removed_path_set),
+                    "created_locations": created_locs,
+                    "created_paths": created_paths,
+                }
+            except Exception:
+                # Roll back undo entry on failure
+                self._undo_stack.pop()
+                raise

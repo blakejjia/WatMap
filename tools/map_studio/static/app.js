@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const PATH_TYPES = ['INSIDE', 'BRIDGE', 'TUNNEL', 'OUTSIDE', 'BRIEFLY_OUTSIDE', 'STAIRS'];
+  const PATH_TYPES = ['INSIDE', 'BRIDGE', 'TUNNEL', 'OUTSIDE', 'BRIEFLY_OUTSIDE', 'STAIRS', 'ELEVATOR'];
 
   const state = {
     dataDir: '',
@@ -10,13 +10,15 @@
     buildings: [],
     locations: [],
     paths: [],
+    floorPlans: [],
     buildingById: new Map(),
     locationById: new Map(),
     pathById: new Map(),
     diagnostics: { total: 0, severity_counts: {}, code_counts: {}, issues: [] },
     activity: [],
-    mode: 'select', // select | p2p | add_path | add_node | split_path
+    mode: 'select', // select | p2p | add_path | add_node | split_path | floorplan
     weather: 'snowy',
+    floorFilter: 'ALL',
     selectedBuildings: [], // up to 2 building objects
     draftP2P: { points: [] },
     activeRoute: null,
@@ -25,21 +27,76 @@
     codeFilter: null,
     draftAddPath: { locA: null, waypoints: [], pathType: 'INSIDE' },
     draftSplit: { pathId: null, points: [], segmentTypes: ['INSIDE', 'BRIDGE', 'INSIDE'] },
+    draftFloorPlan: { buildingName: 'B1', floor: 1, opacity: 0.78, corners: null },
   };
 
   // --- Map Initialization ---
   const map = L.map('map', {
     center: [43.4716, -80.5435],
     zoom: 17,
-    maxZoom: 20,
+    maxZoom: 21,
     minZoom: 14,
   });
 
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 20,
+    maxNativeZoom: 19,
+    maxZoom: 21,
     attribution: '&copy; OpenStreetMap contributors',
   }).addTo(map);
 
+  // Zero-dependency 3-corner affine image overlay matching flutter_map RotatedOverlayImage
+  const AffineImageOverlay = L.Layer.extend({
+    initialize(url, corners, options = {}) {
+      this._url = url;
+      this._corners = corners; // { top_left, bottom_left, bottom_right }
+      this._opacity = options.opacity ?? 0.85;
+    },
+    onAdd(targetMap) {
+      this._map = targetMap;
+      const img = document.createElement('img');
+      img.className = 'floorplan-overlay-img leaflet-zoom-animated';
+      img.src = this._url;
+      img.style.opacity = String(this._opacity);
+      img.draggable = false;
+      this._img = img;
+      const pane = targetMap.getPane('overlayPane');
+      pane.appendChild(img);
+      img.addEventListener('load', () => this._reset());
+      targetMap.on('zoom viewreset zoomend moveend', this._reset, this);
+      this._reset();
+    },
+    onRemove(targetMap) {
+      targetMap.off('zoom viewreset zoomend moveend', this._reset, this);
+      if (this._img && this._img.parentNode) {
+        this._img.parentNode.removeChild(this._img);
+      }
+      this._img = null;
+    },
+    setOpacity(opacity) {
+      this._opacity = opacity;
+      if (this._img) this._img.style.opacity = String(opacity);
+    },
+    _reset() {
+      if (!this._map || !this._img) return;
+      const w = this._img.naturalWidth || 1000;
+      const h = this._img.naturalHeight || 600;
+      const pTL = this._map.latLngToLayerPoint(this._corners.top_left);
+      const pBL = this._map.latLngToLayerPoint(this._corners.bottom_left);
+      const pBR = this._map.latLngToLayerPoint(this._corners.bottom_right);
+      const a = (pBR.x - pBL.x) / w;
+      const b = (pBR.y - pBL.y) / w;
+      const c = (pBL.x - pTL.x) / h;
+      const d = (pBL.y - pTL.y) / h;
+      const tx = pTL.x;
+      const ty = pTL.y;
+      this._img.style.width = `${w}px`;
+      this._img.style.height = `${h}px`;
+      this._img.style.transformOrigin = '0 0';
+      this._img.style.transform = `matrix(${a}, ${b}, ${c}, ${d}, ${tx}, ${ty})`;
+    },
+  });
+
+  const floorPlanLayer = L.layerGroup().addTo(map);
   const graphCasingLayer = L.layerGroup().addTo(map);
   const graphCoreLayer = L.layerGroup().addTo(map);
   const routeCasingLayer = L.layerGroup().addTo(map);
@@ -58,6 +115,8 @@
     toggleAllPaths: document.getElementById('toggle-all-paths'),
     toggleNodes: document.getElementById('toggle-nodes'),
     toggleBadges: document.getElementById('toggle-badges'),
+    toggleFloorplans: document.getElementById('toggle-floorplans'),
+    filterFloor: document.getElementById('filter-floor'),
     filterPathType: document.getElementById('filter-path-type'),
     btnUndo: document.getElementById('btn-undo'),
     routeCard: document.getElementById('route-card'),
@@ -109,6 +168,9 @@
     }
     if (pathType === 'STAIRS') {
       return `<svg width="${size}" height="${size}" viewBox="0 0 16 16" fill="none" stroke="${color}" stroke-width="1.7" stroke-linecap="round"><path d="M2 13h3v-3h3V7h3V4h3"/></svg>`;
+    }
+    if (pathType === 'ELEVATOR') {
+      return `<svg width="${size}" height="${size}" viewBox="0 0 16 16" fill="none" stroke="${color}" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="2" width="10" height="12" rx="1.5"/><path d="M8 5l-2 2.5h4L8 5zM8 11l-2-2.5h4L8 11z"/></svg>`;
     }
     if (pathType === 'OUTSIDE' || pathType === 'BRIEFLY_OUTSIDE') {
       return `<svg width="${size}" height="${size}" viewBox="0 0 16 16" fill="none" stroke="${color}" stroke-width="1.7" stroke-linecap="round"><circle cx="8" cy="3.2" r="1.4"/><path d="M8 5.5l-2 4.5-2.5 3.5M8 5.5l2.5 4 2 4"/></svg>`;
@@ -283,6 +345,7 @@
     state.buildings = data.buildings;
     state.locations = data.locations;
     state.paths = data.paths;
+    state.floorPlans = data.floor_plans || [];
     state.diagnostics = data.diagnostics;
     state.activity = data.studio?.activity || [];
 
@@ -290,7 +353,7 @@
     state.locationById = new Map(state.locations.map((l) => [l.id, l]));
     state.pathById = new Map(state.paths.map((p) => [p.id, p]));
 
-    el.summaryPill.textContent = `${data.summary.buildings_count} bldgs · ${data.summary.locations_count} nodes · ${data.summary.paths_count} paths`;
+    el.summaryPill.textContent = `${data.summary.buildings_count} bldgs · ${data.summary.locations_count} nodes · ${data.summary.paths_count} paths · ${state.floorPlans.length} plans`;
     el.btnUndo.textContent = `Undo (${state.undoDepth})`;
     el.btnUndo.disabled = state.undoDepth === 0;
     el.issuesCountBadge.textContent = String(state.diagnostics.total);
@@ -366,7 +429,23 @@
     renderModeBanner();
   }
 
+  function floorPlanAssetUrl(imageAsset) {
+    if (!imageAsset) return '';
+    const prefix = 'assets/floorplans/';
+    if (imageAsset.startsWith(prefix)) {
+      return `/assets/floorplans/${imageAsset.slice(prefix.length)}`;
+    }
+    return `/${imageAsset.replace(/^\/+/, '')}`;
+  }
+
+  function matchesFloorFilter(locA, locB) {
+    if (state.floorFilter === 'ALL') return true;
+    const fl = Number(state.floorFilter);
+    return Number(locA?.floor) === fl || Number(locB?.floor) === fl;
+  }
+
   function renderMapLayers() {
+    floorPlanLayer.clearLayers();
     graphCasingLayer.clearLayers();
     graphCoreLayer.clearLayers();
     routeCasingLayer.clearLayers();
@@ -379,7 +458,44 @@
     const showAll = el.toggleAllPaths.checked;
     const showNodes = el.toggleNodes.checked;
     const showBadges = el.toggleBadges.checked;
+    const showPlans = el.toggleFloorplans ? el.toggleFloorplans.checked : true;
     const typeFilter = el.filterPathType.value;
+
+    // 0. Indoor Floor Plan Image Overlays
+    if (showPlans && (map.getZoom() >= 17 || state.mode === 'floorplan' || state.floorFilter !== 'ALL')) {
+      const plansByBuilding = new Map();
+      for (const fp of state.floorPlans) {
+        if (!plansByBuilding.has(fp.building_id)) plansByBuilding.set(fp.building_id, []);
+        plansByBuilding.get(fp.building_id).push(fp);
+      }
+      for (const [bid, fps] of plansByBuilding.entries()) {
+        const b = state.buildingById.get(bid);
+        let chosen = null;
+        if (state.mode === 'floorplan' && b && b.name === state.draftFloorPlan.buildingName) {
+          chosen = fps.find((f) => Number(f.floor) === Number(state.draftFloorPlan.floor)) || fps[0];
+        } else if (state.floorFilter !== 'ALL') {
+          chosen = fps.find((f) => Number(f.floor) === Number(state.floorFilter));
+        } else if (b) {
+          chosen = fps.find((f) => Number(f.floor) === Number(b.main_floor)) || fps[0];
+        }
+        if (!chosen) continue;
+        const useCorners =
+          state.mode === 'floorplan' &&
+          b &&
+          b.name === state.draftFloorPlan.buildingName &&
+          Number(chosen.floor) === Number(state.draftFloorPlan.floor) &&
+          state.draftFloorPlan.corners
+            ? state.draftFloorPlan.corners
+            : chosen.corners;
+        const opacity =
+          state.mode === 'floorplan' && b && b.name === state.draftFloorPlan.buildingName
+            ? state.draftFloorPlan.opacity
+            : 0.9;
+        new AffineImageOverlay(floorPlanAssetUrl(chosen.image_asset), useCorners, { opacity }).addTo(
+          floorPlanLayer
+        );
+      }
+    }
 
     const selectedPathId =
       state.selectedEntity?.type === 'path' ? state.selectedEntity.id : null;
@@ -387,15 +503,19 @@
     // 1. Background Campus Graph
     if (showAll) {
       for (const path of state.paths) {
-        if (path.path_type === 'STAIRS') continue;
+        if (path.path_type === 'STAIRS' || path.path_type === 'ELEVATOR') continue;
         if (typeFilter !== 'ALL' && path.path_type !== typeFilter) continue;
+        const la = state.locationById.get(path.loc_a_id);
+        const lb = state.locationById.get(path.loc_b_id);
+        const floorMatch = matchesFloorFilter(la, lb);
+        if (!floorMatch && state.floorFilter !== 'ALL' && path.path_type === 'INSIDE') continue;
         const pts = getPathLatLngs(path);
         if (pts.length < 2) continue;
 
         drawStyledPolyline(pts, path.path_type, graphCasingLayer, graphCoreLayer, {
           isRoute: false,
           isSelected: path.id === selectedPathId,
-          opacity: state.activeRoute ? 0.25 : 0.65,
+          opacity: (state.activeRoute ? 0.25 : 0.65) * (floorMatch ? 1 : 0.28),
           tooltip: `${path.path_type}`,
           onClick: (ev) => handlePathClick(path, ev.latlng),
         });
@@ -410,11 +530,12 @@
     // 2. Active Route Overlay
     if (state.activeRoute && state.activeRoute.found) {
       for (const seg of state.activeRoute.segments) {
-        if (seg.path_type === 'STAIRS' || seg.points.length < 2) continue;
+        if (seg.path_type === 'STAIRS' || seg.path_type === 'ELEVATOR' || seg.points.length < 2) continue;
         const pathObj = state.pathById.get(seg.path_id);
         drawStyledPolyline(seg.points, seg.path_type, routeCasingLayer, routeCoreLayer, {
           isRoute: true,
           isSelected: seg.path_id === selectedPathId,
+          opacity: matchesFloorFilter(seg.loc_a, seg.loc_b) ? 0.96 : 0.3,
           onClick: (ev) => {
             if (pathObj) handlePathClick(pathObj, ev.latlng);
           },
@@ -426,33 +547,48 @@
       }
     }
 
-    // 3. Location Nodes (portals, outdoor junctions, non-hubs, or all in editing modes)
+    // 3. Location Nodes (portals, outdoor junctions, indoor rooms/corridors)
     if (showNodes) {
       for (const loc of state.locations) {
+        if (state.floorFilter !== 'ALL' && loc.building_id && Number(loc.floor) !== Number(state.floorFilter)) {
+          continue;
+        }
         const hub = isHubLocation(loc);
         const isEditMode = state.mode === 'add_path' || state.mode === 'add_node';
-        if (hub && !isEditMode && state.selectedEntity?.id !== loc.id) continue;
+        if (hub && !isEditMode && state.selectedEntity?.id !== loc.id && !loc.kind) continue;
+        if (loc.kind === 'room' && map.getZoom() < 18 && state.selectedEntity?.id !== loc.id) continue;
 
         const isNull = !loc.building_id;
         const isSelected = state.selectedEntity?.type === 'location' && state.selectedEntity.id === loc.id;
         const isDraftStart = state.draftAddPath.locA?.id === loc.id;
+        const kindColor =
+          loc.kind === 'room'
+            ? '#6d3b9e'
+            : loc.kind === 'stairs' || loc.kind === 'elevator'
+              ? '#dc2626'
+              : loc.kind === 'corridor'
+                ? '#2563eb'
+                : loc.kind === 'washroom'
+                  ? '#0284c7'
+                  : '#0d9488';
         const color = isDraftStart
           ? '#16a34a'
           : isSelected
             ? '#f59e0b'
             : isNull
               ? '#b95817'
-              : '#0d9488';
+              : kindColor;
 
         const marker = L.circleMarker([loc.lat, loc.lng], {
-          radius: isSelected || isDraftStart ? 7 : 5,
+          radius: isSelected || isDraftStart ? 7 : loc.kind === 'room' ? 4 : 5,
           color: '#ffffff',
           weight: 2,
           fillColor: color,
           fillOpacity: 0.95,
         }).addTo(nodeLayer);
 
-        marker.bindTooltip(`${loc.name} (F${loc.floor})${isNull ? ' [no building]' : ''}`);
+        const extraTag = loc.kind ? ` [${loc.kind}${loc.room_code ? ` ${loc.room_code}` : ''}]` : '';
+        marker.bindTooltip(`${loc.name} (F${loc.floor})${extraTag}${isNull ? ' [no building]' : ''}`);
         marker.on('click', (ev) => {
           L.DomEvent.stopPropagation(ev);
           handleLocationClick(loc);
@@ -611,6 +747,95 @@
           .addTo(editOverlayLayer);
       });
     }
+
+    // Floor Plan 3-corner draggable calibration handles
+    if (state.mode === 'floorplan' && state.draftFloorPlan.corners) {
+      const c = state.draftFloorPlan.corners;
+      const cornerDefs = [
+        { key: 'top_left', label: 'TL' },
+        { key: 'bottom_left', label: 'BL' },
+        { key: 'bottom_right', label: 'BR' },
+      ];
+      const tr = [
+        c.top_left[0] - c.bottom_left[0] + c.bottom_right[0],
+        c.top_left[1] - c.bottom_left[1] + c.bottom_right[1],
+      ];
+      L.polygon([c.top_left, c.bottom_left, c.bottom_right, tr], {
+        color: '#2457a7',
+        weight: 1.5,
+        dashArray: '5 4',
+        fill: false,
+        interactive: false,
+      }).addTo(editOverlayLayer);
+
+      cornerDefs.forEach(({ key, label }) => {
+        const icon = L.divIcon({
+          className: '',
+          iconSize: [24, 24],
+          iconAnchor: [12, 12],
+          html: `<div class="fp-corner-handle">${label}</div>`,
+        });
+        const m = L.marker(c[key], { icon, draggable: true, zIndexOffset: 980 }).addTo(
+          editOverlayLayer
+        );
+        m.on('dragend', () => {
+          const pos = m.getLatLng();
+          state.draftFloorPlan.corners[key] = [
+            Number(pos.lat.toFixed(7)),
+            Number(pos.lng.toFixed(7)),
+          ];
+          renderAll();
+        });
+      });
+
+      const centerPt = [
+        (c.top_left[0] + c.bottom_right[0]) / 2,
+        (c.top_left[1] + c.bottom_right[1]) / 2,
+      ];
+      const moveIcon = L.divIcon({
+        className: '',
+        iconSize: [24, 24],
+        iconAnchor: [12, 12],
+        html: '<div class="fp-center-handle" title="Drag to translate entire floor plan">✥</div>',
+      });
+      const cm = L.marker(centerPt, { icon: moveIcon, draggable: true, zIndexOffset: 970 }).addTo(
+        editOverlayLayer
+      );
+      cm.on('dragend', () => {
+        const pos = cm.getLatLng();
+        const dLat = pos.lat - centerPt[0];
+        const dLng = pos.lng - centerPt[1];
+        for (const k of ['top_left', 'bottom_left', 'bottom_right']) {
+          state.draftFloorPlan.corners[k] = [
+            Number((c[k][0] + dLat).toFixed(7)),
+            Number((c[k][1] + dLng).toFixed(7)),
+          ];
+        }
+        renderAll();
+      });
+    }
+  }
+
+  function syncDraftFloorPlan() {
+    const b = state.buildings.find((x) => x.name === state.draftFloorPlan.buildingName);
+    if (!b) return;
+    const fp = state.floorPlans.find(
+      (f) => f.building_id === b.id && Number(f.floor) === Number(state.draftFloorPlan.floor)
+    );
+    if (fp) {
+      state.draftFloorPlan.corners = JSON.parse(JSON.stringify(fp.corners));
+    } else {
+      const sibling = state.floorPlans.find((f) => f.building_id === b.id);
+      if (sibling) {
+        state.draftFloorPlan.corners = JSON.parse(JSON.stringify(sibling.corners));
+      } else {
+        state.draftFloorPlan.corners = {
+          top_left: [b.lat + 0.00025, b.lng - 0.00045],
+          bottom_left: [b.lat - 0.00025, b.lng - 0.00045],
+          bottom_right: [b.lat - 0.00025, b.lng + 0.00045],
+        };
+      }
+    }
   }
 
   // --- Interaction Handlers ---
@@ -627,6 +852,21 @@
     }
     if (nextMode !== 'split_path') {
       state.draftSplit = { pathId: null, points: [], segmentTypes: ['INSIDE', 'BRIDGE', 'INSIDE'] };
+    }
+    if (nextMode === 'floorplan') {
+      syncDraftFloorPlan();
+      const fp = state.floorPlans.find(
+        (f) =>
+          f.building_name === state.draftFloorPlan.buildingName &&
+          Number(f.floor) === Number(state.draftFloorPlan.floor)
+      );
+      if (fp) {
+        map.flyTo(
+          [(fp.bounds.north + fp.bounds.south) / 2, (fp.bounds.east + fp.bounds.west) / 2],
+          Math.max(map.getZoom(), 19),
+          { duration: 0.35 }
+        );
+      }
     }
     renderAll();
   }
@@ -1073,6 +1313,14 @@
             <span>Building</span>
             <select id="insp-loc-building">${bOpts}</select>
           </label>
+          <label class="field">
+            <span>Kind</span>
+            <input type="text" id="insp-loc-kind" value="${escHtml(loc.kind || '')}" placeholder="hub/corridor/room/stairs/elevator/portal">
+          </label>
+          <label class="field">
+            <span>Room Code</span>
+            <input type="text" id="insp-loc-room" value="${escHtml(loc.room_code || '')}" placeholder="e.g. 168, 271">
+          </label>
         </div>
         <div class="action-row">
           <button type="button" id="btn-save-loc" class="btn btn-primary">Save Location</button>
@@ -1101,6 +1349,8 @@
             lng: Number(document.getElementById('insp-loc-lng').value),
             floor: Number(document.getElementById('insp-loc-floor').value),
             building: document.getElementById('insp-loc-building').value || null,
+            kind: document.getElementById('insp-loc-kind').value.trim() || null,
+            room_code: document.getElementById('insp-loc-room').value.trim() || null,
           }),
         });
         await refreshState();
@@ -1283,6 +1533,64 @@
           });
         }
       }
+    } else if (state.mode === 'floorplan') {
+      const bOpts = state.buildings
+        .map(
+          (b) =>
+            `<option value="${escHtml(b.name)}" ${b.name === state.draftFloorPlan.buildingName ? 'selected' : ''}>${escHtml(b.name)}</option>`
+        )
+        .join('');
+      const existing = state.floorPlans.find(
+        (f) =>
+          f.building_name === state.draftFloorPlan.buildingName &&
+          Number(f.floor) === Number(state.draftFloorPlan.floor)
+      );
+      el.modeBannerContent.innerHTML = `
+        <strong>Floor Plan Calibration:</strong>
+        <select id="fp-bldg-select" class="compact-select">${bOpts}</select>
+        <input id="fp-floor-input" type="number" class="compact-select" style="width:58px;" value="${state.draftFloorPlan.floor}" title="Floor number">
+        <label style="display:flex;align-items:center;gap:4px;">Opacity
+          <input id="fp-opacity" type="range" min="0.2" max="1" step="0.05" value="${state.draftFloorPlan.opacity}" style="width:70px;">
+        </label>
+        <button type="button" id="fp-save-btn" class="btn btn-primary btn-sm" ${existing ? '' : 'disabled title="Register FloorPlan entry via process_floorplan / MCP first"'}>Save Corners</button>
+        <button type="button" id="banner-cancel-mode" class="btn btn-secondary btn-sm">Done</button>
+      `;
+      document.getElementById('fp-bldg-select').addEventListener('change', (e) => {
+        state.draftFloorPlan.buildingName = e.target.value;
+        syncDraftFloorPlan();
+        renderAll();
+      });
+      document.getElementById('fp-floor-input').addEventListener('change', (e) => {
+        state.draftFloorPlan.floor = Number(e.target.value);
+        syncDraftFloorPlan();
+        renderAll();
+      });
+      document.getElementById('fp-opacity').addEventListener('input', (e) => {
+        state.draftFloorPlan.opacity = Number(e.target.value);
+        renderMapLayers();
+      });
+      const saveFpBtn = document.getElementById('fp-save-btn');
+      if (saveFpBtn && existing) {
+        saveFpBtn.addEventListener('click', async () => {
+          const c = state.draftFloorPlan.corners;
+          await api('/api/floor-plans', {
+            method: 'POST',
+            body: JSON.stringify({
+              id: existing.id,
+              building: existing.building_name,
+              floor: existing.floor,
+              floor_label: existing.floor_label,
+              image_asset: existing.image_asset,
+              image_width: existing.image_width,
+              image_height: existing.image_height,
+              top_left: c.top_left,
+              bottom_left: c.bottom_left,
+              bottom_right: c.bottom_right,
+            }),
+          });
+          await refreshState();
+        });
+      }
     }
 
     const cancelBtn = document.getElementById('banner-cancel-mode');
@@ -1364,9 +1672,18 @@
     }
   });
 
-  [el.toggleAllPaths, el.toggleNodes, el.toggleBadges, el.filterPathType].forEach((ctrl) => {
-    ctrl.addEventListener('change', renderMapLayers);
+  [el.toggleAllPaths, el.toggleNodes, el.toggleBadges, el.toggleFloorplans, el.filterPathType].forEach((ctrl) => {
+    if (ctrl) ctrl.addEventListener('change', renderMapLayers);
   });
+
+  if (el.filterFloor) {
+    el.filterFloor.addEventListener('change', () => {
+      state.floorFilter = el.filterFloor.value;
+      renderMapLayers();
+    });
+  }
+
+  map.on('zoomend', renderMapLayers);
 
   el.btnClearRoute.addEventListener('click', () => {
     state.selectedBuildings = [];

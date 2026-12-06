@@ -219,6 +219,9 @@ class _WatMapPageState extends State<WatMapPage> with WidgetsBindingObserver {
           MapActions(
             onLocatePressed: _isOutsideCampus ? null : _handleLocatePressed,
             locationState: _locationState,
+            onFocusLocation: (target, zoom) {
+              _mapController.move(target, zoom);
+            },
           ),
         ],
       ),

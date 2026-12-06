@@ -1,9 +1,13 @@
 import 'dart:math';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:latlong2/latlong.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:watmap/backend/model/models.dart';
 import 'package:watmap/frontend/blocs/map_bloc/map_bloc.dart';
 import 'package:watmap/frontend/blocs/settings_bloc/settings_bloc.dart';
+import 'package:watmap/frontend/pages/map_page/components/floor_picker.dart';
+import 'package:watmap/frontend/pages/map_page/components/search_sheet.dart';
 import 'package:watmap/frontend/pages/map_page/views/components/route_dialog.dart';
 import 'package:watmap/frontend/theme/app_theme.dart';
 import '../../settings_page/settings_page.dart';
@@ -22,10 +26,12 @@ class MapActions extends StatelessWidget {
     super.key,
     this.onLocatePressed,
     this.locationState = LocationTrackingState.idle,
+    this.onFocusLocation,
   });
 
   final VoidCallback? onLocatePressed;
   final LocationTrackingState locationState;
+  final void Function(LatLng target, double zoom)? onFocusLocation;
 
   @override
   Widget build(BuildContext context) {
@@ -82,10 +88,23 @@ class MapActions extends StatelessWidget {
                         ),
                       ),
 
-                    // Top-right: Settings utility button
-                    const Align(
+                    // Top-right: Search & Settings utility buttons
+                    Align(
                       alignment: Alignment.topRight,
-                      child: _SettingsMapButton(),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          _SearchMapButton(onFocusLocation: onFocusLocation),
+                          const SizedBox(width: AppSpacing.xs),
+                          const _SettingsMapButton(),
+                        ],
+                      ),
+                    ),
+
+                    // Center-right: Google Maps-style indoor floor picker
+                    const Align(
+                      alignment: Alignment.centerRight,
+                      child: FloorPicker(),
                     ),
 
                     // Bottom-right: My Location (when on campus) + Weather FAB
@@ -151,6 +170,43 @@ class _LocateMeButton extends StatelessWidget {
                 ),
               )
               : const Icon(Icons.my_location_rounded),
+    );
+  }
+}
+
+class _SearchMapButton extends StatelessWidget {
+  const _SearchMapButton({this.onFocusLocation});
+
+  final void Function(LatLng target, double zoom)? onFocusLocation;
+
+  @override
+  Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+    final mapBloc = context.read<MapBloc>();
+
+    return FloatingActionButton.small(
+      heroTag: 'map_search_fab',
+      tooltip: 'Search buildings or rooms',
+      backgroundColor: colorScheme.surfaceContainerHigh,
+      foregroundColor: colorScheme.onSurface,
+      elevation: 3,
+      onPressed: () {
+        final map = mapBloc.state.map;
+        if (map.buildings.isEmpty) return;
+        showMapSearchSheet(
+          context: context,
+          map: map,
+          onSelected: (endpoint, focusPoint, zoom) {
+            if (endpoint is BuildingEndpoint) {
+              mapBloc.add(MapSelectBuilding(endpoint.building));
+            } else if (endpoint is RoomEndpoint) {
+              mapBloc.add(MapSelectRoom(endpoint.building, endpoint.location));
+            }
+            onFocusLocation?.call(focusPoint, zoom);
+          },
+        );
+      },
+      child: const Icon(Icons.search_rounded),
     );
   }
 }

@@ -123,11 +123,11 @@ List<RouteStep> formatRouteSteps(MapTriedFoundRoute state) {
       }
       final bool hasAdjacentStairs =
           (i > 0 &&
-              paths[i - 1].pathType == PATH_STAIRS &&
+              paths[i - 1].isVertical() &&
               locationsById[paths[i - 1].locBId]?.buildingId ==
                   sameBuildingId) ||
           (j + 1 < paths.length &&
-              paths[j + 1].pathType == PATH_STAIRS &&
+              paths[j + 1].isVertical() &&
               locationsById[paths[j + 1].locAId]?.buildingId ==
                   sameBuildingId);
       if (sameBuildingId != startBuildingId &&

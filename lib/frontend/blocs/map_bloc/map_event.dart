@@ -11,6 +11,20 @@ final class MapSelectBuilding extends MapEvent {
   MapSelectBuilding(this.building);
 }
 
+final class MapSelectRoom extends MapEvent {
+  final Building building;
+  final Location room;
+
+  MapSelectRoom(this.building, this.room);
+}
+
+final class MapSelectFloor extends MapEvent {
+  final String buildingId;
+  final int floor;
+
+  MapSelectFloor(this.buildingId, this.floor);
+}
+
 final class MapSelectPoint extends MapEvent {
   final LatLng point;
   final String label;

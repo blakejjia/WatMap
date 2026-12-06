@@ -14,10 +14,13 @@ This file provides architectural context, conventions, and development workflows
 
 ```text
 assets/
-├── data/                         # Bundled static campus graph (66 buildings, 153 locations, 366 paths)
+├── data/                         # Bundled static campus graph + floor_plans.json
 │   ├── buildings.json
+│   ├── floor_plans.json          # Georeferenced indoor floor-plan overlays (3-corner affine corners + bounds)
 │   ├── locations.json
 │   └── paths.json
+├── floorplans/                   # Cleaned transparent WebP floor-plan overlays (per-building subfolders listed in pubspec.yaml)
+│   └── B1/
 └── lang/
     └── appInfo.json
 
@@ -53,7 +56,13 @@ lib/
         └── settings_page/        # SettingsPage, ReportRoutePage, MessageUsPage, InfoView
 
 scripts/
-└── csv_to_json.py                # Validates and converts CSV exports into assets/data/*.json
+├── csv_to_json.py                # Validates and converts CSV exports into assets/data/*.json
+├── fetch_building_footprint.py   # Fetches OSM building polygon for floor-plan georeferencing
+├── import_osm_outdoor.py         # Imports OSM campus pedestrian footpaths
+└── process_floorplan.py          # Cleans CAD floor-plan PDFs -> WebP overlays + pixel grid previews
+
+docs/
+└── INDOOR_ONBOARDING_GUIDE.md    # Subagent SOP for onboarding new buildings' indoor maps & routing
 
 .github/
 ├── ISSUE_TEMPLATE/               # new-route.yml & feedback.yml
@@ -98,4 +107,4 @@ scripts/
 
 - **Platform Branching (`kIsWeb`)**: Keep `FMTC` (`flutter_map_tile_caching`) and `path_provider` strictly guarded behind `if (!kIsWeb)`. On Web, use `CancellableNetworkTileProvider` and `HydratedStorageDirectory.web`.
 - **Android Release Signing**: `android/app/build.gradle.kts` uses `android/key.properties` when present and falls back to the debug signing config otherwise so GitHub Actions can build a unified APK without requiring keystore secrets.
-- **Installed Agent Skills**: Project-level Dart & Flutter skills are installed in `.agents/skills/` (from `flutter/skills`). Prefer consulting relevant skills (e.g., `dart-run-static-analysis`, `flutter-apply-architecture-best-practices`, `flutter-add-widget-test`, `flutter-build-responsive-layout`) before making substantial changes.
+- **Installed Agent Skills**: Project-level Dart & Flutter skills are installed in `.agents/skills/` (from `flutter/skills`), plus `.agents/skills/watmap-indoor-onboarding/` for onboarding new indoor building floor plans and navigation graphs (paired with `docs/INDOOR_ONBOARDING_GUIDE.md`). Prefer consulting relevant skills (e.g., `watmap-indoor-onboarding`, `dart-run-static-analysis`, `flutter-apply-architecture-best-practices`, `flutter-add-widget-test`, `flutter-build-responsive-layout`) before making substantial changes.

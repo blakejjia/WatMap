@@ -17,6 +17,7 @@ import 'package:watmap/frontend/theme/app_theme.dart';
 
 import '../../../algorithm/algorithms.dart';
 
+part 'components/floor_plans.dart';
 part 'components/markers.dart';
 part 'components/paths.dart';
 part 'components/user_location_layer.dart';
@@ -91,7 +92,7 @@ class _OSMapState extends State<OSMap> {
         options: MapOptions(
           initialCenter: const LatLng(43.4723, -80.5449),
           initialZoom: 16.0,
-          maxZoom: 18.0,
+          maxZoom: 20.5,
           minZoom: 15.0,
           initialRotation: 23,
           cameraConstraint: CameraConstraint.containCenter(
@@ -105,8 +106,17 @@ class _OSMapState extends State<OSMap> {
           TileLayer(
             urlTemplate: "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
             userAgentPackageName: 'com.jia-yx.watmap',
+            maxNativeZoom: 19,
+            maxZoom: 20.5,
             tileProvider:
                 kIsWeb ? CancellableNetworkTileProvider() : tileProvider,
+          ),
+          BlocBuilder<MapBloc, MapState>(
+            builder: (context, state) {
+              final overlays = _floorPlanOverlays(state);
+              if (overlays.isEmpty) return const SizedBox.shrink();
+              return OverlayImageLayer(overlayImages: overlays);
+            },
           ),
           if (userLocation != null) _userAccuracyLayer(userLocation, context),
           BlocBuilder<MapBloc, MapState>(
@@ -130,8 +140,28 @@ class _OSMapState extends State<OSMap> {
           ),
           BlocBuilder<MapBloc, MapState>(
             builder: (context, state) {
+              final markers = _roomMarkers(state, context);
+              if (markers.isNotEmpty) {
+                return MarkerLayer(markers: markers);
+              }
+              return const SizedBox.shrink();
+            },
+          ),
+          BlocBuilder<MapBloc, MapState>(
+            builder: (context, state) {
               final markers = _buildingMarkers(state, context);
               return MarkerLayer(markers: markers);
+            },
+          ),
+          BlocBuilder<MapBloc, MapState>(
+            builder: (context, state) {
+              if (state is MapTriedFoundRoute) {
+                final vBadges = _verticalChangeBadges(state, context);
+                if (vBadges.isNotEmpty) {
+                  return MarkerLayer(markers: vBadges);
+                }
+              }
+              return const SizedBox.shrink();
             },
           ),
           BlocBuilder<MapBloc, MapState>(

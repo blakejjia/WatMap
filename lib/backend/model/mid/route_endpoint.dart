@@ -1,9 +1,11 @@
 import 'package:latlong2/latlong.dart';
 
 import '../base/building.dart';
+import '../base/location.dart';
 
-/// Represents a selectable routing endpoint on the campus map: either a
-/// [BuildingEndpoint] or an arbitrary [PointEndpoint] (map tap or GPS position).
+/// Represents a selectable routing endpoint on the campus map: a
+/// [BuildingEndpoint], an indoor [RoomEndpoint], or an arbitrary
+/// [PointEndpoint] (map tap or GPS position).
 sealed class RouteEndpoint {
   const RouteEndpoint();
 
@@ -29,6 +31,35 @@ final class BuildingEndpoint extends RouteEndpoint {
 
   @override
   int get hashCode => building.id.hashCode;
+}
+
+final class RoomEndpoint extends RouteEndpoint {
+  final Building building;
+  final Location location;
+
+  const RoomEndpoint(this.building, this.location);
+
+  int get floor => location.floor;
+
+  @override
+  String get displayName {
+    final rc = location.roomCode;
+    if (rc != null && rc.isNotEmpty) {
+      return '${building.name} $rc';
+    }
+    return location.name;
+  }
+
+  @override
+  LatLng get position => LatLng(location.lat, location.lng);
+
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is RoomEndpoint && other.location.id == location.id;
+
+  @override
+  int get hashCode => location.id.hashCode;
 }
 
 final class PointEndpoint extends RouteEndpoint {

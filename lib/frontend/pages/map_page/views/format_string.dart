@@ -14,11 +14,19 @@ extension StringPath on MyPath {
         locB ??
         locationLookup?[locBId] ??
         map.locations.firstWhere((element) => element.id == locBId);
-    final String locBName =
+    final String baseName =
         pointB.buildingId != null ? pointB.name.split('-')[0] : pointB.name;
+    final String locBName =
+        pointB.roomCode != null && pointB.roomCode!.isNotEmpty
+            ? '$baseName ${pointB.roomCode}'
+            : baseName;
     switch (pathType) {
       case PATH_STAIRS:
         output.add("climb to");
+        output.add("$locBName (floor ${pointB.floor})");
+        break;
+      case PATH_ELEVATOR:
+        output.add("Take elevator to");
         output.add("$locBName (floor ${pointB.floor})");
         break;
       case PATH_BRIDGE:
@@ -76,6 +84,10 @@ extension StringLocation on Location {
     if (buildingId == null) {
       return name;
     }
-    return "${name.split('-')[0]}(floor $floor)";
+    final baseName = name.split('-')[0];
+    if (roomCode != null && roomCode!.isNotEmpty) {
+      return '$baseName $roomCode (floor $floor)';
+    }
+    return "$baseName(floor $floor)";
   }
 }

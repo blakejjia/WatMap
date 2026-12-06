@@ -45,17 +45,34 @@ List<Polyline> _paths(MapTriedFoundRoute state, BuildContext context) {
   if (state.route.paths.isEmpty) return [];
   final colorScheme = Theme.of(context).colorScheme;
   final nonStairs =
-      state.route.paths.where((p) => p.pathType != PATH_STAIRS).toList();
+      state.route.paths.where((p) => !p.isVertical()).toList();
   if (nonStairs.isEmpty) return [];
 
   final List<Polyline> casingLayer = [];
   final List<Polyline> coreLayer = [];
   final lookup = state.route.buildLocationLookup(state.map);
+  final bool indoorZoomActive = state.camera.zoom >= MapBloc.indoorZoomThreshold;
+  final buildingsWithPlans = state.map.buildingsWithFloorPlans;
 
   for (int i = 0; i < nonStairs.length; i++) {
     final path = nonStairs[i];
     final points = _segmentPoints(path, state.map, locationLookup: lookup);
     if (points.length < 2) continue;
+
+    final locA = lookup[path.locAId];
+    final locB = lookup[path.locBId];
+    double floorOpacity = 1.0;
+    if (indoorZoomActive &&
+        path.pathType == PATH_INSIDE &&
+        locA?.buildingId != null &&
+        buildingsWithPlans.contains(locA!.buildingId)) {
+      final selectedFl = state.selectedFloorFor(locA.buildingId!);
+      final sameFloor =
+          locA.floor == selectedFl || locB?.floor == selectedFl;
+      if (!sameFloor) {
+        floorOpacity = 0.22;
+      }
+    }
 
     switch (path.pathType) {
       case PATH_BRIDGE:
@@ -136,19 +153,19 @@ List<Polyline> _paths(MapTriedFoundRoute state, BuildContext context) {
         );
       case PATH_INSIDE:
       default:
-        // Solid indoor corridor
+        // Solid indoor corridor (dimmed when viewing a different floor of this building)
         casingLayer.add(
           Polyline(
             points: points,
             strokeWidth: 7.5,
-            color: colorScheme.surface.withValues(alpha: 0.92),
+            color: colorScheme.surface.withValues(alpha: 0.92 * floorOpacity),
           ),
         );
         coreLayer.add(
           Polyline(
             points: points,
             strokeWidth: 4.5,
-            color: colorScheme.primary,
+            color: colorScheme.primary.withValues(alpha: floorOpacity),
           ),
         );
     }
@@ -251,4 +268,99 @@ List<Marker> _pathBadges(MapTriedFoundRoute state, BuildContext context) {
   }
 
   return badges;
+}
+
+/// Interactive floor-change badges placed at stairs/elevator transitions when zoomed in.
+/// Tapping a badge switches the active floor picker to the destination floor.
+List<Marker> _verticalChangeBadges(
+  MapTriedFoundRoute state,
+  BuildContext context,
+) {
+  if (state.camera.zoom < 17.0 || state.route.paths.isEmpty) return const [];
+
+  final colorScheme = Theme.of(context).colorScheme;
+  final textTheme = Theme.of(context).textTheme;
+  final double rotation = -state.camera.rotation * pi / 180;
+  final lookup = state.route.buildLocationLookup(state.map);
+  final List<Marker> markers = [];
+
+  for (final path in state.route.paths) {
+    if (!path.isVertical()) continue;
+    final locA = lookup[path.locAId];
+    final locB = lookup[path.locBId];
+    if (locA == null || locB == null || locA.buildingId == null) continue;
+    final buildingId = locA.buildingId!;
+    if (!state.map.buildingsWithFloorPlans.contains(buildingId)) continue;
+
+    final currentFloor = state.selectedFloorFor(buildingId);
+    final int targetFloor =
+        currentFloor == locB.floor ? locA.floor : locB.floor;
+    final bool goingUp = locB.floor > locA.floor;
+    final targetPlan = state.map.floorPlanFor(buildingId, targetFloor);
+    final floorText = targetPlan?.floorLabel ?? '${targetFloor}F';
+    final arrow = goingUp ? '↑' : '↓';
+    final point =
+        currentFloor == locB.floor
+            ? LatLng(locB.lat, locB.lng)
+            : LatLng(locA.lat, locA.lng);
+
+    markers.add(
+      Marker(
+        point: point,
+        width: 66,
+        height: 28,
+        alignment: Alignment.center,
+        child: Transform.rotate(
+          angle: rotation,
+          child: GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTap: () {
+              context.read<MapBloc>().add(
+                MapSelectFloor(buildingId, targetFloor),
+              );
+            },
+            child: Center(
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 3),
+                decoration: BoxDecoration(
+                  color: colorScheme.secondaryContainer,
+                  borderRadius: BorderRadius.circular(12),
+                  border: Border.all(color: colorScheme.primary, width: 1.4),
+                  boxShadow: [
+                    BoxShadow(
+                      color: colorScheme.shadow.withValues(alpha: 0.25),
+                      blurRadius: 4,
+                      offset: const Offset(0, 1),
+                    ),
+                  ],
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    PathTypeIcon(
+                      pathType: path.pathType,
+                      color: colorScheme.onSecondaryContainer,
+                      size: 12,
+                    ),
+                    const SizedBox(width: 2),
+                    Text(
+                      '$arrow$floorText',
+                      style: textTheme.labelSmall?.copyWith(
+                        color: colorScheme.onSecondaryContainer,
+                        fontWeight: FontWeight.w700,
+                        fontSize: 10,
+                        height: 1.0,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  return markers;
 }

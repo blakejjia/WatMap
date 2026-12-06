@@ -37,6 +37,7 @@ class PathTypeIcon extends StatelessWidget {
         painter: _TunnelIconPainter(color: color),
       ),
       PATH_STAIRS => Icon(Icons.stairs_outlined, size: size, color: color),
+      PATH_ELEVATOR => Icon(Icons.elevator_outlined, size: size, color: color),
       PATH_OUTSIDE => Icon(
         Icons.directions_walk_rounded,
         size: size,

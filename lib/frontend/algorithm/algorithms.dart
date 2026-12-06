@@ -61,12 +61,16 @@ extension AlgorPath on MyPath {
     return pathType == PATH_STAIRS;
   }
 
+  bool isVertical() {
+    return pathType == PATH_STAIRS || pathType == PATH_ELEVATOR;
+  }
+
   bool isBridgeOrTunnel() {
     return pathType == PATH_BRIDGE || pathType == PATH_TUNNEL;
   }
 
   List<LatLng> getRoute(MyMap map, {Location? locA, Location? locB}) {
-    if (pathType == PATH_STAIRS) {
+    if (isVertical()) {
       return [];
     }
     final rawPoints = route?["route"] as List<dynamic>?;
@@ -92,17 +96,21 @@ extension AlgorPath on MyPath {
     Location? locA,
     Location? locB,
   }) {
-    if (pathType == PATH_STAIRS) {
+    if (isVertical()) {
       final a = locA ?? map.locations.firstWhere((e) => e.id == locAId);
       final b = locB ?? map.locations.firstWhere((e) => e.id == locBId);
-      return (a.floor - b.floor).abs() * AppStrings.stairsCost;
+      final unitCost =
+          pathType == PATH_ELEVATOR
+              ? AppStrings.elevatorCost
+              : AppStrings.stairsCost;
+      return (a.floor - b.floor).abs() * unitCost;
     }
     // Score edges using full polyline distance and weather multiplier.
     return getMeter(map, locA: locA, locB: locB) * typeMultiplier(weather);
   }
 
   double getMeter(MyMap map, {Location? locA, Location? locB}) {
-    if (pathType == PATH_STAIRS) {
+    if (isVertical()) {
       return 0;
     }
     final a = locA ?? map.locations.firstWhere((e) => e.id == locAId);
@@ -137,11 +145,14 @@ extension AlgorPath on MyPath {
   }
 
   double getTime(MyMap map, {Location? locA, Location? locB}) {
-    if (pathType == PATH_STAIRS) {
+    if (isVertical()) {
       final a = locA ?? map.locations.firstWhere((e) => e.id == locAId);
       final b = locB ?? map.locations.firstWhere((e) => e.id == locBId);
       final int floorDifference = (a.floor - b.floor).abs();
-      return 50 + (floorDifference - 1) * 30;
+      if (pathType == PATH_ELEVATOR) {
+        return 40 + math.max(0, floorDifference - 1) * 15;
+      }
+      return 50 + math.max(0, floorDifference - 1) * 30;
     }
     return getMeter(map, locA: locA, locB: locB) / AppStrings.walkSpeed;
   }
@@ -152,7 +163,7 @@ extension AlgorRoute on MyRoute {
     final lookup = buildLocationLookup(map);
     final List<LatLng> route = [];
     for (final p in paths) {
-      if (p.pathType == PATH_STAIRS) continue;
+      if (p.isVertical()) continue;
       route.addAll(
         p.getRoute(map, locA: lookup[p.locAId], locB: lookup[p.locBId]),
       );
@@ -189,7 +200,7 @@ extension AlgorRoute on MyRoute {
   int getStairsCount() {
     int stairsCount = 0;
     for (final path in paths) {
-      if (path.pathType == PATH_STAIRS) {
+      if (path.isVertical()) {
         stairsCount++;
       }
     }

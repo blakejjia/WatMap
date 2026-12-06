@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from typing import Any, Callable
 
-from .store import MapStudioStore, PATH_TYPES
+from .store import MapStudioStore, PATH_TYPES, VERTICAL_PATH_TYPES
 
 PROTOCOL_VERSION = "2025-03-26"
 
@@ -112,12 +112,14 @@ TOOLS: list[dict[str, Any]] = [
             "floor": {"type": "integer", "default": 1},
             "building": {"type": ["string", "null"], "description": "Optional building name or ID (null for outdoor junction)."},
             "location_id": {"type": "string", "description": "Optional explicit UUID."},
+            "kind": {"type": "string", "description": "Optional node role: hub, corridor, room, stairs, elevator, entrance, portal, washroom."},
+            "room_code": {"type": "string", "description": "Optional room number/code (e.g. '168', '271')."},
         },
         required=["name", "lat", "lng"],
     ),
     _tool_def(
         "update_location",
-        "Update an existing Location's name, coordinates, floor, or building assignment.",
+        "Update an existing Location's name, coordinates, floor, building, kind, or room_code.",
         {
             "location_id": {"type": "string"},
             "name": {"type": "string"},
@@ -125,6 +127,8 @@ TOOLS: list[dict[str, Any]] = [
             "lng": {"type": "number"},
             "floor": {"type": "integer"},
             "building": {"type": ["string", "null"]},
+            "kind": {"type": ["string", "null"]},
+            "room_code": {"type": ["string", "null"]},
         },
         required=["location_id"],
     ),
@@ -213,7 +217,7 @@ TOOLS: list[dict[str, Any]] = [
             },
             "segment_types": {
                 "type": "array",
-                "items": {"type": "string", "enum": [t for t in PATH_TYPES if t != "STAIRS"]},
+                "items": {"type": "string", "enum": [t for t in PATH_TYPES if t not in VERTICAL_PATH_TYPES]},
                 "description": "Length must be len(split_points) + 1, ordered from loc_a to loc_b.",
             },
             "portal_names": {"type": "array", "items": {"type": "string"}},
@@ -248,6 +252,106 @@ TOOLS: list[dict[str, Any]] = [
         "undo_last_change",
         "Revert the most recent Map Studio mutation (location/path edit, split, delete, or deduplicate).",
         {},
+    ),
+    _tool_def(
+        "list_floor_plans",
+        "List calibrated indoor floor plans, optionally filtered by building name or ID.",
+        {"building": {"type": "string", "description": "Optional building short name, full name, or ID."}},
+    ),
+    _tool_def(
+        "upsert_floor_plan",
+        "Create or update a georeferenced FloorPlan (3 affine corner lat/lng points) in floor_plans.json.",
+        {
+            "building": {"type": "string"},
+            "floor": {"type": "integer"},
+            "floor_label": {"type": "string", "description": "Display label e.g. '1F', '2F', 'B'."},
+            "image_asset": {"type": "string", "description": "Relative asset path e.g. 'assets/floorplans/B1/1.webp'."},
+            "image_width": {"type": "integer"},
+            "image_height": {"type": "integer"},
+            "top_left": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+            "bottom_left": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+            "bottom_right": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+            "plan_id": {"type": "string"},
+        },
+        required=["building", "floor", "floor_label", "image_asset", "image_width", "image_height", "top_left", "bottom_left", "bottom_right"],
+    ),
+    _tool_def(
+        "delete_floor_plan",
+        "Delete a FloorPlan entry by ID.",
+        {"plan_id": {"type": "string"}},
+        required=["plan_id"],
+    ),
+    _tool_def(
+        "pixel_to_latlng",
+        "Convert a list of [x, y] pixel coordinates on a calibrated floor plan into [lat, lng] coordinates.",
+        {
+            "building": {"type": "string"},
+            "floor": {"type": "integer"},
+            "points": {
+                "type": "array",
+                "items": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+            },
+        },
+        required=["building", "floor", "points"],
+    ),
+    _tool_def(
+        "inspect_building_connections",
+        "Inspect a building's floor plans, all existing locations, internal paths, and external cross-building/outdoor paths without reading raw JSON files.",
+        {"building": {"type": "string"}},
+        required=["building"],
+    ),
+    _tool_def(
+        "bulk_upsert_indoor_graph",
+        "Atomically create/update indoor locations (using lat/lng or pixel px/py) and paths for a building, with optional auto-snapping of rooms onto the nearest same-floor corridor edge.",
+        {
+            "building": {"type": "string"},
+            "locations": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "id": {"type": "string"},
+                        "temp_id": {"type": "string"},
+                        "name": {"type": "string"},
+                        "floor": {"type": "integer"},
+                        "kind": {"type": "string"},
+                        "room_code": {"type": "string"},
+                        "lat": {"type": "number"},
+                        "lng": {"type": "number"},
+                        "px": {"type": "number"},
+                        "py": {"type": "number"},
+                    },
+                },
+            },
+            "paths": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "loc_a": {"type": "string"},
+                        "loc_b": {"type": "string"},
+                        "path_type": {"type": "string", "enum": list(PATH_TYPES)},
+                        "floor": {"type": "integer"},
+                        "waypoints": {"type": "array"},
+                        "waypoints_px": {"type": "array"},
+                    },
+                },
+            },
+            "remove_location_ids": {"type": "array", "items": {"type": "string"}},
+            "remove_path_ids": {"type": "array", "items": {"type": "string"}},
+            "auto_snap_rooms": {"type": "boolean", "default": True},
+        },
+        required=["building"],
+    ),
+    _tool_def(
+        "find_route_locations",
+        "Compute exact WatMap A* route between two specific Location IDs (e.g. two rooms across floors/buildings).",
+        {
+            "start_location_id": {"type": "string"},
+            "end_location_id": {"type": "string"},
+            "weather": {"type": "string", "enum": ["snowy", "sunny"], "default": "snowy"},
+        },
+        required=["start_location_id", "end_location_id"],
     ),
 ]
 
@@ -440,6 +544,8 @@ class MCPDispatcher:
                 floor=args.get("floor", 1),
                 building=args.get("building"),
                 location_id=args.get("location_id"),
+                kind=args.get("kind"),
+                room_code=args.get("room_code"),
             )
             self._emit(
                 "graph_changed",
@@ -456,7 +562,7 @@ class MCPDispatcher:
 
         if name == "update_location":
             kwargs: dict[str, Any] = {}
-            for k in ("name", "lat", "lng", "floor", "building"):
+            for k in ("name", "lat", "lng", "floor", "building", "kind", "room_code"):
                 if k in args:
                     kwargs[k] = args[k]
             loc = self.store.update_location(args["location_id"], **kwargs)
@@ -683,6 +789,90 @@ class MCPDispatcher:
                 },
             )
             return res
+
+        if name == "list_floor_plans":
+            return self.store.list_floor_plans(building=args.get("building"))
+
+        if name == "upsert_floor_plan":
+            fp = self.store.upsert_floor_plan(
+                building=args["building"],
+                floor=args["floor"],
+                floor_label=args["floor_label"],
+                image_asset=args["image_asset"],
+                image_width=args["image_width"],
+                image_height=args["image_height"],
+                top_left=args["top_left"],
+                bottom_left=args["bottom_left"],
+                bottom_right=args["bottom_right"],
+                plan_id=args.get("plan_id"),
+            )
+            self._emit(
+                "graph_changed",
+                {
+                    "source": "mcp",
+                    "action": "upsert_floor_plan",
+                    "entity_type": "floor_plan",
+                    "entity_id": fp["id"],
+                    "focus_latlng": [
+                        (fp["bounds"]["north"] + fp["bounds"]["south"]) / 2.0,
+                        (fp["bounds"]["east"] + fp["bounds"]["west"]) / 2.0,
+                    ],
+                    "message": f"MCP upserted floor plan {fp['id']}",
+                },
+            )
+            return fp
+
+        if name == "delete_floor_plan":
+            res = self.store.delete_floor_plan(args["plan_id"])
+            self._emit(
+                "graph_changed",
+                {
+                    "source": "mcp",
+                    "action": "delete_floor_plan",
+                    "entity_type": "floor_plan",
+                    "entity_id": args["plan_id"],
+                    "message": f"MCP deleted floor plan {args['plan_id']}",
+                },
+            )
+            return res
+
+        if name == "pixel_to_latlng":
+            return {
+                "building": args["building"],
+                "floor": args["floor"],
+                "latlngs": self.store.convert_pixel_to_latlng(
+                    args["building"], int(args["floor"]), args["points"]
+                ),
+            }
+
+        if name == "inspect_building_connections":
+            return self.store.inspect_building_connections(args["building"])
+
+        if name == "bulk_upsert_indoor_graph":
+            res = self.store.bulk_upsert_indoor_graph(
+                building=args["building"],
+                locations=args.get("locations"),
+                paths=args.get("paths"),
+                remove_location_ids=args.get("remove_location_ids"),
+                remove_path_ids=args.get("remove_path_ids"),
+                auto_snap_rooms=bool(args.get("auto_snap_rooms", True)),
+            )
+            self._emit(
+                "graph_changed",
+                {
+                    "source": "mcp",
+                    "action": "bulk_upsert_indoor_graph",
+                    "message": f"MCP updated indoor graph for {res['building']} (+{res['created_locations_count']} nodes, +{res['created_paths_count']} paths)",
+                },
+            )
+            return res
+
+        if name == "find_route_locations":
+            return self.store.find_route_locations(
+                args["start_location_id"],
+                args["end_location_id"],
+                weather=args.get("weather", "snowy"),
+            )
 
         raise ValueError(f"Unknown tool: {name}")
 

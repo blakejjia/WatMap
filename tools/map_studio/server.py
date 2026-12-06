@@ -30,6 +30,7 @@ else:
     from .store import MapStudioStore
 
 STATIC_DIR = (Path(__file__).resolve().parent / "static").resolve()
+FLOORPLANS_DIR = (Path(__file__).resolve().parents[2] / "assets" / "floorplans").resolve()
 
 
 class EventBus:
@@ -205,6 +206,26 @@ class WatMapRequestHandler(BaseHTTPRequestHandler):
         if path.startswith("/static/"):
             self._serve_static(path[len("/static/") :])
             return
+        if path.startswith("/assets/floorplans/"):
+            rel = urllib.parse.unquote(path[len("/assets/floorplans/") :]).lstrip("/")
+            target = (FLOORPLANS_DIR / rel).resolve()
+            if not str(target).startswith(str(FLOORPLANS_DIR)) or not target.is_file():
+                self._send_error_json(HTTPStatus.NOT_FOUND, f"Floorplan not found: {rel}")
+                return
+            mime, _ = mimetypes.guess_type(str(target))
+            if target.suffix.lower() == ".webp":
+                mime = "image/webp"
+            data = target.read_bytes()
+            try:
+                self.send_response(HTTPStatus.OK)
+                self.send_header("Content-Type", mime or "application/octet-stream")
+                self.send_header("Content-Length", str(len(data)))
+                self.send_header("Cache-Control", "no-cache")
+                self.end_headers()
+                self.wfile.write(data)
+            except (BrokenPipeError, ConnectionResetError):
+                pass
+            return
         if path == "/api/events":
             self._serve_sse()
             return
@@ -243,6 +264,33 @@ class WatMapRequestHandler(BaseHTTPRequestHandler):
                 weather = qs.get("weather", ["snowy"])[0]
                 res = self.server.store.find_route_points(slat, slng, elat, elng, weather=weather)
                 self._send_json(HTTPStatus.OK, res)
+            except Exception as exc:
+                self._send_error_json(HTTPStatus.BAD_REQUEST, str(exc))
+            return
+        if path == "/api/route-locations":
+            self.server.store.reload_if_changed()
+            try:
+                sid = qs.get("start_id", [""])[0]
+                eid = qs.get("end_id", [""])[0]
+                weather = qs.get("weather", ["snowy"])[0]
+                res = self.server.store.find_route_locations(sid, eid, weather=weather)
+                self._send_json(HTTPStatus.OK, res)
+            except Exception as exc:
+                self._send_error_json(HTTPStatus.BAD_REQUEST, str(exc))
+            return
+        if path == "/api/floor-plans":
+            self.server.store.reload_if_changed()
+            b_q = qs.get("building", [None])[0]
+            try:
+                self._send_json(HTTPStatus.OK, self.server.store.list_floor_plans(building=b_q))
+            except Exception as exc:
+                self._send_error_json(HTTPStatus.BAD_REQUEST, str(exc))
+            return
+        if path.startswith("/api/building-connections/"):
+            self.server.store.reload_if_changed()
+            b_ref = urllib.parse.unquote(path[len("/api/building-connections/") :])
+            try:
+                self._send_json(HTTPStatus.OK, self.server.store.inspect_building_connections(b_ref))
             except Exception as exc:
                 self._send_error_json(HTTPStatus.BAD_REQUEST, str(exc))
             return
@@ -306,6 +354,8 @@ class WatMapRequestHandler(BaseHTTPRequestHandler):
                     floor=body.get("floor", 1),
                     building=body.get("building"),
                     location_id=body.get("id"),
+                    kind=body.get("kind"),
+                    room_code=body.get("room_code"),
                 )
                 self.server.bus.publish(
                     "graph_changed",
@@ -401,6 +451,58 @@ class WatMapRequestHandler(BaseHTTPRequestHandler):
                 self._send_json(HTTPStatus.OK, res)
                 return
 
+            if path == "/api/floor-plans":
+                fp = self.server.store.upsert_floor_plan(
+                    building=body["building"],
+                    floor=body["floor"],
+                    floor_label=body.get("floor_label", f"{body['floor']}F"),
+                    image_asset=body["image_asset"],
+                    image_width=body["image_width"],
+                    image_height=body["image_height"],
+                    top_left=body["top_left"],
+                    bottom_left=body["bottom_left"],
+                    bottom_right=body["bottom_right"],
+                    plan_id=body.get("id"),
+                )
+                self.server.bus.publish(
+                    "graph_changed",
+                    {
+                        "source": "ui",
+                        "action": "upsert_floor_plan",
+                        "entity_type": "floor_plan",
+                        "entity_id": fp["id"],
+                        "focus_latlng": [
+                            (fp["bounds"]["north"] + fp["bounds"]["south"]) / 2.0,
+                            (fp["bounds"]["east"] + fp["bounds"]["west"]) / 2.0,
+                        ],
+                        "message": f"Updated floor plan {fp['id']}",
+                    },
+                    self.server.store.revision,
+                )
+                self._send_json(HTTPStatus.OK, fp)
+                return
+
+            if path == "/api/indoor-graph":
+                res = self.server.store.bulk_upsert_indoor_graph(
+                    building=body["building"],
+                    locations=body.get("locations"),
+                    paths=body.get("paths"),
+                    remove_location_ids=body.get("remove_location_ids"),
+                    remove_path_ids=body.get("remove_path_ids"),
+                    auto_snap_rooms=bool(body.get("auto_snap_rooms", True)),
+                )
+                self.server.bus.publish(
+                    "graph_changed",
+                    {
+                        "source": "ui",
+                        "action": "bulk_upsert_indoor_graph",
+                        "message": f"Updated indoor graph for {res['building']}",
+                    },
+                    self.server.store.revision,
+                )
+                self._send_json(HTTPStatus.OK, res)
+                return
+
             if path == "/api/ui-event":
                 ev_type = body.get("type", "graph_changed")
                 payload = body.get("payload") or {}
@@ -427,7 +529,11 @@ class WatMapRequestHandler(BaseHTTPRequestHandler):
         try:
             if path.startswith("/api/locations/"):
                 lid = urllib.parse.unquote(path[len("/api/locations/") :])
-                kwargs = {k: body[k] for k in ("name", "lat", "lng", "floor", "building") if k in body}
+                kwargs = {
+                    k: body[k]
+                    for k in ("name", "lat", "lng", "floor", "building", "kind", "room_code")
+                    if k in body
+                }
                 updated = self.server.store.update_location(lid, **kwargs)
                 self.server.bus.publish(
                     "graph_changed",
@@ -442,6 +548,23 @@ class WatMapRequestHandler(BaseHTTPRequestHandler):
                     self.server.store.revision,
                 )
                 self._send_json(HTTPStatus.OK, updated)
+                return
+
+            if path.startswith("/api/floor-plans/"):
+                fpid = urllib.parse.unquote(path[len("/api/floor-plans/") :])
+                res = self.server.store.delete_floor_plan(fpid)
+                self.server.bus.publish(
+                    "graph_changed",
+                    {
+                        "source": "ui",
+                        "action": "delete_floor_plan",
+                        "entity_type": "floor_plan",
+                        "entity_id": fpid,
+                        "message": f"Deleted floor plan {fpid}",
+                    },
+                    self.server.store.revision,
+                )
+                self._send_json(HTTPStatus.OK, res)
                 return
 
             if path.startswith("/api/paths/"):
@@ -513,6 +636,23 @@ class WatMapRequestHandler(BaseHTTPRequestHandler):
                         "entity_type": "location",
                         "entity_id": lid,
                         "message": f"Deleted location {res['deleted_location']['name']}",
+                    },
+                    self.server.store.revision,
+                )
+                self._send_json(HTTPStatus.OK, res)
+                return
+
+            if path.startswith("/api/floor-plans/"):
+                fpid = urllib.parse.unquote(path[len("/api/floor-plans/") :])
+                res = self.server.store.delete_floor_plan(fpid)
+                self.server.bus.publish(
+                    "graph_changed",
+                    {
+                        "source": "ui",
+                        "action": "delete_floor_plan",
+                        "entity_type": "floor_plan",
+                        "entity_id": fpid,
+                        "message": f"Deleted floor plan {fpid}",
                     },
                     self.server.store.revision,
                 )

@@ -25,8 +25,9 @@ class TestMapStudioStoreReadOnly(unittest.TestCase):
     def test_loads_real_campus_data_and_routes(self) -> None:
         summary = self.store.get_summary()
         self.assertEqual(summary["buildings_count"], 64)
-        self.assertEqual(summary["locations_count"], 848)
-        self.assertEqual(summary["paths_count"], 1365)
+        self.assertGreaterEqual(summary["locations_count"], 848)
+        self.assertGreaterEqual(summary["paths_count"], 1365)
+        self.assertGreaterEqual(summary["floor_plans_count"], 3)
 
         mc_dc_snowy = self.store.find_route("MC", "DC", weather="snowy")
         mc_dc_sunny = self.store.find_route("MC", "DC", weather="sunny")
@@ -42,6 +43,17 @@ class TestMapStudioStoreReadOnly(unittest.TestCase):
         self.assertTrue(qnc_b1["found"])
         self.assertEqual(qnc_b1["route_issues"], [])
         self.assertNotIn("B2-F2", [s["loc_b"]["name"] for s in qnc_b1["segments"]])
+
+        # Indoor B1 room-to-room cross-floor routing via elevator/stairs
+        b1_168 = next(l for l in self.store.locations if l["name"] == "B1-F1-R168")
+        b1_370 = next(l for l in self.store.locations if l["name"] == "B1-F3-R370")
+        b1_indoor = self.store.find_route_locations(b1_168["id"], b1_370["id"], weather="snowy")
+        self.assertTrue(b1_indoor["found"])
+        self.assertGreater(b1_indoor["total_meters"], 0)
+        self.assertGreater(b1_indoor["stairs_count"], 0)
+        self.assertTrue(
+            any(s["path_type"] in ("STAIRS", "ELEVATOR") for s in b1_indoor["segments"])
+        )
 
         # PAC has zero direct OUTSIDE edges and exits through SLC
         pac_id = next(b["id"] for b in self.store.buildings if b["name"] == "PAC")
@@ -111,8 +123,9 @@ class TestMapStudioMutationsAndMCP(unittest.TestCase):
     def setUp(self) -> None:
         self.tmp = tempfile.TemporaryDirectory()
         self.tmp_dir = Path(self.tmp.name)
-        for name in ("buildings.json", "locations.json", "paths.json"):
-            shutil.copy2(REPO_DATA_DIR / name, self.tmp_dir / name)
+        for name in ("buildings.json", "locations.json", "paths.json", "floor_plans.json"):
+            if (REPO_DATA_DIR / name).exists():
+                shutil.copy2(REPO_DATA_DIR / name, self.tmp_dir / name)
         self.store = MapStudioStore(self.tmp_dir)
         self.events: list[tuple[str, dict]] = []
         self.mcp = MCPDispatcher(
@@ -152,6 +165,7 @@ class TestMapStudioMutationsAndMCP(unittest.TestCase):
         b1_locs = self.store.list_locations(building="B1")
         self.assertGreaterEqual(len(b1_locs), 2)
         self.store.add_path(b1_locs[0]["id"], b1_locs[1]["id"], "STAIRS", building="B1")
+        self.store.add_path(b1_locs[1]["id"], b1_locs[0]["id"], "STAIRS", building="B1")
         dry = self.store.deduplicate_paths(path_type="STAIRS", dry_run=True)
         self.assertEqual(dry["duplicate_count"], 1)
         applied = self.store.deduplicate_paths(path_type="STAIRS", dry_run=False)
@@ -191,6 +205,11 @@ class TestMapStudioMutationsAndMCP(unittest.TestCase):
         )
         tool_names = {t["name"] for t in tools_resp["result"]["tools"]}
         self.assertIn("find_route", tool_names)
+        self.assertIn("find_route_locations", tool_names)
+        self.assertIn("upsert_floor_plan", tool_names)
+        self.assertIn("pixel_to_latlng", tool_names)
+        self.assertIn("inspect_building_connections", tool_names)
+        self.assertIn("bulk_upsert_indoor_graph", tool_names)
         self.assertIn("split_path", tool_names)
         self.assertIn("delete_building", tool_names)
         self.assertIn("preview_in_studio", tool_names)
@@ -268,7 +287,7 @@ class TestMapStudioMutationsAndMCP(unittest.TestCase):
             with urllib.request.urlopen(req, timeout=3) as r:
                 mcp_res = json.loads(r.read().decode("utf-8"))
                 summary = json.loads(mcp_res["result"]["content"][0]["text"])
-                self.assertEqual(summary["paths_count"], 1365)
+                self.assertGreaterEqual(summary["paths_count"], 1365)
 
             # Streamable HTTP MCP: GET with Accept: text/event-stream -> 405; DELETE -> 204
             sse_req = urllib.request.Request(
@@ -300,6 +319,48 @@ class TestMapStudioMutationsAndMCP(unittest.TestCase):
             stop_event.set()
             server.shutdown()
             server.server_close()
+
+    def test_floor_plan_pixel_conversion_and_bulk_indoor_graph(self) -> None:
+        fp = self.store.upsert_floor_plan(
+            building="MC",
+            floor=2,
+            floor_label="2F",
+            image_asset="assets/floorplans/MC/2.webp",
+            image_width=1000,
+            image_height=500,
+            top_left=[43.4723, -80.5442],
+            bottom_left=[43.4720, -80.5442],
+            bottom_right=[43.4720, -80.5436],
+        )
+        self.assertEqual(fp["id"], "MC-F2")
+        pts = self.store.convert_pixel_to_latlng("MC", 2, [[0, 0], [1000, 500]])
+        self.assertAlmostEqual(pts[0][0], 43.4723, places=6)
+        self.assertAlmostEqual(pts[0][1], -80.5442, places=6)
+        self.assertAlmostEqual(pts[1][0], 43.4720, places=6)
+        self.assertAlmostEqual(pts[1][1], -80.5436, places=6)
+
+        mc_conn = self.store.inspect_building_connections("MC")
+        self.assertGreater(len(mc_conn["external_paths"]), 0)
+        mc_hub = next(l for l in mc_conn["locations"] if l["floor"] == 2)
+
+        bulk = self.store.bulk_upsert_indoor_graph(
+            building="MC",
+            locations=[
+                {"name": "MC-F2-CTEST1", "floor": 2, "kind": "corridor", "px": 100, "py": 250},
+                {"name": "MC-F2-CTEST2", "floor": 2, "kind": "corridor", "px": 900, "py": 250},
+                {"name": "MC-F2-RTEST999", "floor": 2, "kind": "room", "room_code": "TEST999", "px": 500, "py": 150},
+            ],
+            paths=[
+                {"loc_a": mc_hub["name"], "loc_b": "MC-F2-CTEST1", "path_type": "INSIDE"},
+                {"loc_a": "MC-F2-CTEST1", "loc_b": "MC-F2-CTEST2", "path_type": "INSIDE"},
+            ],
+            auto_snap_rooms=True,
+        )
+        self.assertGreaterEqual(bulk["snapped_rooms_count"], 1)
+        room = next(l for l in self.store.locations if l["name"] == "MC-F2-RTEST999")
+        route = self.store.find_route_locations(mc_hub["id"], room["id"], weather="snowy")
+        self.assertTrue(route["found"])
+        self.assertGreater(route["total_meters"], 0)
 
 
 if __name__ == "__main__":

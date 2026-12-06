@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart' show immutable;
 const String PATH_OUTSIDE = "OUTSIDE";
 const String PATH_INSIDE = "INSIDE";
 const String PATH_STAIRS = "STAIRS";
+const String PATH_ELEVATOR = "ELEVATOR";
 const String PATH_TUNNEL = "TUNNEL";
 const String PATH_BRIDGE = "BRIDGE";
 const String PATH_BRIEFLY_OUTSIDE = "BRIEFLY_OUTSIDE";

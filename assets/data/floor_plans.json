@@ -1,0 +1,5042 @@
+[
+  {
+    "id": "AL-F0",
+    "building_id": "76a5c9a3-8661-48b2-a3a8-05647b1bde34",
+    "building_name": "AL",
+    "floor": 0,
+    "floor_label": "B",
+    "image_asset": "assets/floorplans/AL/0.webp",
+    "image_width": 2000,
+    "image_height": 1791,
+    "corners": {
+      "top_left": [
+        43.4685949,
+        -80.5419985
+      ],
+      "bottom_left": [
+        43.4689468,
+        -80.5422375
+      ],
+      "bottom_right": [
+        43.4691405,
+        -80.5416961
+      ]
+    },
+    "bounds": {
+      "north": 43.4691405,
+      "south": 43.4685949,
+      "east": -80.5414571,
+      "west": -80.5422375
+    }
+  },
+  {
+    "id": "AL-F1",
+    "building_id": "76a5c9a3-8661-48b2-a3a8-05647b1bde34",
+    "building_name": "AL",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/AL/1.webp",
+    "image_width": 1853,
+    "image_height": 1693,
+    "corners": {
+      "top_left": [
+        43.4685878,
+        -80.5419814
+      ],
+      "bottom_left": [
+        43.4689445,
+        -80.5422237
+      ],
+      "bottom_right": [
+        43.469137,
+        -80.5416857
+      ]
+    },
+    "bounds": {
+      "north": 43.469137,
+      "south": 43.4685878,
+      "east": -80.5414434,
+      "west": -80.5422237
+    }
+  },
+  {
+    "id": "AL-F2",
+    "building_id": "76a5c9a3-8661-48b2-a3a8-05647b1bde34",
+    "building_name": "AL",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/AL/2.webp",
+    "image_width": 1845,
+    "image_height": 1693,
+    "corners": {
+      "top_left": [
+        43.4686117,
+        -80.5419495
+      ],
+      "bottom_left": [
+        43.4689436,
+        -80.542175
+      ],
+      "bottom_right": [
+        43.4691219,
+        -80.5416766
+      ]
+    },
+    "bounds": {
+      "north": 43.4691219,
+      "south": 43.4686117,
+      "east": -80.5414511,
+      "west": -80.542175
+    }
+  },
+  {
+    "id": "AVR-F1",
+    "building_id": "c841d290-bab8-4615-a587-b28729df8a81",
+    "building_name": "AVR",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/AVR/1.webp",
+    "image_width": 2000,
+    "image_height": 1250,
+    "corners": {
+      "top_left": [
+        43.474034,
+        -80.5394626
+      ],
+      "bottom_left": [
+        43.4739142,
+        -80.5397701
+      ],
+      "bottom_right": [
+        43.4742713,
+        -80.5400345
+      ]
+    },
+    "bounds": {
+      "north": 43.4743911,
+      "south": 43.4739142,
+      "east": -80.5394626,
+      "west": -80.5400345
+    }
+  },
+  {
+    "id": "B1-F1",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "building_name": "B1",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/B1/1.webp",
+    "image_width": 2000,
+    "image_height": 858,
+    "corners": {
+      "top_left": [
+        43.4712398,
+        -80.5430779
+      ],
+      "bottom_left": [
+        43.4710605,
+        -80.5435764
+      ],
+      "bottom_right": [
+        43.4702171,
+        -80.5430003
+      ]
+    },
+    "bounds": {
+      "north": 43.4712398,
+      "south": 43.4702171,
+      "east": -80.5425018,
+      "west": -80.5435764
+    }
+  },
+  {
+    "id": "B1-F2",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "building_name": "B1",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/B1/2.webp",
+    "image_width": 2000,
+    "image_height": 835,
+    "corners": {
+      "top_left": [
+        43.4712581,
+        -80.5430977
+      ],
+      "bottom_left": [
+        43.4710792,
+        -80.5435957
+      ],
+      "bottom_right": [
+        43.4702134,
+        -80.5430053
+      ]
+    },
+    "bounds": {
+      "north": 43.4712581,
+      "south": 43.4702134,
+      "east": -80.5425073,
+      "west": -80.5435957
+    }
+  },
+  {
+    "id": "B1-F3",
+    "building_id": "4b2a01b2-44c6-43b8-a2ec-a980b24b9a4f",
+    "building_name": "B1",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/B1/3.webp",
+    "image_width": 2000,
+    "image_height": 1164,
+    "corners": {
+      "top_left": [
+        43.4712353,
+        -80.5430786
+      ],
+      "bottom_left": [
+        43.4710564,
+        -80.5435768
+      ],
+      "bottom_right": [
+        43.4704351,
+        -80.5431531
+      ]
+    },
+    "bounds": {
+      "north": 43.4712353,
+      "south": 43.4704351,
+      "east": -80.5426549,
+      "west": -80.5435768
+    }
+  },
+  {
+    "id": "B2-F1",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "building_name": "B2",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/B2/1.webp",
+    "image_width": 2000,
+    "image_height": 864,
+    "corners": {
+      "top_left": [
+        43.4707988,
+        -80.543144
+      ],
+      "bottom_left": [
+        43.4710862,
+        -80.5433422
+      ],
+      "bottom_right": [
+        43.4707531,
+        -80.5442596
+      ]
+    },
+    "bounds": {
+      "north": 43.4710862,
+      "south": 43.4704657,
+      "east": -80.543144,
+      "west": -80.5442596
+    }
+  },
+  {
+    "id": "B2-F2",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "building_name": "B2",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/B2/2.webp",
+    "image_width": 2000,
+    "image_height": 864,
+    "corners": {
+      "top_left": [
+        43.4707728,
+        -80.5431947
+      ],
+      "bottom_left": [
+        43.4710604,
+        -80.543393
+      ],
+      "bottom_right": [
+        43.470727,
+        -80.544311
+      ]
+    },
+    "bounds": {
+      "north": 43.4710604,
+      "south": 43.4704394,
+      "east": -80.5431947,
+      "west": -80.544311
+    }
+  },
+  {
+    "id": "B2-F3",
+    "building_id": "28bda286-f156-4f53-a0d6-8215c1f9aeca",
+    "building_name": "B2",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/B2/3.webp",
+    "image_width": 2000,
+    "image_height": 898,
+    "corners": {
+      "top_left": [
+        43.4708091,
+        -80.5431709
+      ],
+      "bottom_left": [
+        43.4710885,
+        -80.5433635
+      ],
+      "bottom_right": [
+        43.470777,
+        -80.5442215
+      ]
+    },
+    "bounds": {
+      "north": 43.4710885,
+      "south": 43.4704976,
+      "east": -80.5431709,
+      "west": -80.5442215
+    }
+  },
+  {
+    "id": "BMH-F0",
+    "building_id": "7cbdf9ef-0b19-4fad-a957-c8c40fbfb866",
+    "building_name": "BMH",
+    "floor": 0,
+    "floor_label": "B",
+    "image_asset": "assets/floorplans/BMH/0.webp",
+    "image_width": 2000,
+    "image_height": 1341,
+    "corners": {
+      "top_left": [
+        43.4736532,
+        -80.544715
+      ],
+      "bottom_left": [
+        43.4741888,
+        -80.5450837
+      ],
+      "bottom_right": [
+        43.4737896,
+        -80.5461848
+      ]
+    },
+    "bounds": {
+      "north": 43.4741888,
+      "south": 43.473254,
+      "east": -80.544715,
+      "west": -80.5461848
+    }
+  },
+  {
+    "id": "BMH-F1",
+    "building_id": "7cbdf9ef-0b19-4fad-a957-c8c40fbfb866",
+    "building_name": "BMH",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/BMH/1.webp",
+    "image_width": 2000,
+    "image_height": 1290,
+    "corners": {
+      "top_left": [
+        43.4736679,
+        -80.54467
+      ],
+      "bottom_left": [
+        43.4741926,
+        -80.5450312
+      ],
+      "bottom_right": [
+        43.473786,
+        -80.5461524
+      ]
+    },
+    "bounds": {
+      "north": 43.4741926,
+      "south": 43.4732613,
+      "east": -80.54467,
+      "west": -80.5461524
+    }
+  },
+  {
+    "id": "BMH-F2",
+    "building_id": "7cbdf9ef-0b19-4fad-a957-c8c40fbfb866",
+    "building_name": "BMH",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/BMH/2.webp",
+    "image_width": 2000,
+    "image_height": 1328,
+    "corners": {
+      "top_left": [
+        43.4736393,
+        -80.5445877
+      ],
+      "bottom_left": [
+        43.4742404,
+        -80.5450017
+      ],
+      "bottom_right": [
+        43.4737879,
+        -80.5462495
+      ]
+    },
+    "bounds": {
+      "north": 43.4742404,
+      "south": 43.4731868,
+      "east": -80.5445877,
+      "west": -80.5462495
+    }
+  },
+  {
+    "id": "BMH-F3",
+    "building_id": "7cbdf9ef-0b19-4fad-a957-c8c40fbfb866",
+    "building_name": "BMH",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/BMH/3.webp",
+    "image_width": 2000,
+    "image_height": 1905,
+    "corners": {
+      "top_left": [
+        43.4735259,
+        -80.5447388
+      ],
+      "bottom_left": [
+        43.4742077,
+        -80.5452083
+      ],
+      "bottom_right": [
+        43.47385,
+        -80.5461948
+      ]
+    },
+    "bounds": {
+      "north": 43.4742077,
+      "south": 43.4731682,
+      "east": -80.5447388,
+      "west": -80.5461948
+    }
+  },
+  {
+    "id": "BMH-F4",
+    "building_id": "7cbdf9ef-0b19-4fad-a957-c8c40fbfb866",
+    "building_name": "BMH",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/BMH/4.webp",
+    "image_width": 2000,
+    "image_height": 1462,
+    "corners": {
+      "top_left": [
+        43.4735931,
+        -80.5447283
+      ],
+      "bottom_left": [
+        43.4741783,
+        -80.5451313
+      ],
+      "bottom_right": [
+        43.4737782,
+        -80.5462346
+      ]
+    },
+    "bounds": {
+      "north": 43.4741783,
+      "south": 43.473193,
+      "east": -80.5447283,
+      "west": -80.5462346
+    }
+  },
+  {
+    "id": "C2-F0",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "building_name": "C2",
+    "floor": 0,
+    "floor_label": "B",
+    "image_asset": "assets/floorplans/C2/0.webp",
+    "image_width": 1681,
+    "image_height": 1397,
+    "corners": {
+      "top_left": [
+        43.4721728,
+        -80.5434977
+      ],
+      "bottom_left": [
+        43.4717452,
+        -80.5432078
+      ],
+      "bottom_right": [
+        43.4719984,
+        -80.5424987
+      ]
+    },
+    "bounds": {
+      "north": 43.472426,
+      "south": 43.4717452,
+      "east": -80.5424987,
+      "west": -80.5434977
+    }
+  },
+  {
+    "id": "C2-F1",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "building_name": "C2",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/C2/1.webp",
+    "image_width": 1961,
+    "image_height": 2518,
+    "corners": {
+      "top_left": [
+        43.4716453,
+        -80.5434042
+      ],
+      "bottom_left": [
+        43.4720075,
+        -80.5423898
+      ],
+      "bottom_right": [
+        43.4725807,
+        -80.5427784
+      ]
+    },
+    "bounds": {
+      "north": 43.4725807,
+      "south": 43.4716453,
+      "east": -80.5423898,
+      "west": -80.5437928
+    }
+  },
+  {
+    "id": "C2-F2",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "building_name": "C2",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/C2/2.webp",
+    "image_width": 1965,
+    "image_height": 2502,
+    "corners": {
+      "top_left": [
+        43.4716394,
+        -80.5434047
+      ],
+      "bottom_left": [
+        43.4720014,
+        -80.5423908
+      ],
+      "bottom_right": [
+        43.4725792,
+        -80.5427826
+      ]
+    },
+    "bounds": {
+      "north": 43.4725792,
+      "south": 43.4716394,
+      "east": -80.5423908,
+      "west": -80.5437965
+    }
+  },
+  {
+    "id": "C2-F3",
+    "building_id": "e83859b5-816f-44c5-82a4-d103c14198f5",
+    "building_name": "C2",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/C2/3.webp",
+    "image_width": 2000,
+    "image_height": 2596,
+    "corners": {
+      "top_left": [
+        43.4715784,
+        -80.5434136
+      ],
+      "bottom_left": [
+        43.4719691,
+        -80.5423196
+      ],
+      "bottom_right": [
+        43.4725806,
+        -80.5427343
+      ]
+    },
+    "bounds": {
+      "north": 43.4725806,
+      "south": 43.4715784,
+      "east": -80.5423196,
+      "west": -80.5438283
+    }
+  },
+  {
+    "id": "CIF-F1",
+    "building_id": "2e5faf92-c30a-4e24-b3ea-b8b55bb2a611",
+    "building_name": "CIF",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/CIF/1.webp",
+    "image_width": 2000,
+    "image_height": 1133,
+    "corners": {
+      "top_left": [
+        43.4753973,
+        -80.5474099
+      ],
+      "bottom_left": [
+        43.4761312,
+        -80.5479152
+      ],
+      "bottom_right": [
+        43.4754837,
+        -80.5497011
+      ]
+    },
+    "bounds": {
+      "north": 43.4761312,
+      "south": 43.4747498,
+      "east": -80.5474099,
+      "west": -80.5497011
+    }
+  },
+  {
+    "id": "COM-F1",
+    "building_id": "867f6390-3408-4db9-9c43-6fabf058ac89",
+    "building_name": "COM",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/COM/1.webp",
+    "image_width": 1773,
+    "image_height": 1221,
+    "corners": {
+      "top_left": [
+        43.4742147,
+        -80.5433568
+      ],
+      "bottom_left": [
+        43.4738751,
+        -80.5431259
+      ],
+      "bottom_right": [
+        43.4741184,
+        -80.5424462
+      ]
+    },
+    "bounds": {
+      "north": 43.474458,
+      "south": 43.4738751,
+      "east": -80.5424462,
+      "west": -80.5433568
+    }
+  },
+  {
+    "id": "CPH-F1",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "building_name": "CPH",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/CPH/1.webp",
+    "image_width": 2000,
+    "image_height": 1316,
+    "corners": {
+      "top_left": [
+        43.4703238,
+        -80.5392858
+      ],
+      "bottom_left": [
+        43.4706924,
+        -80.5384579
+      ],
+      "bottom_right": [
+        43.4716058,
+        -80.53923
+      ]
+    },
+    "bounds": {
+      "north": 43.4716058,
+      "south": 43.4703238,
+      "east": -80.5384579,
+      "west": -80.5400579
+    }
+  },
+  {
+    "id": "CPH-F2",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "building_name": "CPH",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/CPH/2.webp",
+    "image_width": 2000,
+    "image_height": 1299,
+    "corners": {
+      "top_left": [
+        43.4703719,
+        -80.5393266
+      ],
+      "bottom_left": [
+        43.4707065,
+        -80.538575
+      ],
+      "bottom_right": [
+        43.4715464,
+        -80.5392851
+      ]
+    },
+    "bounds": {
+      "north": 43.4715464,
+      "south": 43.4703719,
+      "east": -80.538575,
+      "west": -80.5400367
+    }
+  },
+  {
+    "id": "CPH-F3",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "building_name": "CPH",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/CPH/3.webp",
+    "image_width": 2000,
+    "image_height": 1149,
+    "corners": {
+      "top_left": [
+        43.4703054,
+        -80.5393127
+      ],
+      "bottom_left": [
+        43.4706307,
+        -80.5385821
+      ],
+      "bottom_right": [
+        43.4715538,
+        -80.5393625
+      ]
+    },
+    "bounds": {
+      "north": 43.4715538,
+      "south": 43.4703054,
+      "east": -80.5385821,
+      "west": -80.5400931
+    }
+  },
+  {
+    "id": "CPH-F4",
+    "building_id": "e5bdbd01-72aa-44ff-acae-9f323b77e5bb",
+    "building_name": "CPH",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/CPH/4.webp",
+    "image_width": 2000,
+    "image_height": 1131,
+    "corners": {
+      "top_left": [
+        43.4702927,
+        -80.5392318
+      ],
+      "bottom_left": [
+        43.4706163,
+        -80.5385049
+      ],
+      "bottom_right": [
+        43.4715496,
+        -80.5392938
+      ]
+    },
+    "bounds": {
+      "north": 43.4715496,
+      "south": 43.4702927,
+      "east": -80.5385049,
+      "west": -80.5400207
+    }
+  },
+  {
+    "id": "DC-F0",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "building_name": "DC",
+    "floor": 0,
+    "floor_label": "B",
+    "image_asset": "assets/floorplans/DC/0.webp",
+    "image_width": 2000,
+    "image_height": 1283,
+    "corners": {
+      "top_left": [
+        43.4711406,
+        -80.5424917
+      ],
+      "bottom_left": [
+        43.4716143,
+        -80.5408756
+      ],
+      "bottom_right": [
+        43.473443,
+        -80.5418933
+      ]
+    },
+    "bounds": {
+      "north": 43.473443,
+      "south": 43.4711406,
+      "east": -80.5408756,
+      "west": -80.5435094
+    }
+  },
+  {
+    "id": "DC-F1",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "building_name": "DC",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/DC/1.webp",
+    "image_width": 2000,
+    "image_height": 3015,
+    "corners": {
+      "top_left": [
+        43.4716667,
+        -80.5408165
+      ],
+      "bottom_left": [
+        43.4733743,
+        -80.5418986
+      ],
+      "bottom_right": [
+        43.4728535,
+        -80.5434593
+      ]
+    },
+    "bounds": {
+      "north": 43.4733743,
+      "south": 43.4711459,
+      "east": -80.5408165,
+      "west": -80.5434593
+    }
+  },
+  {
+    "id": "DC-F2",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "building_name": "DC",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/DC/2.webp",
+    "image_width": 2000,
+    "image_height": 1494,
+    "corners": {
+      "top_left": [
+        43.4712064,
+        -80.5425595
+      ],
+      "bottom_left": [
+        43.4717764,
+        -80.5409058
+      ],
+      "bottom_right": [
+        43.4733832,
+        -80.5419575
+      ]
+    },
+    "bounds": {
+      "north": 43.4733832,
+      "south": 43.4712064,
+      "east": -80.5409058,
+      "west": -80.5436112
+    }
+  },
+  {
+    "id": "DC-F3",
+    "building_id": "ccce8551-00ee-4977-9699-47a0ee1afe46",
+    "building_name": "DC",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/DC/3.webp",
+    "image_width": 2000,
+    "image_height": 1283,
+    "corners": {
+      "top_left": [
+        43.4712324,
+        -80.5424426
+      ],
+      "bottom_left": [
+        43.4717636,
+        -80.5409037
+      ],
+      "bottom_right": [
+        43.4735049,
+        -80.5420449
+      ]
+    },
+    "bounds": {
+      "north": 43.4735049,
+      "south": 43.4712324,
+      "east": -80.5409037,
+      "west": -80.5435838
+    }
+  },
+  {
+    "id": "DWE-F1",
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402",
+    "building_name": "DWE",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/DWE/1.webp",
+    "image_width": 2000,
+    "image_height": 1127,
+    "corners": {
+      "top_left": [
+        43.4701387,
+        -80.5402805
+      ],
+      "bottom_left": [
+        43.4695139,
+        -80.5397682
+      ],
+      "bottom_right": [
+        43.470174,
+        -80.5382395
+      ]
+    },
+    "bounds": {
+      "north": 43.4707988,
+      "south": 43.4695139,
+      "east": -80.5382395,
+      "west": -80.5402805
+    }
+  },
+  {
+    "id": "DWE-F2",
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402",
+    "building_name": "DWE",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/DWE/2.webp",
+    "image_width": 2000,
+    "image_height": 945,
+    "corners": {
+      "top_left": [
+        43.4698807,
+        -80.5406553
+      ],
+      "bottom_left": [
+        43.4692651,
+        -80.5401506
+      ],
+      "bottom_right": [
+        43.4700408,
+        -80.5383545
+      ]
+    },
+    "bounds": {
+      "north": 43.4706564,
+      "south": 43.4692651,
+      "east": -80.5383545,
+      "west": -80.5406553
+    }
+  },
+  {
+    "id": "DWE-F3",
+    "building_id": "86dc81f5-246a-44db-80e8-a9469043f402",
+    "building_name": "DWE",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/DWE/3.webp",
+    "image_width": 2000,
+    "image_height": 1517,
+    "corners": {
+      "top_left": [
+        43.4700178,
+        -80.5404963
+      ],
+      "bottom_left": [
+        43.4692901,
+        -80.5398996
+      ],
+      "bottom_right": [
+        43.4698611,
+        -80.5385775
+      ]
+    },
+    "bounds": {
+      "north": 43.4705888,
+      "south": 43.4692901,
+      "east": -80.5385775,
+      "west": -80.5404963
+    }
+  },
+  {
+    "id": "E2-F1",
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b",
+    "building_name": "E2",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/E2/1.webp",
+    "image_width": 2000,
+    "image_height": 1996,
+    "corners": {
+      "top_left": [
+        43.4714963,
+        -80.5398563
+      ],
+      "bottom_left": [
+        43.4709787,
+        -80.5412762
+      ],
+      "bottom_right": [
+        43.4699462,
+        -80.5405615
+      ]
+    },
+    "bounds": {
+      "north": 43.4714963,
+      "south": 43.4699462,
+      "east": -80.5391416,
+      "west": -80.5412762
+    }
+  },
+  {
+    "id": "E2-F2",
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b",
+    "building_name": "E2",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/E2/2.webp",
+    "image_width": 2000,
+    "image_height": 2323,
+    "corners": {
+      "top_left": [
+        43.4710633,
+        -80.5413493
+      ],
+      "bottom_left": [
+        43.4699035,
+        -80.5405667
+      ],
+      "bottom_right": [
+        43.4703925,
+        -80.5391908
+      ]
+    },
+    "bounds": {
+      "north": 43.4715523,
+      "south": 43.4699035,
+      "east": -80.5391908,
+      "west": -80.5413493
+    }
+  },
+  {
+    "id": "E2-F3",
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b",
+    "building_name": "E2",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/E2/3.webp",
+    "image_width": 2000,
+    "image_height": 1602,
+    "corners": {
+      "top_left": [
+        43.4707368,
+        -80.541103
+      ],
+      "bottom_left": [
+        43.4699437,
+        -80.5405501
+      ],
+      "bottom_right": [
+        43.4704447,
+        -80.5391855
+      ]
+    },
+    "bounds": {
+      "north": 43.4712378,
+      "south": 43.4699437,
+      "east": -80.5391855,
+      "west": -80.541103
+    }
+  },
+  {
+    "id": "E2-F4",
+    "building_id": "4c2c3e5e-adaf-47e2-880e-38ea91c30e3b",
+    "building_name": "E2",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/E2/4.webp",
+    "image_width": 2000,
+    "image_height": 551,
+    "corners": {
+      "top_left": [
+        43.4707454,
+        -80.5411475
+      ],
+      "bottom_left": [
+        43.4704729,
+        -80.5409576
+      ],
+      "bottom_right": [
+        43.4709739,
+        -80.539593
+      ]
+    },
+    "bounds": {
+      "north": 43.4712464,
+      "south": 43.4704729,
+      "east": -80.539593,
+      "west": -80.5411475
+    }
+  },
+  {
+    "id": "E3-F1",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "building_name": "E3",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/E3/1.webp",
+    "image_width": 741,
+    "image_height": 1012,
+    "corners": {
+      "top_left": [
+        43.4718498,
+        -80.5410631
+      ],
+      "bottom_left": [
+        43.4720605,
+        -80.5404838
+      ],
+      "bottom_right": [
+        43.4723682,
+        -80.5406963
+      ]
+    },
+    "bounds": {
+      "north": 43.4723682,
+      "south": 43.4718498,
+      "east": -80.5404838,
+      "west": -80.5412756
+    }
+  },
+  {
+    "id": "E3-F2",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "building_name": "E3",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/E3/2.webp",
+    "image_width": 2000,
+    "image_height": 1828,
+    "corners": {
+      "top_left": [
+        43.4708895,
+        -80.5410371
+      ],
+      "bottom_left": [
+        43.471374,
+        -80.5397051
+      ],
+      "bottom_right": [
+        43.4724317,
+        -80.5404356
+      ]
+    },
+    "bounds": {
+      "north": 43.4724317,
+      "south": 43.4708895,
+      "east": -80.5397051,
+      "west": -80.5417676
+    }
+  },
+  {
+    "id": "E3-F3",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "building_name": "E3",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/E3/3.webp",
+    "image_width": 1917,
+    "image_height": 1722,
+    "corners": {
+      "top_left": [
+        43.4712756,
+        -80.5409769
+      ],
+      "bottom_left": [
+        43.4716343,
+        -80.5399908
+      ],
+      "bottom_right": [
+        43.4724309,
+        -80.5405411
+      ]
+    },
+    "bounds": {
+      "north": 43.4724309,
+      "south": 43.4712756,
+      "east": -80.5399908,
+      "west": -80.5415272
+    }
+  },
+  {
+    "id": "E3-F4",
+    "building_id": "22abf261-4c8b-4988-98e5-84b25bde48be",
+    "building_name": "E3",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/E3/4.webp",
+    "image_width": 2000,
+    "image_height": 2001,
+    "corners": {
+      "top_left": [
+        43.4709461,
+        -80.5410418
+      ],
+      "bottom_left": [
+        43.4714523,
+        -80.5396501
+      ],
+      "bottom_right": [
+        43.4724618,
+        -80.5403473
+      ]
+    },
+    "bounds": {
+      "north": 43.4724618,
+      "south": 43.4709461,
+      "east": -80.5396501,
+      "west": -80.541739
+    }
+  },
+  {
+    "id": "E5-F1",
+    "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294",
+    "building_name": "E5",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/E5/1.webp",
+    "image_width": 2000,
+    "image_height": 1261,
+    "corners": {
+      "top_left": [
+        43.4733142,
+        -80.5404875
+      ],
+      "bottom_left": [
+        43.4735802,
+        -80.5397942
+      ],
+      "bottom_right": [
+        43.4727819,
+        -80.5392127
+      ]
+    },
+    "bounds": {
+      "north": 43.4735802,
+      "south": 43.4725159,
+      "east": -80.5392127,
+      "west": -80.5404875
+    }
+  },
+  {
+    "id": "E5-F2",
+    "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294",
+    "building_name": "E5",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/E5/2.webp",
+    "image_width": 2000,
+    "image_height": 641,
+    "corners": {
+      "top_left": [
+        43.4732301,
+        -80.5405363
+      ],
+      "bottom_left": [
+        43.4733721,
+        -80.5401662
+      ],
+      "bottom_right": [
+        43.4725332,
+        -80.5395551
+      ]
+    },
+    "bounds": {
+      "north": 43.4733721,
+      "south": 43.4723912,
+      "east": -80.5395551,
+      "west": -80.5405363
+    }
+  },
+  {
+    "id": "E5-F3",
+    "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294",
+    "building_name": "E5",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/E5/3.webp",
+    "image_width": 2000,
+    "image_height": 1263,
+    "corners": {
+      "top_left": [
+        43.473123,
+        -80.5405179
+      ],
+      "bottom_left": [
+        43.4733432,
+        -80.539944
+      ],
+      "bottom_right": [
+        43.4726835,
+        -80.5394634
+      ]
+    },
+    "bounds": {
+      "north": 43.4733432,
+      "south": 43.4724633,
+      "east": -80.5394634,
+      "west": -80.5405179
+    }
+  },
+  {
+    "id": "E5-F4",
+    "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294",
+    "building_name": "E5",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/E5/4.webp",
+    "image_width": 868,
+    "image_height": 1061,
+    "corners": {
+      "top_left": [
+        43.4729978,
+        -80.540688
+      ],
+      "bottom_left": [
+        43.4733459,
+        -80.5397808
+      ],
+      "bottom_right": [
+        43.4728073,
+        -80.5393885
+      ]
+    },
+    "bounds": {
+      "north": 43.4733459,
+      "south": 43.4724592,
+      "east": -80.5393885,
+      "west": -80.540688
+    }
+  },
+  {
+    "id": "E5-F5",
+    "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294",
+    "building_name": "E5",
+    "floor": 5,
+    "floor_label": "5F",
+    "image_asset": "assets/floorplans/E5/5.webp",
+    "image_width": 2000,
+    "image_height": 934,
+    "corners": {
+      "top_left": [
+        43.4731331,
+        -80.5405478
+      ],
+      "bottom_left": [
+        43.473318,
+        -80.540066
+      ],
+      "bottom_right": [
+        43.4725688,
+        -80.5395202
+      ]
+    },
+    "bounds": {
+      "north": 43.473318,
+      "south": 43.4723839,
+      "east": -80.5395202,
+      "west": -80.5405478
+    }
+  },
+  {
+    "id": "E5-F6",
+    "building_id": "6d49c1e3-7914-4e43-a004-5a0da79ac294",
+    "building_name": "E5",
+    "floor": 6,
+    "floor_label": "6F",
+    "image_asset": "assets/floorplans/E5/6.webp",
+    "image_width": 2000,
+    "image_height": 648,
+    "corners": {
+      "top_left": [
+        43.4732868,
+        -80.5405931
+      ],
+      "bottom_left": [
+        43.4734364,
+        -80.5402032
+      ],
+      "bottom_right": [
+        43.4725623,
+        -80.5395665
+      ]
+    },
+    "bounds": {
+      "north": 43.4734364,
+      "south": 43.4724127,
+      "east": -80.5395665,
+      "west": -80.5405931
+    }
+  },
+  {
+    "id": "E6-F1",
+    "building_id": "36fea7a6-5c24-44ba-918d-46d438a1d161",
+    "building_name": "E6",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/E6/1.webp",
+    "image_width": 2000,
+    "image_height": 1404,
+    "corners": {
+      "top_left": [
+        43.4731448,
+        -80.5390844
+      ],
+      "bottom_left": [
+        43.4733212,
+        -80.5386211
+      ],
+      "bottom_right": [
+        43.4728422,
+        -80.5382748
+      ]
+    },
+    "bounds": {
+      "north": 43.4733212,
+      "south": 43.4726658,
+      "east": -80.5382748,
+      "west": -80.5390844
+    }
+  },
+  {
+    "id": "E6-F2",
+    "building_id": "36fea7a6-5c24-44ba-918d-46d438a1d161",
+    "building_name": "E6",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/E6/2.webp",
+    "image_width": 2000,
+    "image_height": 1308,
+    "corners": {
+      "top_left": [
+        43.4731447,
+        -80.5390607
+      ],
+      "bottom_left": [
+        43.4733071,
+        -80.5386341
+      ],
+      "bottom_right": [
+        43.4728336,
+        -80.5382918
+      ]
+    },
+    "bounds": {
+      "north": 43.4733071,
+      "south": 43.4726712,
+      "east": -80.5382918,
+      "west": -80.5390607
+    }
+  },
+  {
+    "id": "E6-F3",
+    "building_id": "36fea7a6-5c24-44ba-918d-46d438a1d161",
+    "building_name": "E6",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/E6/3.webp",
+    "image_width": 2000,
+    "image_height": 1578,
+    "corners": {
+      "top_left": [
+        43.4731236,
+        -80.5390673
+      ],
+      "bottom_left": [
+        43.4733079,
+        -80.5385833
+      ],
+      "bottom_right": [
+        43.4728627,
+        -80.5382615
+      ]
+    },
+    "bounds": {
+      "north": 43.4733079,
+      "south": 43.4726784,
+      "east": -80.5382615,
+      "west": -80.5390673
+    }
+  },
+  {
+    "id": "E6-F4",
+    "building_id": "36fea7a6-5c24-44ba-918d-46d438a1d161",
+    "building_name": "E6",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/E6/4.webp",
+    "image_width": 2000,
+    "image_height": 1313,
+    "corners": {
+      "top_left": [
+        43.4731439,
+        -80.5390608
+      ],
+      "bottom_left": [
+        43.4733068,
+        -80.5386328
+      ],
+      "bottom_right": [
+        43.4728336,
+        -80.5382907
+      ]
+    },
+    "bounds": {
+      "north": 43.4733068,
+      "south": 43.4726707,
+      "east": -80.5382907,
+      "west": -80.5390608
+    }
+  },
+  {
+    "id": "E6-F5",
+    "building_id": "36fea7a6-5c24-44ba-918d-46d438a1d161",
+    "building_name": "E6",
+    "floor": 5,
+    "floor_label": "5F",
+    "image_asset": "assets/floorplans/E6/5.webp",
+    "image_width": 2000,
+    "image_height": 1313,
+    "corners": {
+      "top_left": [
+        43.4731439,
+        -80.5390608
+      ],
+      "bottom_left": [
+        43.4733068,
+        -80.5386328
+      ],
+      "bottom_right": [
+        43.4728336,
+        -80.5382907
+      ]
+    },
+    "bounds": {
+      "north": 43.4733068,
+      "south": 43.4726707,
+      "east": -80.5382907,
+      "west": -80.5390608
+    }
+  },
+  {
+    "id": "EC1-F1",
+    "building_id": "8b5aa0e6-6d8d-48e6-9173-1b2ce425b5ae",
+    "building_name": "EC1",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/EC1/1.webp",
+    "image_width": 2000,
+    "image_height": 1226,
+    "corners": {
+      "top_left": [
+        43.4756944,
+        -80.5402808
+      ],
+      "bottom_left": [
+        43.4759198,
+        -80.5396785
+      ],
+      "bottom_right": [
+        43.4766331,
+        -80.5401853
+      ]
+    },
+    "bounds": {
+      "north": 43.4766331,
+      "south": 43.4756944,
+      "east": -80.5396785,
+      "west": -80.5407876
+    }
+  },
+  {
+    "id": "EC1-F2",
+    "building_id": "8b5aa0e6-6d8d-48e6-9173-1b2ce425b5ae",
+    "building_name": "EC1",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/EC1/2.webp",
+    "image_width": 2000,
+    "image_height": 1281,
+    "corners": {
+      "top_left": [
+        43.4756281,
+        -80.5403415
+      ],
+      "bottom_left": [
+        43.4758902,
+        -80.5396411
+      ],
+      "bottom_right": [
+        43.4766839,
+        -80.5402051
+      ]
+    },
+    "bounds": {
+      "north": 43.4766839,
+      "south": 43.4756281,
+      "east": -80.5396411,
+      "west": -80.5409055
+    }
+  },
+  {
+    "id": "EC2-F1",
+    "building_id": "fb1405f8-2ae9-4cee-bb16-e4c83412801e",
+    "building_name": "EC2",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/EC2/1.webp",
+    "image_width": 2000,
+    "image_height": 1990,
+    "corners": {
+      "top_left": [
+        43.4746601,
+        -80.5417133
+      ],
+      "bottom_left": [
+        43.4743062,
+        -80.5414742
+      ],
+      "bottom_right": [
+        43.4744805,
+        -80.540984
+      ]
+    },
+    "bounds": {
+      "north": 43.4748344,
+      "south": 43.4743062,
+      "east": -80.540984,
+      "west": -80.5417133
+    }
+  },
+  {
+    "id": "EC2-F2",
+    "building_id": "fb1405f8-2ae9-4cee-bb16-e4c83412801e",
+    "building_name": "EC2",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/EC2/2.webp",
+    "image_width": 2000,
+    "image_height": 2001,
+    "corners": {
+      "top_left": [
+        43.4746592,
+        -80.5417159
+      ],
+      "bottom_left": [
+        43.4743012,
+        -80.5414741
+      ],
+      "bottom_right": [
+        43.4744766,
+        -80.540981
+      ]
+    },
+    "bounds": {
+      "north": 43.4748346,
+      "south": 43.4743012,
+      "east": -80.540981,
+      "west": -80.5417159
+    }
+  },
+  {
+    "id": "EC2-F3",
+    "building_id": "fb1405f8-2ae9-4cee-bb16-e4c83412801e",
+    "building_name": "EC2",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/EC2/3.webp",
+    "image_width": 2000,
+    "image_height": 1951,
+    "corners": {
+      "top_left": [
+        43.4746553,
+        -80.5417153
+      ],
+      "bottom_left": [
+        43.4743034,
+        -80.5414776
+      ],
+      "bottom_right": [
+        43.4744803,
+        -80.5409805
+      ]
+    },
+    "bounds": {
+      "north": 43.4748322,
+      "south": 43.4743034,
+      "east": -80.5409805,
+      "west": -80.5417153
+    }
+  },
+  {
+    "id": "EC2-F4",
+    "building_id": "fb1405f8-2ae9-4cee-bb16-e4c83412801e",
+    "building_name": "EC2",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/EC2/4.webp",
+    "image_width": 2000,
+    "image_height": 1997,
+    "corners": {
+      "top_left": [
+        43.474658,
+        -80.5417132
+      ],
+      "bottom_left": [
+        43.4743025,
+        -80.5414729
+      ],
+      "bottom_right": [
+        43.474477,
+        -80.5409823
+      ]
+    },
+    "bounds": {
+      "north": 43.4748325,
+      "south": 43.4743025,
+      "east": -80.5409823,
+      "west": -80.5417132
+    }
+  },
+  {
+    "id": "EC3-F1",
+    "building_id": "dea3b7d4-674a-41a5-ac89-5d0a55a81a54",
+    "building_name": "EC3",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/EC3/1.webp",
+    "image_width": 1033,
+    "image_height": 1345,
+    "corners": {
+      "top_left": [
+        43.4758908,
+        -80.5420559
+      ],
+      "bottom_left": [
+        43.4754386,
+        -80.5417573
+      ],
+      "bottom_right": [
+        43.4752722,
+        -80.5422358
+      ]
+    },
+    "bounds": {
+      "north": 43.4758908,
+      "south": 43.4752722,
+      "east": -80.5417573,
+      "west": -80.5425344
+    }
+  },
+  {
+    "id": "EC3-F2",
+    "building_id": "dea3b7d4-674a-41a5-ac89-5d0a55a81a54",
+    "building_name": "EC3",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/EC3/2.webp",
+    "image_width": 1033,
+    "image_height": 1345,
+    "corners": {
+      "top_left": [
+        43.4758908,
+        -80.5420559
+      ],
+      "bottom_left": [
+        43.4754386,
+        -80.5417573
+      ],
+      "bottom_right": [
+        43.4752722,
+        -80.5422358
+      ]
+    },
+    "bounds": {
+      "north": 43.4758908,
+      "south": 43.4752722,
+      "east": -80.5417573,
+      "west": -80.5425344
+    }
+  },
+  {
+    "id": "EC4-F1",
+    "building_id": "1fbbeaaf-def4-487b-90e7-5aeed8273465",
+    "building_name": "EC4",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/EC4/1.webp",
+    "image_width": 2000,
+    "image_height": 1332,
+    "corners": {
+      "top_left": [
+        43.4749124,
+        -80.540076
+      ],
+      "bottom_left": [
+        43.4746307,
+        -80.5398858
+      ],
+      "bottom_right": [
+        43.474838,
+        -80.5393028
+      ]
+    },
+    "bounds": {
+      "north": 43.4751197,
+      "south": 43.4746307,
+      "east": -80.5393028,
+      "west": -80.540076
+    }
+  },
+  {
+    "id": "EC4-F2",
+    "building_id": "1fbbeaaf-def4-487b-90e7-5aeed8273465",
+    "building_name": "EC4",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/EC4/2.webp",
+    "image_width": 1841,
+    "image_height": 1273,
+    "corners": {
+      "top_left": [
+        43.4749464,
+        -80.5399858
+      ],
+      "bottom_left": [
+        43.4747761,
+        -80.5398709
+      ],
+      "bottom_right": [
+        43.4748967,
+        -80.5395314
+      ]
+    },
+    "bounds": {
+      "north": 43.475067,
+      "south": 43.4747761,
+      "east": -80.5395314,
+      "west": -80.5399858
+    }
+  },
+  {
+    "id": "EC5-F1",
+    "building_id": "5dff9033-80bf-4b9b-89ae-835ed55d69a1",
+    "building_name": "EC5",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/EC5/1.webp",
+    "image_width": 2000,
+    "image_height": 1905,
+    "corners": {
+      "top_left": [
+        43.4753898,
+        -80.5401041
+      ],
+      "bottom_left": [
+        43.475153,
+        -80.5407707
+      ],
+      "bottom_right": [
+        43.4756608,
+        -80.5411133
+      ]
+    },
+    "bounds": {
+      "north": 43.4758976,
+      "south": 43.475153,
+      "east": -80.5401041,
+      "west": -80.5411133
+    }
+  },
+  {
+    "id": "EC5-F2",
+    "building_id": "5dff9033-80bf-4b9b-89ae-835ed55d69a1",
+    "building_name": "EC5",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/EC5/2.webp",
+    "image_width": 1345,
+    "image_height": 1029,
+    "corners": {
+      "top_left": [
+        43.4753553,
+        -80.5401411
+      ],
+      "bottom_left": [
+        43.4751543,
+        -80.5407068
+      ],
+      "bottom_right": [
+        43.475691,
+        -80.5410688
+      ]
+    },
+    "bounds": {
+      "north": 43.475892,
+      "south": 43.4751543,
+      "east": -80.5401411,
+      "west": -80.5410688
+    }
+  },
+  {
+    "id": "EC5-F3",
+    "building_id": "5dff9033-80bf-4b9b-89ae-835ed55d69a1",
+    "building_name": "EC5",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/EC5/3.webp",
+    "image_width": 1345,
+    "image_height": 1033,
+    "corners": {
+      "top_left": [
+        43.4753566,
+        -80.540141
+      ],
+      "bottom_left": [
+        43.4751551,
+        -80.5407083
+      ],
+      "bottom_right": [
+        43.4756912,
+        -80.54107
+      ]
+    },
+    "bounds": {
+      "north": 43.4758927,
+      "south": 43.4751551,
+      "east": -80.540141,
+      "west": -80.54107
+    }
+  },
+  {
+    "id": "EC5-F4",
+    "building_id": "5dff9033-80bf-4b9b-89ae-835ed55d69a1",
+    "building_name": "EC5",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/EC5/4.webp",
+    "image_width": 2000,
+    "image_height": 1949,
+    "corners": {
+      "top_left": [
+        43.475394,
+        -80.5400738
+      ],
+      "bottom_left": [
+        43.4751429,
+        -80.5407806
+      ],
+      "bottom_right": [
+        43.4756693,
+        -80.5411357
+      ]
+    },
+    "bounds": {
+      "north": 43.4759204,
+      "south": 43.4751429,
+      "east": -80.5400738,
+      "west": -80.5411357
+    }
+  },
+  {
+    "id": "ECH-F1",
+    "building_id": "9e61be57-5d4b-463f-9677-4ae682fac5fd",
+    "building_name": "ECH",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/ECH/1.webp",
+    "image_width": 2000,
+    "image_height": 1198,
+    "corners": {
+      "top_left": [
+        43.4737349,
+        -80.5397545
+      ],
+      "bottom_left": [
+        43.4731093,
+        -80.5392879
+      ],
+      "bottom_right": [
+        43.4736747,
+        -80.5378482
+      ]
+    },
+    "bounds": {
+      "north": 43.4743003,
+      "south": 43.4731093,
+      "east": -80.5378482,
+      "west": -80.5397545
+    }
+  },
+  {
+    "id": "ECH-F2",
+    "building_id": "9e61be57-5d4b-463f-9677-4ae682fac5fd",
+    "building_name": "ECH",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/ECH/2.webp",
+    "image_width": 2000,
+    "image_height": 1161,
+    "corners": {
+      "top_left": [
+        43.4737532,
+        -80.5396978
+      ],
+      "bottom_left": [
+        43.4731362,
+        -80.5392376
+      ],
+      "bottom_right": [
+        43.4737116,
+        -80.5377725
+      ]
+    },
+    "bounds": {
+      "north": 43.4743286,
+      "south": 43.4731362,
+      "east": -80.5377725,
+      "west": -80.5396978
+    }
+  },
+  {
+    "id": "EIT-F0",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "building_name": "EIT",
+    "floor": 0,
+    "floor_label": "LL",
+    "image_asset": "assets/floorplans/EIT/0.webp",
+    "image_width": 2000,
+    "image_height": 1356,
+    "corners": {
+      "top_left": [
+        43.4715472,
+        -80.5429194
+      ],
+      "bottom_left": [
+        43.4710198,
+        -80.5425538
+      ],
+      "bottom_right": [
+        43.4714112,
+        -80.5414816
+      ]
+    },
+    "bounds": {
+      "north": 43.4719386,
+      "south": 43.4710198,
+      "east": -80.5414816,
+      "west": -80.5429194
+    }
+  },
+  {
+    "id": "EIT-F1",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "building_name": "EIT",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/EIT/1.webp",
+    "image_width": 2000,
+    "image_height": 1828,
+    "corners": {
+      "top_left": [
+        43.4715978,
+        -80.54276
+      ],
+      "bottom_left": [
+        43.4710208,
+        -80.54236
+      ],
+      "bottom_right": [
+        43.4713384,
+        -80.54149
+      ]
+    },
+    "bounds": {
+      "north": 43.4719154,
+      "south": 43.4710208,
+      "east": -80.54149,
+      "west": -80.54276
+    }
+  },
+  {
+    "id": "EIT-F2",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "building_name": "EIT",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/EIT/2.webp",
+    "image_width": 2000,
+    "image_height": 2146,
+    "corners": {
+      "top_left": [
+        43.4716707,
+        -80.5426911
+      ],
+      "bottom_left": [
+        43.471052,
+        -80.5422623
+      ],
+      "bottom_right": [
+        43.471342,
+        -80.5414678
+      ]
+    },
+    "bounds": {
+      "north": 43.4719607,
+      "south": 43.471052,
+      "east": -80.5414678,
+      "west": -80.5426911
+    }
+  },
+  {
+    "id": "EIT-F3",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "building_name": "EIT",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/EIT/3.webp",
+    "image_width": 2000,
+    "image_height": 1808,
+    "corners": {
+      "top_left": [
+        43.4716055,
+        -80.5427707
+      ],
+      "bottom_left": [
+        43.4710115,
+        -80.5423589
+      ],
+      "bottom_right": [
+        43.4713421,
+        -80.5414535
+      ]
+    },
+    "bounds": {
+      "north": 43.4719361,
+      "south": 43.4710115,
+      "east": -80.5414535,
+      "west": -80.5427707
+    }
+  },
+  {
+    "id": "EIT-F4",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "building_name": "EIT",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/EIT/4.webp",
+    "image_width": 2000,
+    "image_height": 1884,
+    "corners": {
+      "top_left": [
+        43.4716147,
+        -80.5427639
+      ],
+      "bottom_left": [
+        43.471009,
+        -80.5423441
+      ],
+      "bottom_right": [
+        43.4713325,
+        -80.5414582
+      ]
+    },
+    "bounds": {
+      "north": 43.4719382,
+      "south": 43.471009,
+      "east": -80.5414582,
+      "west": -80.5427639
+    }
+  },
+  {
+    "id": "EIT-F5",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "building_name": "EIT",
+    "floor": 5,
+    "floor_label": "5F",
+    "image_asset": "assets/floorplans/EIT/5.webp",
+    "image_width": 2000,
+    "image_height": 1864,
+    "corners": {
+      "top_left": [
+        43.471604,
+        -80.5427324
+      ],
+      "bottom_left": [
+        43.4710307,
+        -80.542335
+      ],
+      "bottom_right": [
+        43.4713401,
+        -80.5414872
+      ]
+    },
+    "bounds": {
+      "north": 43.4719134,
+      "south": 43.4710307,
+      "east": -80.5414872,
+      "west": -80.5427324
+    }
+  },
+  {
+    "id": "EIT-F6",
+    "building_id": "3b72ebcf-d7f6-4466-afb2-acd92c6d4839",
+    "building_name": "EIT",
+    "floor": 6,
+    "floor_label": "6F",
+    "image_asset": "assets/floorplans/EIT/6.webp",
+    "image_width": 2000,
+    "image_height": 1296,
+    "corners": {
+      "top_left": [
+        43.4715001,
+        -80.5432959
+      ],
+      "bottom_left": [
+        43.470792,
+        -80.542805
+      ],
+      "bottom_right": [
+        43.4713418,
+        -80.5412988
+      ]
+    },
+    "bounds": {
+      "north": 43.4720499,
+      "south": 43.470792,
+      "east": -80.5412988,
+      "west": -80.5432959
+    }
+  },
+  {
+    "id": "ERC-F1",
+    "building_id": "abbcc8f1-4512-4aae-8a08-a50db818ca3a",
+    "building_name": "ERC",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/ERC/1.webp",
+    "image_width": 1729,
+    "image_height": 1857,
+    "corners": {
+      "top_left": [
+        43.4737796,
+        -80.5446318
+      ],
+      "bottom_left": [
+        43.4734474,
+        -80.544803
+      ],
+      "bottom_right": [
+        43.4733318,
+        -80.5443768
+      ]
+    },
+    "bounds": {
+      "north": 43.4737796,
+      "south": 43.4733318,
+      "east": -80.5442056,
+      "west": -80.544803
+    }
+  },
+  {
+    "id": "ERC-F2",
+    "building_id": "abbcc8f1-4512-4aae-8a08-a50db818ca3a",
+    "building_name": "ERC",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/ERC/2.webp",
+    "image_width": 2000,
+    "image_height": 1463,
+    "corners": {
+      "top_left": [
+        43.4737748,
+        -80.5446795
+      ],
+      "bottom_left": [
+        43.4735115,
+        -80.5448151
+      ],
+      "bottom_right": [
+        43.4733769,
+        -80.5443191
+      ]
+    },
+    "bounds": {
+      "north": 43.4737748,
+      "south": 43.4733769,
+      "east": -80.5441835,
+      "west": -80.5448151
+    }
+  },
+  {
+    "id": "ERC-F3",
+    "building_id": "abbcc8f1-4512-4aae-8a08-a50db818ca3a",
+    "building_name": "ERC",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/ERC/3.webp",
+    "image_width": 2000,
+    "image_height": 1465,
+    "corners": {
+      "top_left": [
+        43.4737928,
+        -80.5446727
+      ],
+      "bottom_left": [
+        43.4735117,
+        -80.5448176
+      ],
+      "bottom_right": [
+        43.4733681,
+        -80.5442886
+      ]
+    },
+    "bounds": {
+      "north": 43.4737928,
+      "south": 43.4733681,
+      "east": -80.5441437,
+      "west": -80.5448176
+    }
+  },
+  {
+    "id": "ESC-F1",
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c",
+    "building_name": "ESC",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/ESC/1.webp",
+    "image_width": 2000,
+    "image_height": 1058,
+    "corners": {
+      "top_left": [
+        43.4719277,
+        -80.5426534
+      ],
+      "bottom_left": [
+        43.4717238,
+        -80.5432151
+      ],
+      "bottom_right": [
+        43.4709531,
+        -80.5426839
+      ]
+    },
+    "bounds": {
+      "north": 43.4719277,
+      "south": 43.4709531,
+      "east": -80.5421222,
+      "west": -80.5432151
+    }
+  },
+  {
+    "id": "ESC-F2",
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c",
+    "building_name": "ESC",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/ESC/2.webp",
+    "image_width": 2000,
+    "image_height": 1361,
+    "corners": {
+      "top_left": [
+        43.4718978,
+        -80.5427357
+      ],
+      "bottom_left": [
+        43.4716355,
+        -80.5434582
+      ],
+      "bottom_right": [
+        43.4708648,
+        -80.542927
+      ]
+    },
+    "bounds": {
+      "north": 43.4718978,
+      "south": 43.4708648,
+      "east": -80.5422045,
+      "west": -80.5434582
+    }
+  },
+  {
+    "id": "ESC-F3",
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c",
+    "building_name": "ESC",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/ESC/3.webp",
+    "image_width": 1533,
+    "image_height": 2589,
+    "corners": {
+      "top_left": [
+        43.4716527,
+        -80.5435388
+      ],
+      "bottom_left": [
+        43.4707805,
+        -80.5429377
+      ],
+      "bottom_right": [
+        43.4710388,
+        -80.5422263
+      ]
+    },
+    "bounds": {
+      "north": 43.471911,
+      "south": 43.4707805,
+      "east": -80.5422263,
+      "west": -80.5435388
+    }
+  },
+  {
+    "id": "ESC-F4",
+    "building_id": "828dd1b8-116a-4942-a80c-4bde9ccf985c",
+    "building_name": "ESC",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/ESC/4.webp",
+    "image_width": 2000,
+    "image_height": 1113,
+    "corners": {
+      "top_left": [
+        43.4718901,
+        -80.5427569
+      ],
+      "bottom_left": [
+        43.4716756,
+        -80.5433478
+      ],
+      "bottom_right": [
+        43.4709049,
+        -80.5428166
+      ]
+    },
+    "bounds": {
+      "north": 43.4718901,
+      "south": 43.4709049,
+      "east": -80.5422257,
+      "west": -80.5433478
+    }
+  },
+  {
+    "id": "EV1-F1",
+    "building_id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b",
+    "building_name": "EV1",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/EV1/1.webp",
+    "image_width": 1137,
+    "image_height": 872,
+    "corners": {
+      "top_left": [
+        43.4685892,
+        -80.5423501
+      ],
+      "bottom_left": [
+        43.4682039,
+        -80.542085
+      ],
+      "bottom_right": [
+        43.467953,
+        -80.5427774
+      ]
+    },
+    "bounds": {
+      "north": 43.4685892,
+      "south": 43.467953,
+      "east": -80.542085,
+      "west": -80.5430425
+    }
+  },
+  {
+    "id": "EV1-F2",
+    "building_id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b",
+    "building_name": "EV1",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/EV1/2.webp",
+    "image_width": 1133,
+    "image_height": 872,
+    "corners": {
+      "top_left": [
+        43.468564,
+        -80.5423592
+      ],
+      "bottom_left": [
+        43.4682094,
+        -80.5421152
+      ],
+      "bottom_right": [
+        43.4679792,
+        -80.5427503
+      ]
+    },
+    "bounds": {
+      "north": 43.468564,
+      "south": 43.4679792,
+      "east": -80.5421152,
+      "west": -80.5429943
+    }
+  },
+  {
+    "id": "EV1-F3",
+    "building_id": "8bee42f3-2336-4052-872a-8a8eb2e10e2b",
+    "building_name": "EV1",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/EV1/3.webp",
+    "image_width": 2000,
+    "image_height": 1553,
+    "corners": {
+      "top_left": [
+        43.4686024,
+        -80.5422768
+      ],
+      "bottom_left": [
+        43.4681861,
+        -80.5419904
+      ],
+      "bottom_right": [
+        43.4679183,
+        -80.5427292
+      ]
+    },
+    "bounds": {
+      "north": 43.4686024,
+      "south": 43.4679183,
+      "east": -80.5419904,
+      "west": -80.5430156
+    }
+  },
+  {
+    "id": "EV2-F1",
+    "building_id": "490229fd-a514-4b12-ab1e-f33f32080983",
+    "building_name": "EV2",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/EV2/1.webp",
+    "image_width": 2000,
+    "image_height": 1550,
+    "corners": {
+      "top_left": [
+        43.4680446,
+        -80.5436659
+      ],
+      "bottom_left": [
+        43.4676308,
+        -80.5433811
+      ],
+      "bottom_right": [
+        43.4678975,
+        -80.5426453
+      ]
+    },
+    "bounds": {
+      "north": 43.4683113,
+      "south": 43.4676308,
+      "east": -80.5426453,
+      "west": -80.5436659
+    }
+  },
+  {
+    "id": "EV2-F2",
+    "building_id": "490229fd-a514-4b12-ab1e-f33f32080983",
+    "building_name": "EV2",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/EV2/2.webp",
+    "image_width": 1345,
+    "image_height": 1573,
+    "corners": {
+      "top_left": [
+        43.4680802,
+        -80.5436821
+      ],
+      "bottom_left": [
+        43.4675607,
+        -80.5433247
+      ],
+      "bottom_right": [
+        43.4677825,
+        -80.5427128
+      ]
+    },
+    "bounds": {
+      "north": 43.468302,
+      "south": 43.4675607,
+      "east": -80.5427128,
+      "west": -80.5436821
+    }
+  },
+  {
+    "id": "EV3-F1",
+    "building_id": "7720dfaf-9b0c-409d-83b6-3dc24007556d",
+    "building_name": "EV3",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/EV3/1.webp",
+    "image_width": 1673,
+    "image_height": 2074,
+    "corners": {
+      "top_left": [
+        43.467669,
+        -80.5434538
+      ],
+      "bottom_left": [
+        43.4679304,
+        -80.5427328
+      ],
+      "bottom_right": [
+        43.4683525,
+        -80.5430234
+      ]
+    },
+    "bounds": {
+      "north": 43.4683525,
+      "south": 43.467669,
+      "east": -80.5427328,
+      "west": -80.5437444
+    }
+  },
+  {
+    "id": "EV3-F2",
+    "building_id": "7720dfaf-9b0c-409d-83b6-3dc24007556d",
+    "building_name": "EV3",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/EV3/2.webp",
+    "image_width": 2000,
+    "image_height": 1653,
+    "corners": {
+      "top_left": [
+        43.4676568,
+        -80.5433559
+      ],
+      "bottom_left": [
+        43.4678714,
+        -80.5427642
+      ],
+      "bottom_right": [
+        43.468391,
+        -80.5431219
+      ]
+    },
+    "bounds": {
+      "north": 43.468391,
+      "south": 43.4676568,
+      "east": -80.5427642,
+      "west": -80.5437136
+    }
+  },
+  {
+    "id": "EV3-F3",
+    "building_id": "7720dfaf-9b0c-409d-83b6-3dc24007556d",
+    "building_name": "EV3",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/EV3/3.webp",
+    "image_width": 848,
+    "image_height": 1101,
+    "corners": {
+      "top_left": [
+        43.4676679,
+        -80.5434654
+      ],
+      "bottom_left": [
+        43.4679353,
+        -80.5427281
+      ],
+      "bottom_right": [
+        43.4683474,
+        -80.5430117
+      ]
+    },
+    "bounds": {
+      "north": 43.4683474,
+      "south": 43.4676679,
+      "east": -80.5427281,
+      "west": -80.543749
+    }
+  },
+  {
+    "id": "EV3-F4",
+    "building_id": "7720dfaf-9b0c-409d-83b6-3dc24007556d",
+    "building_name": "EV3",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/EV3/4.webp",
+    "image_width": 2000,
+    "image_height": 1300,
+    "corners": {
+      "top_left": [
+        43.4677002,
+        -80.5433276
+      ],
+      "bottom_left": [
+        43.4678777,
+        -80.5428379
+      ],
+      "bottom_right": [
+        43.4684247,
+        -80.5432144
+      ]
+    },
+    "bounds": {
+      "north": 43.4684247,
+      "south": 43.4677002,
+      "east": -80.5428379,
+      "west": -80.5437041
+    }
+  },
+  {
+    "id": "FED-F1",
+    "building_id": "6a793695-4342-4af5-a146-08c761f548ea",
+    "building_name": "FED",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/FED/1.webp",
+    "image_width": 2000,
+    "image_height": 1530,
+    "corners": {
+      "top_left": [
+        43.4729445,
+        -80.5492813
+      ],
+      "bottom_left": [
+        43.4726389,
+        -80.5485987
+      ],
+      "bottom_right": [
+        43.4732865,
+        -80.5480482
+      ]
+    },
+    "bounds": {
+      "north": 43.4735921,
+      "south": 43.4726389,
+      "east": -80.5480482,
+      "west": -80.5492813
+    }
+  },
+  {
+    "id": "FED-F2",
+    "building_id": "6a793695-4342-4af5-a146-08c761f548ea",
+    "building_name": "FED",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/FED/2.webp",
+    "image_width": 2000,
+    "image_height": 1567,
+    "corners": {
+      "top_left": [
+        43.4729445,
+        -80.5492813
+      ],
+      "bottom_left": [
+        43.472639,
+        -80.548599
+      ],
+      "bottom_right": [
+        43.4732711,
+        -80.5480616
+      ]
+    },
+    "bounds": {
+      "north": 43.4735766,
+      "south": 43.472639,
+      "east": -80.5480616,
+      "west": -80.5492813
+    }
+  },
+  {
+    "id": "GSC-F1",
+    "building_id": "50e2bfd8-633c-4a63-94e8-640051253642",
+    "building_name": "GSC",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/GSC/1.webp",
+    "image_width": 2000,
+    "image_height": 1331,
+    "corners": {
+      "top_left": [
+        43.4736476,
+        -80.5437908
+      ],
+      "bottom_left": [
+        43.4728982,
+        -80.543276
+      ],
+      "bottom_right": [
+        43.4734596,
+        -80.5417239
+      ]
+    },
+    "bounds": {
+      "north": 43.474209,
+      "south": 43.4728982,
+      "east": -80.5417239,
+      "west": -80.5437908
+    }
+  },
+  {
+    "id": "GSC-F2",
+    "building_id": "50e2bfd8-633c-4a63-94e8-640051253642",
+    "building_name": "GSC",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/GSC/2.webp",
+    "image_width": 1133,
+    "image_height": 873,
+    "corners": {
+      "top_left": [
+        43.4731207,
+        -80.5431965
+      ],
+      "bottom_left": [
+        43.4736853,
+        -80.5435859
+      ],
+      "bottom_right": [
+        43.4740521,
+        -80.5425759
+      ]
+    },
+    "bounds": {
+      "north": 43.4740521,
+      "south": 43.4731207,
+      "east": -80.5421865,
+      "west": -80.5435859
+    }
+  },
+  {
+    "id": "HH-F0",
+    "building_id": "54327f84-281d-4d77-ac8c-f67b97b230cc",
+    "building_name": "HH",
+    "floor": 0,
+    "floor_label": "B",
+    "image_asset": "assets/floorplans/HH/0.webp",
+    "image_width": 965,
+    "image_height": 1137,
+    "corners": {
+      "top_left": [
+        43.4687162,
+        -80.5412323
+      ],
+      "bottom_left": [
+        43.4682251,
+        -80.5425879
+      ],
+      "bottom_right": [
+        43.4673902,
+        -80.5420137
+      ]
+    },
+    "bounds": {
+      "north": 43.4687162,
+      "south": 43.4673902,
+      "east": -80.5406581,
+      "west": -80.5425879
+    }
+  },
+  {
+    "id": "HH-F1",
+    "building_id": "54327f84-281d-4d77-ac8c-f67b97b230cc",
+    "building_name": "HH",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/HH/1.webp",
+    "image_width": 2000,
+    "image_height": 1245,
+    "corners": {
+      "top_left": [
+        43.4687557,
+        -80.5413692
+      ],
+      "bottom_left": [
+        43.4683334,
+        -80.5425351
+      ],
+      "bottom_right": [
+        43.4669738,
+        -80.5415999
+      ]
+    },
+    "bounds": {
+      "north": 43.4687557,
+      "south": 43.4669738,
+      "east": -80.540434,
+      "west": -80.5425351
+    }
+  },
+  {
+    "id": "HH-F2",
+    "building_id": "54327f84-281d-4d77-ac8c-f67b97b230cc",
+    "building_name": "HH",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/HH/2.webp",
+    "image_width": 2000,
+    "image_height": 1928,
+    "corners": {
+      "top_left": [
+        43.4687034,
+        -80.5413549
+      ],
+      "bottom_left": [
+        43.4682791,
+        -80.5425261
+      ],
+      "bottom_right": [
+        43.4673973,
+        -80.5419197
+      ]
+    },
+    "bounds": {
+      "north": 43.4687034,
+      "south": 43.4673973,
+      "east": -80.5407485,
+      "west": -80.5425261
+    }
+  },
+  {
+    "id": "HH-F3",
+    "building_id": "54327f84-281d-4d77-ac8c-f67b97b230cc",
+    "building_name": "HH",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/HH/3.webp",
+    "image_width": 2000,
+    "image_height": 1892,
+    "corners": {
+      "top_left": [
+        43.4687095,
+        -80.5413477
+      ],
+      "bottom_left": [
+        43.4682887,
+        -80.5425093
+      ],
+      "bottom_right": [
+        43.4673975,
+        -80.5418964
+      ]
+    },
+    "bounds": {
+      "north": 43.4687095,
+      "south": 43.4673975,
+      "east": -80.5407348,
+      "west": -80.5425093
+    }
+  },
+  {
+    "id": "HH-F4",
+    "building_id": "54327f84-281d-4d77-ac8c-f67b97b230cc",
+    "building_name": "HH",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/HH/4.webp",
+    "image_width": 965,
+    "image_height": 1137,
+    "corners": {
+      "top_left": [
+        43.468533,
+        -80.541195
+      ],
+      "bottom_left": [
+        43.468112,
+        -80.542357
+      ],
+      "bottom_right": [
+        43.4673963,
+        -80.5418648
+      ]
+    },
+    "bounds": {
+      "north": 43.468533,
+      "south": 43.4673963,
+      "east": -80.5407028,
+      "west": -80.542357
+    }
+  },
+  {
+    "id": "HS-F1",
+    "building_id": "05495ac1-ecae-4112-a2ad-725df5126261",
+    "building_name": "HS",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/HS/1.webp",
+    "image_width": 2000,
+    "image_height": 1743,
+    "corners": {
+      "top_left": [
+        43.4708466,
+        -80.5457996
+      ],
+      "bottom_left": [
+        43.4703137,
+        -80.545637
+      ],
+      "bottom_right": [
+        43.4701783,
+        -80.5464796
+      ]
+    },
+    "bounds": {
+      "north": 43.4708466,
+      "south": 43.4701783,
+      "east": -80.545637,
+      "west": -80.5466422
+    }
+  },
+  {
+    "id": "HS-F2",
+    "building_id": "05495ac1-ecae-4112-a2ad-725df5126261",
+    "building_name": "HS",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/HS/2.webp",
+    "image_width": 2000,
+    "image_height": 1725,
+    "corners": {
+      "top_left": [
+        43.4708458,
+        -80.5455662
+      ],
+      "bottom_left": [
+        43.4701785,
+        -80.5453626
+      ],
+      "bottom_right": [
+        43.4700071,
+        -80.5464287
+      ]
+    },
+    "bounds": {
+      "north": 43.4708458,
+      "south": 43.4700071,
+      "east": -80.5453626,
+      "west": -80.5466323
+    }
+  },
+  {
+    "id": "LIB-F1",
+    "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f",
+    "building_name": "LIB",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/LIB/1.webp",
+    "image_width": 2000,
+    "image_height": 2176,
+    "corners": {
+      "top_left": [
+        43.4693586,
+        -80.5424246
+      ],
+      "bottom_left": [
+        43.469594,
+        -80.5417686
+      ],
+      "bottom_right": [
+        43.4700316,
+        -80.5420668
+      ]
+    },
+    "bounds": {
+      "north": 43.4700316,
+      "south": 43.4693586,
+      "east": -80.5417686,
+      "west": -80.5427228
+    }
+  },
+  {
+    "id": "LIB-F2",
+    "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f",
+    "building_name": "LIB",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/LIB/2.webp",
+    "image_width": 873,
+    "image_height": 1137,
+    "corners": {
+      "top_left": [
+        43.4694152,
+        -80.542474
+      ],
+      "bottom_left": [
+        43.4696573,
+        -80.5417997
+      ],
+      "bottom_right": [
+        43.4700329,
+        -80.5420556
+      ]
+    },
+    "bounds": {
+      "north": 43.4700329,
+      "south": 43.4694152,
+      "east": -80.5417997,
+      "west": -80.5427299
+    }
+  },
+  {
+    "id": "LIB-F3",
+    "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f",
+    "building_name": "LIB",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/LIB/3.webp",
+    "image_width": 2000,
+    "image_height": 2001,
+    "corners": {
+      "top_left": [
+        43.469414,
+        -80.5424098
+      ],
+      "bottom_left": [
+        43.4696193,
+        -80.5418379
+      ],
+      "bottom_right": [
+        43.4700341,
+        -80.5421206
+      ]
+    },
+    "bounds": {
+      "north": 43.4700341,
+      "south": 43.469414,
+      "east": -80.5418379,
+      "west": -80.5426925
+    }
+  },
+  {
+    "id": "LIB-F4",
+    "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f",
+    "building_name": "LIB",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/LIB/4.webp",
+    "image_width": 2000,
+    "image_height": 1997,
+    "corners": {
+      "top_left": [
+        43.4694142,
+        -80.5424092
+      ],
+      "bottom_left": [
+        43.4696191,
+        -80.5418384
+      ],
+      "bottom_right": [
+        43.4700339,
+        -80.5421211
+      ]
+    },
+    "bounds": {
+      "north": 43.4700339,
+      "south": 43.4694142,
+      "east": -80.5418384,
+      "west": -80.5426919
+    }
+  },
+  {
+    "id": "LIB-F5",
+    "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f",
+    "building_name": "LIB",
+    "floor": 5,
+    "floor_label": "5F",
+    "image_asset": "assets/floorplans/LIB/5.webp",
+    "image_width": 2000,
+    "image_height": 2001,
+    "corners": {
+      "top_left": [
+        43.4692596,
+        -80.5424825
+      ],
+      "bottom_left": [
+        43.4695675,
+        -80.5416246
+      ],
+      "bottom_right": [
+        43.4701898,
+        -80.5420486
+      ]
+    },
+    "bounds": {
+      "north": 43.4701898,
+      "south": 43.4692596,
+      "east": -80.5416246,
+      "west": -80.5429065
+    }
+  },
+  {
+    "id": "LIB-F6",
+    "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f",
+    "building_name": "LIB",
+    "floor": 6,
+    "floor_label": "6F",
+    "image_asset": "assets/floorplans/LIB/6.webp",
+    "image_width": 2000,
+    "image_height": 2001,
+    "corners": {
+      "top_left": [
+        43.4694144,
+        -80.5424101
+      ],
+      "bottom_left": [
+        43.4696197,
+        -80.5418382
+      ],
+      "bottom_right": [
+        43.4700345,
+        -80.5421208
+      ]
+    },
+    "bounds": {
+      "north": 43.4700345,
+      "south": 43.4694144,
+      "east": -80.5418382,
+      "west": -80.5426927
+    }
+  },
+  {
+    "id": "LIB-F7",
+    "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f",
+    "building_name": "LIB",
+    "floor": 7,
+    "floor_label": "7F",
+    "image_asset": "assets/floorplans/LIB/7.webp",
+    "image_width": 2000,
+    "image_height": 1997,
+    "corners": {
+      "top_left": [
+        43.4694143,
+        -80.5424088
+      ],
+      "bottom_left": [
+        43.4696192,
+        -80.5418379
+      ],
+      "bottom_right": [
+        43.4700342,
+        -80.5421207
+      ]
+    },
+    "bounds": {
+      "north": 43.4700342,
+      "south": 43.4694143,
+      "east": -80.5418379,
+      "west": -80.5426916
+    }
+  },
+  {
+    "id": "LIB-F8",
+    "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f",
+    "building_name": "LIB",
+    "floor": 8,
+    "floor_label": "8F",
+    "image_asset": "assets/floorplans/LIB/8.webp",
+    "image_width": 2000,
+    "image_height": 1997,
+    "corners": {
+      "top_left": [
+        43.469414,
+        -80.5424097
+      ],
+      "bottom_left": [
+        43.4696189,
+        -80.5418388
+      ],
+      "bottom_right": [
+        43.4700339,
+        -80.5421215
+      ]
+    },
+    "bounds": {
+      "north": 43.4700339,
+      "south": 43.469414,
+      "east": -80.5418388,
+      "west": -80.5426924
+    }
+  },
+  {
+    "id": "LIB-F9",
+    "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f",
+    "building_name": "LIB",
+    "floor": 9,
+    "floor_label": "9F",
+    "image_asset": "assets/floorplans/LIB/9.webp",
+    "image_width": 2000,
+    "image_height": 1997,
+    "corners": {
+      "top_left": [
+        43.469414,
+        -80.5424097
+      ],
+      "bottom_left": [
+        43.4696189,
+        -80.5418388
+      ],
+      "bottom_right": [
+        43.4700339,
+        -80.5421215
+      ]
+    },
+    "bounds": {
+      "north": 43.4700339,
+      "south": 43.469414,
+      "east": -80.5418388,
+      "west": -80.5426924
+    }
+  },
+  {
+    "id": "LIB-F10",
+    "building_id": "c09d00b0-c8f1-4a4a-a000-6ff36f1ef79f",
+    "building_name": "LIB",
+    "floor": 10,
+    "floor_label": "10F",
+    "image_asset": "assets/floorplans/LIB/10.webp",
+    "image_width": 2000,
+    "image_height": 1997,
+    "corners": {
+      "top_left": [
+        43.469414,
+        -80.5424097
+      ],
+      "bottom_left": [
+        43.4696189,
+        -80.5418388
+      ],
+      "bottom_right": [
+        43.4700339,
+        -80.5421215
+      ]
+    },
+    "bounds": {
+      "north": 43.4700339,
+      "south": 43.469414,
+      "east": -80.5418388,
+      "west": -80.5426924
+    }
+  },
+  {
+    "id": "M3-F1",
+    "building_id": "c072e191-cfe9-4cfe-9837-9c55f39c199d",
+    "building_name": "M3",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/M3/1.webp",
+    "image_width": 1997,
+    "image_height": 1725,
+    "corners": {
+      "top_left": [
+        43.4732676,
+        -80.544545
+      ],
+      "bottom_left": [
+        43.4728674,
+        -80.5442686
+      ],
+      "bottom_right": [
+        43.4730997,
+        -80.5436301
+      ]
+    },
+    "bounds": {
+      "north": 43.4734999,
+      "south": 43.4728674,
+      "east": -80.5436301,
+      "west": -80.544545
+    }
+  },
+  {
+    "id": "M3-F2",
+    "building_id": "c072e191-cfe9-4cfe-9837-9c55f39c199d",
+    "building_name": "M3",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/M3/2.webp",
+    "image_width": 1669,
+    "image_height": 1661,
+    "corners": {
+      "top_left": [
+        43.4732899,
+        -80.5445035
+      ],
+      "bottom_left": [
+        43.4728812,
+        -80.5442212
+      ],
+      "bottom_right": [
+        43.473087,
+        -80.5436553
+      ]
+    },
+    "bounds": {
+      "north": 43.4734957,
+      "south": 43.4728812,
+      "east": -80.5436553,
+      "west": -80.5445035
+    }
+  },
+  {
+    "id": "M3-F3",
+    "building_id": "c072e191-cfe9-4cfe-9837-9c55f39c199d",
+    "building_name": "M3",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/M3/3.webp",
+    "image_width": 2000,
+    "image_height": 1397,
+    "corners": {
+      "top_left": [
+        43.4732848,
+        -80.5445108
+      ],
+      "bottom_left": [
+        43.4728839,
+        -80.5442339
+      ],
+      "bottom_right": [
+        43.4731717,
+        -80.5434427
+      ]
+    },
+    "bounds": {
+      "north": 43.4735726,
+      "south": 43.4728839,
+      "east": -80.5434427,
+      "west": -80.5445108
+    }
+  },
+  {
+    "id": "M3-F4",
+    "building_id": "c072e191-cfe9-4cfe-9837-9c55f39c199d",
+    "building_name": "M3",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/M3/4.webp",
+    "image_width": 1705,
+    "image_height": 1769,
+    "corners": {
+      "top_left": [
+        43.4732869,
+        -80.5444959
+      ],
+      "bottom_left": [
+        43.4728798,
+        -80.5442147
+      ],
+      "bottom_right": [
+        43.4730765,
+        -80.543674
+      ]
+    },
+    "bounds": {
+      "north": 43.4734836,
+      "south": 43.4728798,
+      "east": -80.543674,
+      "west": -80.5444959
+    }
+  },
+  {
+    "id": "MC-F1",
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "building_name": "MC",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/MC/1.webp",
+    "image_width": 2000,
+    "image_height": 1342,
+    "corners": {
+      "top_left": [
+        43.4713424,
+        -80.5439622
+      ],
+      "bottom_left": [
+        43.4715961,
+        -80.5430239
+      ],
+      "bottom_right": [
+        43.4726112,
+        -80.543545
+      ]
+    },
+    "bounds": {
+      "north": 43.4726112,
+      "south": 43.4713424,
+      "east": -80.5430239,
+      "west": -80.5444833
+    }
+  },
+  {
+    "id": "MC-F2",
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "building_name": "MC",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/MC/2.webp",
+    "image_width": 2000,
+    "image_height": 1342,
+    "corners": {
+      "top_left": [
+        43.4713432,
+        -80.5439652
+      ],
+      "bottom_left": [
+        43.4715956,
+        -80.5430317
+      ],
+      "bottom_right": [
+        43.4726055,
+        -80.5435501
+      ]
+    },
+    "bounds": {
+      "north": 43.4726055,
+      "south": 43.4713432,
+      "east": -80.5430317,
+      "west": -80.5444836
+    }
+  },
+  {
+    "id": "MC-F3",
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "building_name": "MC",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/MC/3.webp",
+    "image_width": 2000,
+    "image_height": 1469,
+    "corners": {
+      "top_left": [
+        43.4715897,
+        -80.5440849
+      ],
+      "bottom_left": [
+        43.4718115,
+        -80.5432647
+      ],
+      "bottom_right": [
+        43.472622,
+        -80.5436808
+      ]
+    },
+    "bounds": {
+      "north": 43.472622,
+      "south": 43.4715897,
+      "east": -80.5432647,
+      "west": -80.544501
+    }
+  },
+  {
+    "id": "MC-F4",
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "building_name": "MC",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/MC/4.webp",
+    "image_width": 2000,
+    "image_height": 1706,
+    "corners": {
+      "top_left": [
+        43.4715456,
+        -80.5441636
+      ],
+      "bottom_left": [
+        43.4717954,
+        -80.5432397
+      ],
+      "bottom_right": [
+        43.4725815,
+        -80.5436432
+      ]
+    },
+    "bounds": {
+      "north": 43.4725815,
+      "south": 43.4715456,
+      "east": -80.5432397,
+      "west": -80.5445671
+    }
+  },
+  {
+    "id": "MC-F5",
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "building_name": "MC",
+    "floor": 5,
+    "floor_label": "5F",
+    "image_asset": "assets/floorplans/MC/5.webp",
+    "image_width": 2000,
+    "image_height": 1690,
+    "corners": {
+      "top_left": [
+        43.4715444,
+        -80.5441604
+      ],
+      "bottom_left": [
+        43.471793,
+        -80.5432409
+      ],
+      "bottom_right": [
+        43.4725828,
+        -80.5436464
+      ]
+    },
+    "bounds": {
+      "north": 43.4725828,
+      "south": 43.4715444,
+      "east": -80.5432409,
+      "west": -80.5445659
+    }
+  },
+  {
+    "id": "MC-F6",
+    "building_id": "b1a91b25-62d4-4198-be3d-645c9264a14f",
+    "building_name": "MC",
+    "floor": 6,
+    "floor_label": "6F",
+    "image_asset": "assets/floorplans/MC/6.webp",
+    "image_width": 2000,
+    "image_height": 1694,
+    "corners": {
+      "top_left": [
+        43.4715793,
+        -80.5441545
+      ],
+      "bottom_left": [
+        43.4718171,
+        -80.5432747
+      ],
+      "bottom_right": [
+        43.472571,
+        -80.5436617
+      ]
+    },
+    "bounds": {
+      "north": 43.472571,
+      "south": 43.4715793,
+      "east": -80.5432747,
+      "west": -80.5445415
+    }
+  },
+  {
+    "id": "ML-F1",
+    "building_id": "8c89408e-37cd-45fd-abd0-36025288ef99",
+    "building_name": "ML",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/ML/1.webp",
+    "image_width": 1953,
+    "image_height": 2490,
+    "corners": {
+      "top_left": [
+        43.4690157,
+        -80.5436012
+      ],
+      "bottom_left": [
+        43.4682491,
+        -80.5431067
+      ],
+      "bottom_right": [
+        43.4685306,
+        -80.5422784
+      ]
+    },
+    "bounds": {
+      "north": 43.4692972,
+      "south": 43.4682491,
+      "east": -80.5422784,
+      "west": -80.5436012
+    }
+  },
+  {
+    "id": "ML-F2",
+    "building_id": "8c89408e-37cd-45fd-abd0-36025288ef99",
+    "building_name": "ML",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/ML/2.webp",
+    "image_width": 2000,
+    "image_height": 2520,
+    "corners": {
+      "top_left": [
+        43.4690175,
+        -80.5436047
+      ],
+      "bottom_left": [
+        43.4682472,
+        -80.5431078
+      ],
+      "bottom_right": [
+        43.4685334,
+        -80.5422656
+      ]
+    },
+    "bounds": {
+      "north": 43.4693037,
+      "south": 43.4682472,
+      "east": -80.5422656,
+      "west": -80.5436047
+    }
+  },
+  {
+    "id": "ML-F3",
+    "building_id": "8c89408e-37cd-45fd-abd0-36025288ef99",
+    "building_name": "ML",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/ML/3.webp",
+    "image_width": 716,
+    "image_height": 1793,
+    "corners": {
+      "top_left": [
+        43.4692099,
+        -80.5430656
+      ],
+      "bottom_left": [
+        43.4686659,
+        -80.5427146
+      ],
+      "bottom_right": [
+        43.4687675,
+        -80.5424155
+      ]
+    },
+    "bounds": {
+      "north": 43.4693115,
+      "south": 43.4686659,
+      "east": -80.5424155,
+      "west": -80.5430656
+    }
+  },
+  {
+    "id": "NH-F0",
+    "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8",
+    "building_name": "NH",
+    "floor": 0,
+    "floor_label": "B",
+    "image_asset": "assets/floorplans/NH/0.webp",
+    "image_width": 2000,
+    "image_height": 3269,
+    "corners": {
+      "top_left": [
+        43.4703157,
+        -80.5440592
+      ],
+      "bottom_left": [
+        43.4700293,
+        -80.5428982
+      ],
+      "bottom_right": [
+        43.4695139,
+        -80.5431396
+      ]
+    },
+    "bounds": {
+      "north": 43.4703157,
+      "south": 43.4695139,
+      "east": -80.5428982,
+      "west": -80.5443006
+    }
+  },
+  {
+    "id": "NH-F1",
+    "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8",
+    "building_name": "NH",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/NH/1.webp",
+    "image_width": 2000,
+    "image_height": 3154,
+    "corners": {
+      "top_left": [
+        43.4703431,
+        -80.5440235
+      ],
+      "bottom_left": [
+        43.4700346,
+        -80.5427729
+      ],
+      "bottom_right": [
+        43.4694592,
+        -80.5430423
+      ]
+    },
+    "bounds": {
+      "north": 43.4703431,
+      "south": 43.4694592,
+      "east": -80.5427729,
+      "west": -80.5442929
+    }
+  },
+  {
+    "id": "NH-F2",
+    "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8",
+    "building_name": "NH",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/NH/2.webp",
+    "image_width": 2000,
+    "image_height": 2938,
+    "corners": {
+      "top_left": [
+        43.4703868,
+        -80.5441245
+      ],
+      "bottom_left": [
+        43.4701162,
+        -80.5430276
+      ],
+      "bottom_right": [
+        43.4695744,
+        -80.5432813
+      ]
+    },
+    "bounds": {
+      "north": 43.4703868,
+      "south": 43.4695744,
+      "east": -80.5430276,
+      "west": -80.5443782
+    }
+  },
+  {
+    "id": "NH-F3",
+    "building_id": "7297fd7a-1665-4d5a-8807-f1489b9c1df8",
+    "building_name": "NH",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/NH/3.webp",
+    "image_width": 2000,
+    "image_height": 2399,
+    "corners": {
+      "top_left": [
+        43.470371,
+        -80.5439321
+      ],
+      "bottom_left": [
+        43.4701046,
+        -80.5428524
+      ],
+      "bottom_right": [
+        43.4694514,
+        -80.5431583
+      ]
+    },
+    "bounds": {
+      "north": 43.470371,
+      "south": 43.4694514,
+      "east": -80.5428524,
+      "west": -80.544238
+    }
+  },
+  {
+    "id": "OPT-F1",
+    "building_id": "5c5e4632-c997-488c-9b1c-e8591c2622a0",
+    "building_name": "OPT",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/OPT/1.webp",
+    "image_width": 2000,
+    "image_height": 2129,
+    "corners": {
+      "top_left": [
+        43.475428,
+        -80.5459481
+      ],
+      "bottom_left": [
+        43.4757655,
+        -80.5449703
+      ],
+      "bottom_right": [
+        43.476432,
+        -80.5454072
+      ]
+    },
+    "bounds": {
+      "north": 43.476432,
+      "south": 43.475428,
+      "east": -80.5449703,
+      "west": -80.546385
+    }
+  },
+  {
+    "id": "OPT-F2",
+    "building_id": "5c5e4632-c997-488c-9b1c-e8591c2622a0",
+    "building_name": "OPT",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/OPT/2.webp",
+    "image_width": 2000,
+    "image_height": 1770,
+    "corners": {
+      "top_left": [
+        43.4752401,
+        -80.5459386
+      ],
+      "bottom_left": [
+        43.4755825,
+        -80.5449466
+      ],
+      "bottom_right": [
+        43.4763959,
+        -80.5454798
+      ]
+    },
+    "bounds": {
+      "north": 43.4763959,
+      "south": 43.4752401,
+      "east": -80.5449466,
+      "west": -80.5464718
+    }
+  },
+  {
+    "id": "OPT-F3",
+    "building_id": "5c5e4632-c997-488c-9b1c-e8591c2622a0",
+    "building_name": "OPT",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/OPT/3.webp",
+    "image_width": 2000,
+    "image_height": 1588,
+    "corners": {
+      "top_left": [
+        43.4754214,
+        -80.5458038
+      ],
+      "bottom_left": [
+        43.4757181,
+        -80.5449444
+      ],
+      "bottom_right": [
+        43.4765036,
+        -80.5454593
+      ]
+    },
+    "bounds": {
+      "north": 43.4765036,
+      "south": 43.4754214,
+      "east": -80.5449444,
+      "west": -80.5463187
+    }
+  },
+  {
+    "id": "OPT-F4",
+    "building_id": "5c5e4632-c997-488c-9b1c-e8591c2622a0",
+    "building_name": "OPT",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/OPT/4.webp",
+    "image_width": 1480,
+    "image_height": 1433,
+    "corners": {
+      "top_left": [
+        43.4753039,
+        -80.5459437
+      ],
+      "bottom_left": [
+        43.4756292,
+        -80.5450011
+      ],
+      "bottom_right": [
+        43.4763357,
+        -80.5454642
+      ]
+    },
+    "bounds": {
+      "north": 43.4763357,
+      "south": 43.4753039,
+      "east": -80.5450011,
+      "west": -80.5464068
+    }
+  },
+  {
+    "id": "PAS-F1",
+    "building_id": "c7554f91-533b-43d7-9dfc-63a3ecf33ef7",
+    "building_name": "PAS",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/PAS/1.webp",
+    "image_width": 2000,
+    "image_height": 2946,
+    "corners": {
+      "top_left": [
+        43.4677818,
+        -80.5423611
+      ],
+      "bottom_left": [
+        43.4670292,
+        -80.541704
+      ],
+      "bottom_right": [
+        43.4667055,
+        -80.5424079
+      ]
+    },
+    "bounds": {
+      "north": 43.4677818,
+      "south": 43.4667055,
+      "east": -80.541704,
+      "west": -80.543065
+    }
+  },
+  {
+    "id": "PAS-F2",
+    "building_id": "c7554f91-533b-43d7-9dfc-63a3ecf33ef7",
+    "building_name": "PAS",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/PAS/2.webp",
+    "image_width": 2000,
+    "image_height": 1130,
+    "corners": {
+      "top_left": [
+        43.4677467,
+        -80.5421506
+      ],
+      "bottom_left": [
+        43.4673185,
+        -80.5417769
+      ],
+      "bottom_right": [
+        43.4668382,
+        -80.5428214
+      ]
+    },
+    "bounds": {
+      "north": 43.4677467,
+      "south": 43.4668382,
+      "east": -80.5417769,
+      "west": -80.5431951
+    }
+  },
+  {
+    "id": "PAS-F3",
+    "building_id": "c7554f91-533b-43d7-9dfc-63a3ecf33ef7",
+    "building_name": "PAS",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/PAS/3.webp",
+    "image_width": 1925,
+    "image_height": 1998,
+    "corners": {
+      "top_left": [
+        43.4678198,
+        -80.5423184
+      ],
+      "bottom_left": [
+        43.4671529,
+        -80.5417362
+      ],
+      "bottom_right": [
+        43.4667458,
+        -80.5426215
+      ]
+    },
+    "bounds": {
+      "north": 43.4678198,
+      "south": 43.4667458,
+      "east": -80.5417362,
+      "west": -80.5432037
+    }
+  },
+  {
+    "id": "PAS-F4",
+    "building_id": "c7554f91-533b-43d7-9dfc-63a3ecf33ef7",
+    "building_name": "PAS",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/PAS/4.webp",
+    "image_width": 1849,
+    "image_height": 1734,
+    "corners": {
+      "top_left": [
+        43.4677676,
+        -80.5422431
+      ],
+      "bottom_left": [
+        43.4671383,
+        -80.5416937
+      ],
+      "bottom_right": [
+        43.4667131,
+        -80.5426183
+      ]
+    },
+    "bounds": {
+      "north": 43.4677676,
+      "south": 43.4667131,
+      "east": -80.5416937,
+      "west": -80.5431677
+    }
+  },
+  {
+    "id": "PHY-F1",
+    "building_id": "e3642b17-3ca3-411f-a131-c92478e04ab0",
+    "building_name": "PHY",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/PHY/1.webp",
+    "image_width": 2000,
+    "image_height": 1180,
+    "corners": {
+      "top_left": [
+        43.4699786,
+        -80.541866
+      ],
+      "bottom_left": [
+        43.4703529,
+        -80.5408538
+      ],
+      "bottom_right": [
+        43.4715983,
+        -80.5417282
+      ]
+    },
+    "bounds": {
+      "north": 43.4715983,
+      "south": 43.4699786,
+      "east": -80.5408538,
+      "west": -80.5427404
+    }
+  },
+  {
+    "id": "PHY-F2",
+    "building_id": "e3642b17-3ca3-411f-a131-c92478e04ab0",
+    "building_name": "PHY",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/PHY/2.webp",
+    "image_width": 2000,
+    "image_height": 1285,
+    "corners": {
+      "top_left": [
+        43.4699437,
+        -80.5418599
+      ],
+      "bottom_left": [
+        43.4703467,
+        -80.5407212
+      ],
+      "bottom_right": [
+        43.4716332,
+        -80.5415858
+      ]
+    },
+    "bounds": {
+      "north": 43.4716332,
+      "south": 43.4699437,
+      "east": -80.5407212,
+      "west": -80.5427245
+    }
+  },
+  {
+    "id": "PHY-F3",
+    "building_id": "e3642b17-3ca3-411f-a131-c92478e04ab0",
+    "building_name": "PHY",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/PHY/3.webp",
+    "image_width": 2000,
+    "image_height": 1616,
+    "corners": {
+      "top_left": [
+        43.4701182,
+        -80.5419102
+      ],
+      "bottom_left": [
+        43.4704972,
+        -80.5408395
+      ],
+      "bottom_right": [
+        43.4714589,
+        -80.5414859
+      ]
+    },
+    "bounds": {
+      "north": 43.4714589,
+      "south": 43.4701182,
+      "east": -80.5408395,
+      "west": -80.5425566
+    }
+  },
+  {
+    "id": "PHY-F4",
+    "building_id": "e3642b17-3ca3-411f-a131-c92478e04ab0",
+    "building_name": "PHY",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/PHY/4.webp",
+    "image_width": 2000,
+    "image_height": 1364,
+    "corners": {
+      "top_left": [
+        43.4701223,
+        -80.5419169
+      ],
+      "bottom_left": [
+        43.4704817,
+        -80.5409014
+      ],
+      "bottom_right": [
+        43.4715625,
+        -80.5416278
+      ]
+    },
+    "bounds": {
+      "north": 43.4715625,
+      "south": 43.4701223,
+      "east": -80.5409014,
+      "west": -80.5426433
+    }
+  },
+  {
+    "id": "QNC-F0",
+    "building_id": "0832f0bf-37f6-488e-b357-da6a51534583",
+    "building_name": "QNC",
+    "floor": 0,
+    "floor_label": "B",
+    "image_asset": "assets/floorplans/QNC/0.webp",
+    "image_width": 2000,
+    "image_height": 1289,
+    "corners": {
+      "top_left": [
+        43.471573,
+        -80.544929
+      ],
+      "bottom_left": [
+        43.4718752,
+        -80.5440977
+      ],
+      "bottom_right": [
+        43.4709389,
+        -80.5434513
+      ]
+    },
+    "bounds": {
+      "north": 43.4718752,
+      "south": 43.4706367,
+      "east": -80.5434513,
+      "west": -80.544929
+    }
+  },
+  {
+    "id": "QNC-F1",
+    "building_id": "0832f0bf-37f6-488e-b357-da6a51534583",
+    "building_name": "QNC",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/QNC/1.webp",
+    "image_width": 2000,
+    "image_height": 2021,
+    "corners": {
+      "top_left": [
+        43.4713852,
+        -80.5448469
+      ],
+      "bottom_left": [
+        43.4717477,
+        -80.5438497
+      ],
+      "bottom_right": [
+        43.4710316,
+        -80.5433553
+      ]
+    },
+    "bounds": {
+      "north": 43.4717477,
+      "south": 43.4706691,
+      "east": -80.5433553,
+      "west": -80.5448469
+    }
+  },
+  {
+    "id": "QNC-F2",
+    "building_id": "0832f0bf-37f6-488e-b357-da6a51534583",
+    "building_name": "QNC",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/QNC/2.webp",
+    "image_width": 2000,
+    "image_height": 2077,
+    "corners": {
+      "top_left": [
+        43.4712776,
+        -80.5453443
+      ],
+      "bottom_left": [
+        43.4717205,
+        -80.5441261
+      ],
+      "bottom_right": [
+        43.4708692,
+        -80.5435384
+      ]
+    },
+    "bounds": {
+      "north": 43.4717205,
+      "south": 43.4704263,
+      "east": -80.5435384,
+      "west": -80.5453443
+    }
+  },
+  {
+    "id": "QNC-F3",
+    "building_id": "0832f0bf-37f6-488e-b357-da6a51534583",
+    "building_name": "QNC",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/QNC/3.webp",
+    "image_width": 1953,
+    "image_height": 2478,
+    "corners": {
+      "top_left": [
+        43.4713638,
+        -80.5447853
+      ],
+      "bottom_left": [
+        43.4717345,
+        -80.5437657
+      ],
+      "bottom_right": [
+        43.4711514,
+        -80.5433632
+      ]
+    },
+    "bounds": {
+      "north": 43.4717345,
+      "south": 43.4707807,
+      "east": -80.5433632,
+      "west": -80.5447853
+    }
+  },
+  {
+    "id": "QNC-F4",
+    "building_id": "0832f0bf-37f6-488e-b357-da6a51534583",
+    "building_name": "QNC",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/QNC/4.webp",
+    "image_width": 1529,
+    "image_height": 2074,
+    "corners": {
+      "top_left": [
+        43.4712677,
+        -80.544972
+      ],
+      "bottom_left": [
+        43.4716883,
+        -80.5438153
+      ],
+      "bottom_right": [
+        43.4710695,
+        -80.5433882
+      ]
+    },
+    "bounds": {
+      "north": 43.4716883,
+      "south": 43.4706489,
+      "east": -80.5433882,
+      "west": -80.544972
+    }
+  },
+  {
+    "id": "QNC-F5",
+    "building_id": "0832f0bf-37f6-488e-b357-da6a51534583",
+    "building_name": "QNC",
+    "floor": 5,
+    "floor_label": "5F",
+    "image_asset": "assets/floorplans/QNC/5.webp",
+    "image_width": 2000,
+    "image_height": 1470,
+    "corners": {
+      "top_left": [
+        43.4714075,
+        -80.5448268
+      ],
+      "bottom_left": [
+        43.4716853,
+        -80.5440629
+      ],
+      "bottom_right": [
+        43.4709308,
+        -80.5435421
+      ]
+    },
+    "bounds": {
+      "north": 43.4716853,
+      "south": 43.470653,
+      "east": -80.5435421,
+      "west": -80.5448268
+    }
+  },
+  {
+    "id": "RCH-F1",
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2",
+    "building_name": "RCH",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/RCH/1.webp",
+    "image_width": 2000,
+    "image_height": 1106,
+    "corners": {
+      "top_left": [
+        43.470551,
+        -80.5404187
+      ],
+      "bottom_left": [
+        43.4702287,
+        -80.5402401
+      ],
+      "bottom_right": [
+        43.4699943,
+        -80.5410434
+      ]
+    },
+    "bounds": {
+      "north": 43.470551,
+      "south": 43.4699943,
+      "east": -80.5402401,
+      "west": -80.541222
+    }
+  },
+  {
+    "id": "RCH-F2",
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2",
+    "building_name": "RCH",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/RCH/2.webp",
+    "image_width": 1881,
+    "image_height": 1429,
+    "corners": {
+      "top_left": [
+        43.4705972,
+        -80.5404418
+      ],
+      "bottom_left": [
+        43.4701703,
+        -80.5402053
+      ],
+      "bottom_right": [
+        43.4699443,
+        -80.5409797
+      ]
+    },
+    "bounds": {
+      "north": 43.4705972,
+      "south": 43.4699443,
+      "east": -80.5402053,
+      "west": -80.5412162
+    }
+  },
+  {
+    "id": "RCH-F3",
+    "building_id": "990ea26f-9203-4e60-9d57-b1e28fc5eda2",
+    "building_name": "RCH",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/RCH/3.webp",
+    "image_width": 2000,
+    "image_height": 1120,
+    "corners": {
+      "top_left": [
+        43.470548,
+        -80.5404139
+      ],
+      "bottom_left": [
+        43.4702237,
+        -80.5402342
+      ],
+      "bottom_right": [
+        43.4699907,
+        -80.5410325
+      ]
+    },
+    "bounds": {
+      "north": 43.470548,
+      "south": 43.4699907,
+      "east": -80.5402342,
+      "west": -80.5412122
+    }
+  },
+  {
+    "id": "SCH-F0",
+    "building_id": "e50678a8-4147-4745-8f0e-84f10160d49f",
+    "building_name": "SCH",
+    "floor": 0,
+    "floor_label": "B",
+    "image_asset": "assets/floorplans/SCH/0.webp",
+    "image_width": 1137,
+    "image_height": 873,
+    "corners": {
+      "top_left": [
+        43.4689215,
+        -80.5404975
+      ],
+      "bottom_left": [
+        43.4693299,
+        -80.5407714
+      ],
+      "bottom_right": [
+        43.4695889,
+        -80.5400383
+      ]
+    },
+    "bounds": {
+      "north": 43.4695889,
+      "south": 43.4689215,
+      "east": -80.5397644,
+      "west": -80.5407714
+    }
+  },
+  {
+    "id": "SCH-F1",
+    "building_id": "e50678a8-4147-4745-8f0e-84f10160d49f",
+    "building_name": "SCH",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/SCH/1.webp",
+    "image_width": 2000,
+    "image_height": 1340,
+    "corners": {
+      "top_left": [
+        43.4693541,
+        -80.5408341
+      ],
+      "bottom_left": [
+        43.4688467,
+        -80.5404944
+      ],
+      "bottom_right": [
+        43.4692152,
+        -80.5394527
+      ]
+    },
+    "bounds": {
+      "north": 43.4697226,
+      "south": 43.4688467,
+      "east": -80.5394527,
+      "west": -80.5408341
+    }
+  },
+  {
+    "id": "SCH-F2",
+    "building_id": "e50678a8-4147-4745-8f0e-84f10160d49f",
+    "building_name": "SCH",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/SCH/2.webp",
+    "image_width": 1137,
+    "image_height": 873,
+    "corners": {
+      "top_left": [
+        43.4689145,
+        -80.5405163
+      ],
+      "bottom_left": [
+        43.4693473,
+        -80.5408066
+      ],
+      "bottom_right": [
+        43.4696217,
+        -80.5400297
+      ]
+    },
+    "bounds": {
+      "north": 43.4696217,
+      "south": 43.4689145,
+      "east": -80.5397394,
+      "west": -80.5408066
+    }
+  },
+  {
+    "id": "SLC-F0",
+    "building_id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00",
+    "building_name": "SLC",
+    "floor": 0,
+    "floor_label": "B",
+    "image_asset": "assets/floorplans/SLC/0.webp",
+    "image_width": 2000,
+    "image_height": 1289,
+    "corners": {
+      "top_left": [
+        43.4724333,
+        -80.5443313
+      ],
+      "bottom_left": [
+        43.4728088,
+        -80.5454995
+      ],
+      "bottom_right": [
+        43.471493,
+        -80.5463025
+      ]
+    },
+    "bounds": {
+      "north": 43.4728088,
+      "south": 43.4711175,
+      "east": -80.5443313,
+      "west": -80.5463025
+    }
+  },
+  {
+    "id": "SLC-F1",
+    "building_id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00",
+    "building_name": "SLC",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/SLC/1.webp",
+    "image_width": 2000,
+    "image_height": 1279,
+    "corners": {
+      "top_left": [
+        43.4724747,
+        -80.5443538
+      ],
+      "bottom_left": [
+        43.4728493,
+        -80.545519
+      ],
+      "bottom_right": [
+        43.4715266,
+        -80.5463262
+      ]
+    },
+    "bounds": {
+      "north": 43.4728493,
+      "south": 43.471152,
+      "east": -80.5443538,
+      "west": -80.5463262
+    }
+  },
+  {
+    "id": "SLC-F2",
+    "building_id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00",
+    "building_name": "SLC",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/SLC/2.webp",
+    "image_width": 2000,
+    "image_height": 1296,
+    "corners": {
+      "top_left": [
+        43.4724455,
+        -80.5443591
+      ],
+      "bottom_left": [
+        43.47282,
+        -80.5455242
+      ],
+      "bottom_right": [
+        43.4715148,
+        -80.5463208
+      ]
+    },
+    "bounds": {
+      "north": 43.47282,
+      "south": 43.4711403,
+      "east": -80.5443591,
+      "west": -80.5463208
+    }
+  },
+  {
+    "id": "SLC-F3",
+    "building_id": "58c6ae7b-dc35-48d4-84a8-e10441e86d00",
+    "building_name": "SLC",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/SLC/3.webp",
+    "image_width": 2000,
+    "image_height": 1755,
+    "corners": {
+      "top_left": [
+        43.4722517,
+        -80.5442263
+      ],
+      "bottom_left": [
+        43.4726883,
+        -80.5455846
+      ],
+      "bottom_right": [
+        43.4715649,
+        -80.5462702
+      ]
+    },
+    "bounds": {
+      "north": 43.4726883,
+      "south": 43.4711283,
+      "east": -80.5442263,
+      "west": -80.5462702
+    }
+  },
+  {
+    "id": "STC-F0",
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "building_name": "STC",
+    "floor": 0,
+    "floor_label": "B",
+    "image_asset": "assets/floorplans/STC/0.webp",
+    "image_width": 2000,
+    "image_height": 1787,
+    "corners": {
+      "top_left": [
+        43.4705983,
+        -80.5440821
+      ],
+      "bottom_left": [
+        43.4700746,
+        -80.543759
+      ],
+      "bottom_right": [
+        43.4703371,
+        -80.5429512
+      ]
+    },
+    "bounds": {
+      "north": 43.4708608,
+      "south": 43.4700746,
+      "east": -80.5429512,
+      "west": -80.5440821
+    }
+  },
+  {
+    "id": "STC-F1",
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "building_name": "STC",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/STC/1.webp",
+    "image_width": 2000,
+    "image_height": 2105,
+    "corners": {
+      "top_left": [
+        43.4706433,
+        -80.5440064
+      ],
+      "bottom_left": [
+        43.4701147,
+        -80.5436803
+      ],
+      "bottom_right": [
+        43.4703396,
+        -80.5429882
+      ]
+    },
+    "bounds": {
+      "north": 43.4708682,
+      "south": 43.4701147,
+      "east": -80.5429882,
+      "west": -80.5440064
+    }
+  },
+  {
+    "id": "STC-F2",
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "building_name": "STC",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/STC/2.webp",
+    "image_width": 884,
+    "image_height": 1153,
+    "corners": {
+      "top_left": [
+        43.4706596,
+        -80.543945
+      ],
+      "bottom_left": [
+        43.4701195,
+        -80.5436118
+      ],
+      "bottom_right": [
+        43.4703049,
+        -80.5430413
+      ]
+    },
+    "bounds": {
+      "north": 43.470845,
+      "south": 43.4701195,
+      "east": -80.5430413,
+      "west": -80.543945
+    }
+  },
+  {
+    "id": "STC-F3",
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "building_name": "STC",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/STC/3.webp",
+    "image_width": 2000,
+    "image_height": 1714,
+    "corners": {
+      "top_left": [
+        43.4705973,
+        -80.5440973
+      ],
+      "bottom_left": [
+        43.4700868,
+        -80.5437823
+      ],
+      "bottom_right": [
+        43.4703536,
+        -80.5429614
+      ]
+    },
+    "bounds": {
+      "north": 43.4708641,
+      "south": 43.4700868,
+      "east": -80.5429614,
+      "west": -80.5440973
+    }
+  },
+  {
+    "id": "STC-F4",
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "building_name": "STC",
+    "floor": 4,
+    "floor_label": "4F",
+    "image_asset": "assets/floorplans/STC/4.webp",
+    "image_width": 2000,
+    "image_height": 1457,
+    "corners": {
+      "top_left": [
+        43.4705809,
+        -80.5440945
+      ],
+      "bottom_left": [
+        43.4701103,
+        -80.5438041
+      ],
+      "bottom_right": [
+        43.4703996,
+        -80.5429138
+      ]
+    },
+    "bounds": {
+      "north": 43.4708702,
+      "south": 43.4701103,
+      "east": -80.5429138,
+      "west": -80.5440945
+    }
+  },
+  {
+    "id": "STC-F5",
+    "building_id": "126c7e3e-b5ab-4bff-9df5-9aaf053f1c92",
+    "building_name": "STC",
+    "floor": 5,
+    "floor_label": "5F",
+    "image_asset": "assets/floorplans/STC/5.webp",
+    "image_width": 2000,
+    "image_height": 1577,
+    "corners": {
+      "top_left": [
+        43.4705814,
+        -80.5440343
+      ],
+      "bottom_left": [
+        43.4701233,
+        -80.5437517
+      ],
+      "bottom_right": [
+        43.4703834,
+        -80.542951
+      ]
+    },
+    "bounds": {
+      "north": 43.4708415,
+      "south": 43.4701233,
+      "east": -80.542951,
+      "west": -80.5440343
+    }
+  },
+  {
+    "id": "TC-F0",
+    "building_id": "14a4ac66-4c5b-4499-ac7a-7c30e04fafca",
+    "building_name": "TC",
+    "floor": 0,
+    "floor_label": "B",
+    "image_asset": "assets/floorplans/TC/0.webp",
+    "image_width": 957,
+    "image_height": 2733,
+    "corners": {
+      "top_left": [
+        43.4693567,
+        -80.5413435
+      ],
+      "bottom_left": [
+        43.4687701,
+        -80.5409396
+      ],
+      "bottom_right": [
+        43.4686675,
+        -80.5412224
+      ]
+    },
+    "bounds": {
+      "north": 43.4693567,
+      "south": 43.4686675,
+      "east": -80.5409396,
+      "west": -80.5416263
+    }
+  },
+  {
+    "id": "TC-F1",
+    "building_id": "14a4ac66-4c5b-4499-ac7a-7c30e04fafca",
+    "building_name": "TC",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/TC/1.webp",
+    "image_width": 865,
+    "image_height": 3554,
+    "corners": {
+      "top_left": [
+        43.4693638,
+        -80.5413762
+      ],
+      "bottom_left": [
+        43.468614,
+        -80.54086
+      ],
+      "bottom_right": [
+        43.4685229,
+        -80.5411112
+      ]
+    },
+    "bounds": {
+      "north": 43.4693638,
+      "south": 43.4685229,
+      "east": -80.54086,
+      "west": -80.5416274
+    }
+  },
+  {
+    "id": "TC-F2",
+    "building_id": "14a4ac66-4c5b-4499-ac7a-7c30e04fafca",
+    "building_name": "TC",
+    "floor": 2,
+    "floor_label": "2F",
+    "image_asset": "assets/floorplans/TC/2.webp",
+    "image_width": 824,
+    "image_height": 3597,
+    "corners": {
+      "top_left": [
+        43.4693558,
+        -80.5413569
+      ],
+      "bottom_left": [
+        43.4685969,
+        -80.5408344
+      ],
+      "bottom_right": [
+        43.4685101,
+        -80.5410737
+      ]
+    },
+    "bounds": {
+      "north": 43.4693558,
+      "south": 43.4685101,
+      "east": -80.5408344,
+      "west": -80.5415962
+    }
+  },
+  {
+    "id": "TC-F3",
+    "building_id": "14a4ac66-4c5b-4499-ac7a-7c30e04fafca",
+    "building_name": "TC",
+    "floor": 3,
+    "floor_label": "3F",
+    "image_asset": "assets/floorplans/TC/3.webp",
+    "image_width": 869,
+    "image_height": 3646,
+    "corners": {
+      "top_left": [
+        43.4693996,
+        -80.5413942
+      ],
+      "bottom_left": [
+        43.4686401,
+        -80.5408712
+      ],
+      "bottom_right": [
+        43.4685497,
+        -80.5411204
+      ]
+    },
+    "bounds": {
+      "north": 43.4693996,
+      "south": 43.4685497,
+      "east": -80.5408712,
+      "west": -80.5416434
+    }
+  },
+  {
+    "id": "UC-F0",
+    "building_id": "5192c44f-face-4703-8ca5-885ec54c4f61",
+    "building_name": "UC",
+    "floor": 0,
+    "floor_label": "B",
+    "image_asset": "assets/floorplans/UC/0.webp",
+    "image_width": 877,
+    "image_height": 1141,
+    "corners": {
+      "top_left": [
+        43.472381,
+        -80.5476525
+      ],
+      "bottom_left": [
+        43.4725355,
+        -80.5472539
+      ],
+      "bottom_right": [
+        43.4723133,
+        -80.5470903
+      ]
+    },
+    "bounds": {
+      "north": 43.4725355,
+      "south": 43.4721588,
+      "east": -80.5470903,
+      "west": -80.5476525
+    }
+  },
+  {
+    "id": "UC-F1",
+    "building_id": "5192c44f-face-4703-8ca5-885ec54c4f61",
+    "building_name": "UC",
+    "floor": 1,
+    "floor_label": "1F",
+    "image_asset": "assets/floorplans/UC/1.webp",
+    "image_width": 873,
+    "image_height": 1137,
+    "corners": {
+      "top_left": [
+        43.4723722,
+        -80.547697
+      ],
+      "bottom_left": [
+        43.4725355,
+        -80.547276
+      ],
+      "bottom_right": [
+        43.4723009,
+        -80.5471033
+      ]
+    },
+    "bounds": {
+      "north": 43.4725355,
+      "south": 43.4721376,
+      "east": -80.5471033,
+      "west": -80.547697
+    }
+  }
+]

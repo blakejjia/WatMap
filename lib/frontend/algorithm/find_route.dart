@@ -39,11 +39,11 @@ Future<MyRoute?> findRoute(
     paths.add(createMyPath(locations[i], locations[i + 1], map));
   }
 
-  // Guard against leading/trailing STAIRS
-  if (paths.isNotEmpty && paths.first.pathType == PATH_STAIRS) {
+  // Guard against leading/trailing vertical connectors on whole-building routes
+  while (paths.isNotEmpty && paths.first.isVertical()) {
     paths.removeAt(0);
   }
-  if (paths.isNotEmpty && paths.last.pathType == PATH_STAIRS) {
+  while (paths.isNotEmpty && paths.last.isVertical()) {
     paths.removeLast();
   }
 
@@ -76,6 +76,8 @@ Future<MyRoute?> findRouteForEndpoints(
     startWeights = {
       for (final l in (hubs.isNotEmpty ? hubs : startLocs)) l: 0.0,
     };
+  } else if (start is RoomEndpoint) {
+    startWeights = {start.location: 0.0};
   } else {
     snapStart = _snapPointToEdge(
       map,
@@ -100,6 +102,8 @@ Future<MyRoute?> findRouteForEndpoints(
     goalWeights = {
       for (final l in (hubs.isNotEmpty ? hubs : endLocs)) l: 0.0,
     };
+  } else if (end is RoomEndpoint) {
+    goalWeights = {end.location: 0.0};
   } else {
     snapEnd = _snapPointToEdge(
       map,
@@ -170,6 +174,8 @@ Future<MyRoute?> findRouteForEndpoints(
     locations: locations,
     snapStart: snapStart,
     snapEnd: snapEnd,
+    stripLeadingVertical: start is BuildingEndpoint,
+    stripTrailingVertical: end is BuildingEndpoint,
   );
 }
 
@@ -498,7 +504,7 @@ _EdgeSnapResult? _snapPointToEdge(
   };
 
   bool isAllowedPath(MyPath p) {
-    if (p.pathType == PATH_STAIRS) return false;
+    if (p.isVertical()) return false;
     final a = locById[p.locAId];
     final b = locById[p.locBId];
     if (a == null || b == null) return false;
@@ -659,6 +665,8 @@ MyRoute _assembleEndpointRoute({
   required List<Location> locations,
   _EdgeSnapResult? snapStart,
   _EdgeSnapResult? snapEnd,
+  bool stripLeadingVertical = true,
+  bool stripTrailingVertical = true,
 }) {
   final paths = <MyPath>[];
   final routeLocs = <Location>[];
@@ -700,15 +708,15 @@ MyRoute _assembleEndpointRoute({
     for (int i = 0; i < locations.length - 1; i++)
       createMyPath(locations[i], locations[i + 1], map),
   ];
-  if (snapStart == null &&
-      graphPaths.isNotEmpty &&
-      graphPaths.first.pathType == PATH_STAIRS) {
-    graphPaths.removeAt(0);
+  if (snapStart == null && stripLeadingVertical) {
+    while (graphPaths.isNotEmpty && graphPaths.first.isVertical()) {
+      graphPaths.removeAt(0);
+    }
   }
-  if (snapEnd == null &&
-      graphPaths.isNotEmpty &&
-      graphPaths.last.pathType == PATH_STAIRS) {
-    graphPaths.removeLast();
+  if (snapEnd == null && stripTrailingVertical) {
+    while (graphPaths.isNotEmpty && graphPaths.last.isVertical()) {
+      graphPaths.removeLast();
+    }
   }
   paths.addAll(graphPaths);
 
@@ -755,6 +763,7 @@ MyRoute _assembleEndpointRoute({
 }
 
 bool _isBuildingHub(Location loc, Building building) {
+  if (loc.kind == LOC_KIND_HUB) return true;
   return const Distance().as(
         LengthUnit.Meter,
         LatLng(loc.lat, loc.lng),

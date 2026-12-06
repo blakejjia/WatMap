@@ -897,6 +897,46 @@ dialog::backdrop {
   margin-top: 8px;
 }
 
+.floorplan-overlay-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.fp-corner-handle {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: #2457a7;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  font-size: 9px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  cursor: move;
+}
+
+.fp-center-handle {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: #0d9488;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  cursor: grab;
+}
+
 @media (max-width: 1380px) {
   .meta-pill {
     display: none;

@@ -17,12 +17,14 @@ class MapRepository {
       _assetService.loadBuildings(),
       _assetService.loadLocations(),
       _assetService.loadPaths(),
+      _assetService.loadFloorPlans(),
     ]);
 
     _cachedMap = MyMap(
       results[0] as List<Building>,
       results[1] as List<Location>,
       results[2] as List<MyPath>,
+      results[3] as List<FloorPlan>,
     );
     return _cachedMap!;
   }

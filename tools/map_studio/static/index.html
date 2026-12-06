@@ -33,6 +33,7 @@
       <button type="button" class="mode-btn" data-mode="add_path">Add Path</button>
       <button type="button" class="mode-btn" data-mode="add_node">Add Node</button>
       <button type="button" class="mode-btn" data-mode="split_path">Split Path</button>
+      <button type="button" class="mode-btn" data-mode="floorplan">Floor Plans</button>
     </div>
 
     <div class="topbar-right">
@@ -56,6 +57,20 @@
         <input type="checkbox" id="toggle-badges" checked>
         <span>Badges</span>
       </label>
+      <label class="toggle-chip">
+        <input type="checkbox" id="toggle-floorplans" checked>
+        <span>Plans</span>
+      </label>
+
+      <select id="filter-floor" class="compact-select" aria-label="Filter visible floor">
+        <option value="ALL">All Floors</option>
+        <option value="0">B / G (0)</option>
+        <option value="1">1F</option>
+        <option value="2">2F</option>
+        <option value="3">3F</option>
+        <option value="4">4F</option>
+        <option value="5">5F</option>
+      </select>
 
       <select id="filter-path-type" class="compact-select" aria-label="Filter visible paths by type">
         <option value="ALL">All Types</option>
@@ -65,6 +80,7 @@
         <option value="OUTSIDE">OUTSIDE</option>
         <option value="BRIEFLY_OUTSIDE">BRIEFLY_OUTSIDE</option>
         <option value="STAIRS">STAIRS</option>
+        <option value="ELEVATOR">ELEVATOR</option>
       </select>
 
       <button type="button" id="btn-undo" class="btn btn-secondary" disabled title="Undo last graph mutation">
@@ -204,10 +220,12 @@
       <h3>Option 2: Stdio MCP (auto-launches with your AI client)</h3>
       <pre id="mcp-stdio-snippet" class="code-block"></pre>
 
-      <h3>Available MCP Tools (17)</h3>
+      <h3>Available MCP Tools (24)</h3>
       <ul class="tool-list">
-        <li><code>find_route</code>, <code>preview_in_studio</code> — run WatMap A* and push route/focus live to the browser</li>
+        <li><code>find_route</code>, <code>find_route_locations</code>, <code>preview_in_studio</code> — run WatMap A* (building or room-to-room)</li>
         <li><code>run_diagnostics</code>, <code>get_map_summary</code>, <code>list_buildings</code>, <code>list_locations</code>, <code>list_paths</code>, <code>get_path</code></li>
+        <li><code>list_floor_plans</code>, <code>upsert_floor_plan</code>, <code>delete_floor_plan</code>, <code>pixel_to_latlng</code></li>
+        <li><code>inspect_building_connections</code>, <code>bulk_upsert_indoor_graph</code> — batch indoor digitization with auto room-snapping</li>
         <li><code>add_location</code>, <code>update_location</code>, <code>delete_location</code></li>
         <li><code>add_path</code>, <code>update_path</code>, <code>delete_path</code>, <code>split_path</code>, <code>deduplicate_paths</code>, <code>undo_last_change</code></li>
       </ul>
