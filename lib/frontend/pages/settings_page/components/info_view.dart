@@ -59,7 +59,7 @@ class InfoViewState extends State<InfoView> {
                   horizontalPadding,
                   AppSpacing.md,
                   horizontalPadding,
-                  AppSpacing.xl,
+                  AppSpacing.xl + MediaQuery.paddingOf(context).bottom,
                 ),
                 itemCount: data!.entries.length,
                 separatorBuilder:

@@ -13,6 +13,17 @@ subprojects {
     project.layout.buildDirectory.value(newSubprojectBuildDir)
 }
 subprojects {
+    plugins.withId("com.android.library") {
+        extensions.findByType(
+            com.android.build.api.variant.LibraryAndroidComponentsExtension::class.java,
+        )?.finalizeDsl { androidExt ->
+            if ((androidExt.compileSdk ?: 0) < 36) {
+                androidExt.compileSdk = 36
+            }
+        }
+    }
+}
+subprojects {
     project.evaluationDependsOn(":app")
 }
 

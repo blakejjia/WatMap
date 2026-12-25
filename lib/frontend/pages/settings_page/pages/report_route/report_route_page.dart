@@ -28,7 +28,7 @@ class ReportRoutePage extends StatelessWidget {
                   horizontalPadding,
                   AppSpacing.md,
                   horizontalPadding,
-                  AppSpacing.xl,
+                  AppSpacing.xl + MediaQuery.paddingOf(context).bottom,
                 ),
                 children: const [_InputField()],
               ),

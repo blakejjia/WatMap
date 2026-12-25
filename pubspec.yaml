@@ -2,7 +2,7 @@ name: watmap
 description: "A app help you hang around uwaterloo"
 publish_to: "none"
 
-version: 2.1.1+8
+version: 2.2.0+9
 
 environment:
   sdk: ^3.7.0

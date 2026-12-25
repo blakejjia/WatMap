@@ -31,7 +31,7 @@ class MessageUsPage extends StatelessWidget {
                   horizontalPadding,
                   AppSpacing.md,
                   horizontalPadding,
-                  AppSpacing.xl,
+                  AppSpacing.xl + MediaQuery.paddingOf(context).bottom,
                 ),
                 children: [
                   Text(

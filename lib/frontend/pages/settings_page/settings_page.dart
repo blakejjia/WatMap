@@ -37,7 +37,7 @@ class SettingsPage extends StatelessWidget {
                         horizontalPadding,
                         AppSpacing.sm,
                         horizontalPadding,
-                        AppSpacing.xl,
+                        AppSpacing.xl + MediaQuery.paddingOf(context).bottom,
                       ),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
